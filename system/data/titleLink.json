@@ -4025,13 +4025,29 @@
       {
         "label": "St Anthony Mon",
         "url": "https://drive.google.com/file/d/1I7URYKnnaOQc9UgciE3Egq_R_16S75sn/view?usp=drivesdk",
-        "name": "28 DoubleCanonKatavasiasOdes1to8-1st-SA-Orthros-Nativity of our Lord.pdf",
+        "name": "11 DoubleCanonOde1to8-1st-SA-Nativity of our Lord.pdf",
         "description": "<b>KATAVASIAE OF BOTH CANONS OF CHRIST’S NATIVITY IN TONE ONE | St Anthony Mon</b>",
         "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
-        "periodId": "menaion",
-        "feast": "Nativity of our Lord - Common hymns",
-        "feastId": "25-12_to_31-12"
+        "path": "Byzantine Music / EnglishByzantineMusic / Katavasiae",
+        "periodId": "",
+        "feast": "",
+        "feastId": ""
+      }
+    ]
+  },
+  "KATAVASIAE OF BOTH CANONS OF CHRIST’S THEOPHANY": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/146n0A3nwqS22pk_udK_oX3LdNkz8MKrS/view?usp=drivesdk",
+        "name": "11 DoubleCanonOde1-9-pl2nd-SA-CircumcisionOfOurLord.pdf",
+        "description": "<b>KATAVASIAE OF BOTH CANONS OF CHRIST’S THEOPHANY | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Katavasiae",
+        "periodId": "",
+        "feast": "",
+        "feastId": ""
       }
     ]
   },
@@ -4213,13 +4229,13 @@
       {
         "label": "St Anthony Mon",
         "url": "https://drive.google.com/file/d/1_Uu7WCthmS74BPa47YRHXqhK7qxL1SIt/view?usp=drivesdk",
-        "name": "24 SecondCanonKatavasiasOdes1to9-1st-SA-Orthros-Nativity of our Lord.pdf",
+        "name": "11 SecondCanonOde1to9-1st-SA-Nativity of our Lord.pdf",
         "description": "<b>KATAVASIAE OF THE SECOND CANON OF CHRIST’S NATIVITY IN TONE ONE | St Anthony Mon</b>",
         "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
-        "periodId": "menaion",
-        "feast": "Nativity of our Lord - Common hymns",
-        "feastId": "25-12_to_31-12"
+        "path": "Byzantine Music / EnglishByzantineMusic / Katavasiae",
+        "periodId": "",
+        "feast": "",
+        "feastId": ""
       }
     ]
   },
@@ -4897,13 +4913,13 @@
       {
         "label": "St Anthony Mon",
         "url": "https://drive.google.com/file/d/1FFb30uUqe2qiiVw7FaHnjxsjvSGEhNlK/view?usp=drivesdk",
-        "name": "29 DoubleCanonKatavasias9thOde-SA-Orthros-Nativity of our Lord.PDF.pdf",
+        "name": "11 DoubleCanonOde9-SA-Nativity of our Lord.PDF.pdf",
         "description": "<b>NINTH ODE OF THE FIRST CANON OF CHRIST’S NATIVITY IN TONE ONE | St Anthony Mon</b>",
         "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
-        "periodId": "menaion",
-        "feast": "Nativity of our Lord - Common hymns",
-        "feastId": "25-12_to_31-12"
+        "path": "Byzantine Music / EnglishByzantineMusic / Katavasiae",
+        "periodId": "",
+        "feast": "",
+        "feastId": ""
       }
     ]
   },
@@ -8688,6 +8704,22 @@
       }
     ]
   },
+  "[O] [PR] DOXASTICON FOR THE CIRCUMCISION TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1VlRu9Kyej6_yx8zG3RneTo5-GedKBpFA/view?usp=drivesdk",
+        "name": "35 PraisesDoxastikon-pl4th-GC-Vespers-Circumcision of Christ.pdf",
+        "description": "[O] [PR] <b>DOXASTICON FOR THE CIRCUMCISION IN TONE EIGHT | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
+      }
+    ]
+  },
   "[O] [PR] DOXASTICON FOR THE CONCECRATION TONE FIVE": {
     "type": "multi",
     "versions": [
@@ -10966,6 +10998,22 @@
         "periodId": "menaion",
         "feast": "Beheading of St John Baptist",
         "feastId": "29-08"
+      }
+    ]
+  },
+  "[V] [AP] DOXASTICON FOR THE CIRCUMCISION TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/12xS2PSucvjGzjSR8gXqnvzTtUoryG2i2/view?usp=drivesdk",
+        "name": "07 ApostichaDoxastikon-pl4th-GC-Vespers-Feasts of Circumcision of Christ & Basil the Great (dragged).pdf",
+        "description": "[V] [AP] <b>DOXASTICON FOR THE CIRCUMCISION IN TONE EIGHT | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
       }
     ]
   },
