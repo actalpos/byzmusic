@@ -12458,6 +12458,22 @@
       }
     ]
   },
+  "[V] [LIHC] FOR ST. BASIL TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1rUa8r28Zjbb4liSiAamRQYp_gkZ0-x47/view?usp=drivesdk",
+        "name": "01 LihcSticheras-4th-JEM-Vespers-Feasts of Circumcision of Christ & Basil the Great.pdf",
+        "description": "[V] [LIHC] <b>For St. Basil in Tone Four<br />(**</b><i><b>Thou who wast called from on high</b></i><b>**) | El Massih</b>",
+        "automelon": "THOU WHO WAST CALLED FROM ON HIGH",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
+      }
+    ]
+  },
   "[V] [LIHC] FOR ST. DEMETRIOS TONE EIGHT": {
     "type": "multi",
     "versions": [
