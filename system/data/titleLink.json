@@ -4607,6 +4607,22 @@
       }
     ]
   },
+  "KONTAKION OF THE FOREFEAST IN TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1BEg0YiN3zy6Zko-xNNDuiRrfGYenF-mH/view?usp=drivesdk",
+        "name": "31 Kontakion-4th-AA-DivineLiturgy-Forefeast of Theophany.pdf",
+        "description": "<p><b>Kontakion of the Forefeast</b></p><p><i>Fourth Tone. On this day Thou hast appeared | Archdiocese</i></p>",
+        "automelon": "ON THIS DAY THOU HAST APPEARED",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 02-01_to_05-01 Forefeast of Theophany",
+        "periodId": "menaion",
+        "feast": "Forefeast of Theophany",
+        "feastId": "02-01_to_05-01"
+      }
+    ]
+  },
   "KONTAKION OF THE NATIVITY OF CHRIST IN TONE THREE": {
     "type": "multi",
     "versions": [
