@@ -10268,22 +10268,6 @@
     "path": "Byzantine Music / EnglishByzantineMusic / Vespers",
     "automelon": ""
   },
-  "[V] LIHC FOR THE CIRCUMCISION TONE EIGHT": {
-    "type": "multi",
-    "versions": [
-      {
-        "label": "Creemens",
-        "url": "https://drive.google.com/file/d/1N99NhXzoEan4y9f6TnFww4PgJ72ARquB/view?usp=drivesdk",
-        "name": "01 LihcIdiomelon-pl4th-GC-Vespers-Feasts of Circumcision of Christ & Basil the Great.pdf",
-        "description": "[V] LIHC <b>For the Circumcision in Tone Eight | Creemens</b>",
-        "automelon": "",
-        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
-        "periodId": "menaion",
-        "feast": "Feasts of Circumcision of Christ & Basil the Great",
-        "feastId": "01-01"
-      }
-    ]
-  },
   "[V] MONDAY PROKEIMENON TONE FOUR": {
     "type": "multi",
     "versions": [
@@ -11709,7 +11693,7 @@
       {
         "label": "Creemens",
         "url": "https://drive.google.com/file/d/1hFZEvlrjHp2UW4vFrMLcD9NytonyjEPt/view?usp=drivesdk",
-        "name": "02 LihcDoxastikon-pl4th-GC-Vespers-Feasts of Circumcision of Christ & Basil the Great.pdf",
+        "name": "02 LihcDoxastikon-pl4th-GC-Vespers-St Basil the Great.pdf",
         "description": "[V] [LIHC] <b>DOXASTICON FOR ST. BASIL<br />IN TONE EIGHT | Creemens</b>",
         "automelon": "",
         "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
@@ -12064,6 +12048,22 @@
         "periodId": "menaion",
         "feast": "Beheading of St John Baptist",
         "feastId": "29-08"
+      }
+    ]
+  },
+  "[V] [LIHC] DOXASTICON FOR THE CIRCUMCISION TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1i3pANegoR_6SkfmMVSIMlgwaSdq8CIWH/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-pl4th-GC-Vespers-Circumcision of Christ.pdf",
+        "description": "[V] [LIHC] <b>DOXASTICON FOR THE CIRCUMCISION IN TONE EIGHT | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
       }
     ]
   },
@@ -12876,6 +12876,22 @@
         "periodId": "menaion",
         "feast": "Beheading St John the Baptist",
         "feastId": "29-08"
+      }
+    ]
+  },
+  "[V] [LIHC] FOR THE CIRCUMCISION TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1N99NhXzoEan4y9f6TnFww4PgJ72ARquB/view?usp=drivesdk",
+        "name": "01 LihcIdiomelon-pl4th-GC-Vespers-Feasts of Circumcision of Christ & Basil the Great.pdf",
+        "description": "[V] [LIHC] <b>For the Circumcision in Tone Eight | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
       }
     ]
   },
