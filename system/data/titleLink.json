@@ -4041,7 +4041,7 @@
       {
         "label": "St Anthony Mon",
         "url": "https://drive.google.com/file/d/146n0A3nwqS22pk_udK_oX3LdNkz8MKrS/view?usp=drivesdk",
-        "name": "11 DoubleCanonOde1-9-pl2nd-SA-CircumcisionOfOurLord.pdf",
+        "name": "11 DoubleCanonOde1-8-pl2nd-SA-Theophany.pdf",
         "description": "<b>KATAVASIAE OF BOTH CANONS OF CHRIST’S THEOPHANY | St Anthony Mon</b>",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Katavasiae",
@@ -7088,6 +7088,38 @@
       }
     ]
   },
+  "[LT] FOR ST. BASIL TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/19K8tHLEzNbmHiuJOnZA7Fu4zgQULnDfb/view?usp=drivesdk",
+        "name": "35 AfterPsalm50-pl2nd-GC-Orthros-St.-Basil-the-Great.pdf",
+        "description": "[O] [PS50] <b>IDIOMELON IN TONE SIX @@ [O] [PR] </b><b>DOXASTICON FOR ST. BASIL<br />IN TONE SIX</b><b> @@ [LT] </b><b>For St. Basil in Tone Six </b><b>| Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
+      }
+    ]
+  },
+  "[LT] FOR THE CIRCUMCISION TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1VlRu9Kyej6_yx8zG3RneTo5-GedKBpFA/view?usp=drivesdk",
+        "name": "35 PraisesDoxastikon-pl4th-GC-Vespers-Circumcision of Christ.pdf",
+        "description": "[O] [PR] <b>DOXASTICON FOR THE CIRCUMCISION IN TONE EIGHT @@ [LT] </b><b>For the Circumcision in Tone Eight </b><b>| Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
+      }
+    ]
+  },
   "[LT] FOR THE FOREFEAST OF THE NATIVITY": {
     "type": "multi",
     "versions": [
@@ -8677,6 +8709,22 @@
       }
     ]
   },
+  "[O] [PR] DOXASTICON FOR ST. BASIL TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/19K8tHLEzNbmHiuJOnZA7Fu4zgQULnDfb/view?usp=drivesdk",
+        "name": "35 AfterPsalm50-pl2nd-GC-Orthros-St.-Basil-the-Great.pdf",
+        "description": "[O] [PS50] <b>IDIOMELON IN TONE SIX @@ [O] [PR] </b><b>DOXASTICON FOR ST. BASIL<br />IN TONE SIX</b><b> @@ [LT] </b><b>For St. Basil in Tone Six </b><b>| Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
+      }
+    ]
+  },
   "[O] [PR] DOXASTICON FOR SUNDAY BEFORE THE NATIVITY TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -8711,7 +8759,7 @@
         "label": "Creemens",
         "url": "https://drive.google.com/file/d/1VlRu9Kyej6_yx8zG3RneTo5-GedKBpFA/view?usp=drivesdk",
         "name": "35 PraisesDoxastikon-pl4th-GC-Vespers-Circumcision of Christ.pdf",
-        "description": "[O] [PR] <b>DOXASTICON FOR THE CIRCUMCISION IN TONE EIGHT | Creemens</b>",
+        "description": "[O] [PR] <b>DOXASTICON FOR THE CIRCUMCISION IN TONE EIGHT @@ [LT] </b><b>For the Circumcision in Tone Eight </b><b>| Creemens</b>",
         "automelon": "",
         "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
         "periodId": "menaion",
@@ -10081,7 +10129,7 @@
         "label": "Creemens",
         "url": "https://drive.google.com/file/d/19K8tHLEzNbmHiuJOnZA7Fu4zgQULnDfb/view?usp=drivesdk",
         "name": "35 AfterPsalm50-pl2nd-GC-Orthros-St.-Basil-the-Great.pdf",
-        "description": "[O] [PS50] <b>IDIOMELON IN TONE SIX | Creemens</b>",
+        "description": "[O] [PS50] <b>IDIOMELON IN TONE SIX @@ [O] [PR] </b><b>DOXASTICON FOR ST. BASIL<br />IN TONE SIX</b><b> @@ [LT] </b><b>For St. Basil in Tone Six </b><b>| Creemens</b>",
         "automelon": "",
         "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
         "periodId": "menaion",
