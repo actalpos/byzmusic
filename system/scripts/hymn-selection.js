@@ -1,5 +1,14 @@
-import { aliasForTitle } from "./title-matching.js";
-export { loadTitleAliases, reportMissingTitle } from "./title-matching.js";
+/**
+ * Modificări din 2027-01-27
+ * - Folosește funcțiile comune din title-matching.js pentru glas și automelon. Păstrează exporturile existente.
+ * - Normalizează cele opt glasuri exprimate prin denumiri, cuvinte sau cifre.
+ * - Citește glasul din titlu sau din paragraful imediat următor, în același element părinte.
+ * - Interpretează „·” ca separator de glas numai dacă după el se află un glas recunoscut. Păstrează incipitul în celelalte cazuri.
+ * - Încearcă titlul cu glas, apoi echivalența contextuală și, pentru glas separat, titlul inițial.
+ * - Păstrează regulile anterioare pentru cazul în care titleAliases.json nu poate fi încărcat.
+ */
+import { aliasForTitle, headingWithTone } from "./title-matching.js";
+export { loadTitleAliases, reportMissingTitle, normalizeTone, headingWithTone, parseHymnHeading, paragraphText, scoreEntry, matchAutomelon } from "./title-matching.js";
 import { idiomelonTitle } from "./idiomela.js";
 export { idiomelonTitle };
 import "./feast-calendar.js";
@@ -9,41 +18,6 @@ import "./feast-calendar.js";
 // - Octoechos CommonOrthros/CommonVespers: fallback numai pentru tipul slujbei.
 // - Pastreaza prioritatea zilei si prioritatea Menaion; fara fallback intre slujbe.
 /** Shared, conservative selection of hymn PDF versions. ES module. */
-const toneNames = new Map([
-  ['first', 'one'], ['second', 'two'], ['third', 'three'], ['fourth', 'four'],
-  ['plagal first', 'five'], ['plagal second', 'six'], ['grave', 'seven'],
-  ['plagal third', 'seven'], ['plagal fourth', 'eight'],
-]);
-const toneWords = ['one','two','three','four','five','six','seven','eight'];
-
-export function normalizeTone(text) {
-  const line = String(text || '').trim().toLowerCase().replace(/\s+/g, ' ').replace(/\.$/, '');
-  const numbered = line.match(/^(?:in )?tone (one|two|three|four|five|six|seven|eight|[1-8])$/);
-  if (numbered) return toneWords[Number(numbered[1])-1] || numbered[1];
-  return toneNames.get(line.replace(/ tone$/, '')) || '';
-}
-
-// A title may end with a tone, or be followed by a separate tone paragraph.
-// nextElementSibling never crosses a cell or table row.
-export function headingWithTone(key, paragraph) {
-  // The middle dot can introduce either a tone or the opening words of a hymn.
-  const dot = key.lastIndexOf('·');
-  if (dot > 0) {
-    const tone = normalizeTone(key.slice(dot + 1));
-    if (tone) return key.slice(0, dot).trimEnd() + ' tone ' + tone;
-  }
-  const inline = dot < 0 && key.match(/^(.+?) (?:in )?(tone (?:one|two|three|four|five|six|seven|eight|[1-8])|(?:plagal )?(?:first|second|third|fourth|grave) tone|plagal (?:first|second|third|fourth))$/);
-  if (inline) return inline[1] + ' tone ' + normalizeTone(inline[2]);
-  if (/\btone\s+(?:one|two|three|four|five|six|seven|eight|[1-8])\b/.test(key)) return key;
-  const next = paragraph.nextElementSibling;
-  if (next?.tagName !== 'P') return key;
-  // An italic rubric can include the model melody after the tone.
-  const line = next.textContent.trim().replace(/\s+/g, ' ');
-  const rubric = next.querySelector?.('i, em')?.textContent.trim().replace(/\s+/g, ' ');
-  const tone = normalizeTone(rubric === line ? line.split('. ')[0] : line);
-  return tone ? key + ' tone ' + tone : key;
-}
-
 export function serviceTitleKey(key, paragraphs, index) {
   const title = headingWithTone(key, paragraphs[index]);
   const skipTone = title !== key && title.startsWith(key + ' tone ') &&

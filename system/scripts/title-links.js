@@ -1,4 +1,10 @@
 /**
+ * Modificări din 2027-01-27
+ * - Folosește citirea comună a rândurilor și filtrează partiturile eligibile după automelon, inclusiv pentru cheile cu ||.
+ * - Încarcă titleAliases.json și încearcă echivalențele pentru documentele monolingve, păstrând filtrarea după automelon.
+ * - Recunoaște glasul separat la Kathismata și antetul Resurrectional Apolytikion în secțiunea APL.
+ * - Raportează în consola browserului titlurile cu glas rămase fără link.
+ *
  * title-links.js
  *
  * Adaugă linkurile din titleLink.json în titlurile imnurilor.
@@ -410,11 +416,11 @@
           }
         } catch (error) { console.warn("Additional score titles unavailable", error); }
       }
-      for (const [key, value] of Object.entries(raw)) {
-        const item = typeof value === "string" ? { url: value, name: null } : value;
-        const parts = splitAutomelonKey(key);
-        const title = normalizeTitle(parts.title);
-        const automelon = normalizeTitle(parts.automelon);
+      for (const [rawKey, value] of Object.entries(raw)) {
+        const {key, item} = hymnSelection.scoreEntry(rawKey, value);
+        const title = normalizeTitle(key);
+        // Automelon metadata now lives on the versions, including old || keys.
+        const automelon = "";
         const match = title.match(/^\[([a-z0-9]+)\]\s+(?:\[([a-z0-9]+)\]\s+)?(.*)$/i);
         if (match) addScoped(match[1].toUpperCase(), (match[2] || "").toUpperCase(), match[3], automelon, item);
         else addScoped("", "", title, automelon, item);
@@ -468,9 +474,9 @@
     let kathismaTone = "";
     let currentMoment = "";
     document.querySelectorAll("p").forEach(paragraph => {
-      const tone = resurrectionalKathismaTone(hymnSelection.headingWithTone(normalizeTitle(paragraph.textContent || ""), paragraph));
+      const tone = resurrectionalKathismaTone(hymnSelection.headingWithTone(normalizeTitle(hymnSelection.paragraphText(paragraph)), paragraph));
       if (tone) kathismaTone = tone;
-      const headingMoment = momentFromHeading(paragraph.textContent || "");
+      const headingMoment = momentFromHeading(hymnSelection.paragraphText(paragraph));
       if (headingMoment) currentMoment = headingMoment;
       if (currentMoment !== "KA") kathismaTone = "";
       paragraphKathismaTones.set(paragraph, kathismaTone);
@@ -575,7 +581,6 @@
     function createMultipleLinks(
       paragraph,
       item,
-      htmlAutomelon,
       baseKey,
       resurrectionalApl = false
     ) {
@@ -676,30 +681,7 @@
         }
       }
 
-      /*
-       * Pentru titlurile cu automelon, afișează
-       * numai versiunile acelui automelon.
-       */
-      if (htmlAutomelon) {
-        versions = versions.filter(version => {
-          return (
-            normalizeTitle(
-              version.automelon || ""
-            ) === htmlAutomelon
-          );
-        });
-
-        if (versions.length === 0) {
-          console.warn(
-            "No matching automelon version:",
-            baseKey,
-            htmlAutomelon
-          );
-
-          return true;
-        }
-      }
-
+      // Filtrarea comună după automelon s-a făcut deja pentru linkuri simple și multiple.
       const span =
         document.createElement("span");
 
@@ -746,14 +728,12 @@
      **********************/
     function findTitleItem(
       baseKey,
-      htmlAutomelon,
       htmlMoment,
       kathismaTone
     ) {
       let item = null;
       const alias = hymnSelection.resurrectionalAplTitle(baseKey, htmlMoment);
       const lookup = (service, moment, title, apl = false) =>
-        (htmlAutomelon && resolveScoped(service, moment, title, htmlAutomelon, apl)) ||
         resolveScoped(service, moment, title, "", apl);
       if (htmlMoment === "KA" && isKathismaAplReference(baseKey)) {
         if (!kathismaTone) return null;
@@ -787,34 +767,26 @@
           return;
         }
 
-        const originalText =
-          paragraph.textContent.trim();
-
-        if (!originalText) {
-          return;
-        }
-
-        const htmlAutomelon =
-          extractAutomelonFromText(
-            originalText
-          );
-
+        const heading = hymnSelection.parseHymnHeading(paragraph, normalizeTitle);
+        if (!heading.key) return;
+        const htmlAutomelon = heading.automelon;
         const htmlMoment = detectMomentForParagraph(paragraph);
-        const keys = hymnSelection.serviceTitleKeys(normalizeTitle(originalText), paragraphs, index, SERVICE, htmlMoment, hymnContext, titleAliases);
+        const keys = hymnSelection.serviceTitleKeys(heading.key, paragraphs, index, SERVICE, htmlMoment, hymnContext, titleAliases);
         let match, baseKey;
         for (baseKey of keys) {
-          match = findTitleItem(baseKey, htmlAutomelon, htmlMoment, paragraphKathismaTones.get(paragraph));
+          match = findTitleItem(baseKey, htmlMoment, paragraphKathismaTones.get(paragraph));
           if (match) break;
         }
 
         if (!match) return hymnSelection.reportMissingTitle(keys, SERVICE, htmlMoment);
-        const { item, resurrectionalApl } = match;
+        const { resurrectionalApl } = match;
+        const item = hymnSelection.matchAutomelon(match.item, htmlAutomelon);
+        if (!item) return hymnSelection.reportMissingTitle(keys, SERVICE, htmlMoment);
 
         if (
           createMultipleLinks(
             paragraph,
             item,
-            htmlAutomelon,
             baseKey, resurrectionalApl
           )
         ) {

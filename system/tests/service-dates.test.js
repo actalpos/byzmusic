@@ -1,3 +1,8 @@
+/**
+ * Modificări din 2027-01-27
+ * - Verifică gruparea celor trei slujbe ISO în aceeași zi, datele imposibile și anii bisecți.
+ * - Verifică trecerea în anul următor pentru vechiul format VESP din 31 decembrie.
+ */
 import assert from 'node:assert/strict';
 import { buildLiturgicalDate, parseDateFromFilename, serviceType } from '../scripts/service/dates.js';
 

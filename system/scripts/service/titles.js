@@ -1,4 +1,9 @@
-// Extras din convert-service.js v1.3.2; comportament păstrat.
+/**
+ * Modificări din 2027-01-27
+ * - Identifică rândurile separate de glas și Eothinon pentru extragerea titlurilor din RTF și PDF.
+ * - Caută subtitlul după aceste rânduri și păstrează continuările marcate cu &.
+ */
+// Extras din convert-service.js v1.3.2.
 import { execFileSync } from "node:child_process";
 
 function clean(value) {

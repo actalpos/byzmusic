@@ -1,3 +1,14 @@
+/**
+ * Modificări din 2027-01-27
+ * - Recunoaște data liturgică YYYY-MM-DD și tipul Divine-Liturgy-Variables din numele PDF-urilor.
+ * - În antetul slujbei, sare peste glas și Eothinon. Oprește lista sărbătorilor la indicația zilei și orei.
+ * - Folosește OCR pentru intervalul de cântare al Catavasiilor și al partiturilor pentru Sunday before Theophany.
+ * - Identifică separat odele 1–8 și oda 9 din primul canon, cu utilizare între 2 și 5 ianuarie.
+ * - Asociază Exapostilaria și Laudele cu o singură Utrenie din intervalul tipărit.
+ * - Distinge stihirile LIHC de Theotokion și Doxastikonul Stihoavnei Laudelor de cel al Vecerniei.
+ * - Verifică „Christ the Truth Cometh” în textul Vecerniei înainte de atribuirea la LIHC.
+ * - Exportă funcțiile de analiză pentru teste. Importul modulului nu pornește procesarea PDF-urilor.
+ */
 /* v6.3.3 — validare titluri Menaion, antet englezesc si normalizare titluri. */
 /* v6.3.2 — OCR selectiv pentru partituri: Ghostscript, ImageMagick, Tesseract stdin. */
 /* v6.3.0 — general Menaion matching; optional Poppler extraction; preserve existing modes. */

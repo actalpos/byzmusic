@@ -1,4 +1,8 @@
 /**
+ * Modificări din 2027-01-27
+ * - Folosește data liturgică din numele ISO inclusiv pentru Great Vespers, fără a adăuga o zi.
+ * - Acceptă ziua săptămânii înaintea lunii în antetul Vecerniei și ignoră rândurile de glas la Utrenie.
+ *
 
  * create-google-drive-feast-folders.js
 

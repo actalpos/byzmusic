@@ -1,3 +1,8 @@
+/**
+ * Modificări din 2027-01-27
+ * - Ordonează fișierele HTML cu dată ISO după slujbă, în ordinea Divine Liturgy, Vespers, Orthros.
+ * - Păstrează ordonarea după prefix pentru numele vechi.
+ */
 import fs from 'node:fs';
 import { parseDateFromFilename, serviceType } from './service/dates.js';
 import path from 'node:path';

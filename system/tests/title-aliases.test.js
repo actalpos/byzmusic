@@ -1,3 +1,9 @@
+/**
+ * Modificări din 2027-01-27
+ * - Verifică regulile pentru Theotokion, Aposticha și Stichera după slujbă, zi și stihuri.
+ * - Distinge glasul de incipitul introdus prin „·” și verifică echivalența Troparionului duminical.
+ * - Compară dicționarul cu regulile anterioare și testează refuzul regulilor ambigue sau invalide.
+ */
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {compileAliases} from '../scripts/title-matching.js';

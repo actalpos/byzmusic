@@ -1,5 +1,9 @@
 
 /**
+ * Modificări din 2027-01-27
+ * - Recunoaște numele ISO și folosește data sărbătorii pentru previzualizarea directorului YYYY/MM Month/DD Title.
+ * - Folosește identificarea comună a slujbei, sare peste glas și evită repetarea cuvântului Sunday în titlurile ISO.
+ *
  * ============================================================
  * preview-service-folder-titles.js
  *

@@ -1,3 +1,11 @@
+/**
+ * Modificări din 2027-01-27
+ * - Verifică resursele HTML pentru ambele convenții bilingve și pentru documente monolingve.
+ * - Testează extragerea titlului după glas, datele ISO și identificarea slujbelor din PDF.
+ * - Acoperă stihirile LIHC, Doxastikonul Laudelor, cele două partituri ale canonului și intervalele de utilizare.
+ * - Verifică normalizarea celor opt glasuri, limitele celulelor și separarea Vecerniei de Laude.
+ * - Verifică aplicarea o singură dată a variantei locale „Gladsome Light”, fără schimbarea altor paragrafe.
+ */
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';

@@ -1,4 +1,10 @@
 /**
+ * Modificări din 2027-01-27
+ * - Folosește citirea comună a rândurilor și filtrează partiturile eligibile după automelon, inclusiv pentru cheile cu ||.
+ * - Încarcă titleAliases.json pentru documentele bilingve și caută titlurile în contextul slujbei și al momentului curent.
+ * - Citește glasul separat la Kathismata și păstrează filtrarea partiturilor după zi și sărbătoare.
+ * - Raportează în consola browserului titlurile cu glas rămase fără link.
+ *
  * layout-fixes-and-links.js — v1.3 (2026-11-15)
  * Layout bilingv + hyperlinkuri din titleLink.json.
  *
@@ -345,12 +351,8 @@
       const raw = await res.json();
 
 
-      for (const key in raw) {
-
-        const item =
-          typeof raw[key] === "string"
-            ? { url: raw[key], name: null }
-            : raw[key];
+      for (const [rawKey, value] of Object.entries(raw)) {
+        const {key, item} = hymnSelection.scoreEntry(rawKey, value);
 
         // Index separat pentru Theotokia din Octoechos, grupate dupa zi.
         const parsed = parseHymnKey(key);
@@ -547,9 +549,9 @@
         currentMoment = "";
       }
 
-      const tone = resurrectionalKathismaTone(hymnSelection.headingWithTone(normalizeTitle(paragraph.textContent || ""), paragraph));
+      const tone = resurrectionalKathismaTone(hymnSelection.headingWithTone(normalizeTitle(hymnSelection.paragraphText(paragraph)), paragraph));
       if (tone) kathismaTone = tone;
-      const detected = momentFromHeading(paragraph.textContent || "");
+      const detected = momentFromHeading(hymnSelection.paragraphText(paragraph));
       if (detected) currentMoment = detected;
       paragraphServices.set(paragraph, currentService);
       if (currentMoment !== "KA") kathismaTone = "";
@@ -562,11 +564,12 @@
      **********************/
     document.querySelectorAll("td p").forEach((p, index, paragraphs) => {
       if (p.querySelector("a")) return;
-      const originalText = p.textContent.trim();
+      const originalText = hymnSelection.paragraphText(p);
       if (!originalText) return;
       const htmlMoment = paragraphMoments.get(p) || "";
       const SERVICE = paragraphServices.get(p) || DEFAULT_SERVICE;
-      const keys = hymnSelection.serviceTitleKeys(normalizeTitle(originalText), paragraphs, index, SERVICE, htmlMoment, hymnContext, titleAliases);
+      const heading = hymnSelection.parseHymnHeading(p, normalizeTitle);
+      const keys = hymnSelection.serviceTitleKeys(heading.key, paragraphs, index, SERVICE, htmlMoment, hymnContext, titleAliases);
       let match;
       for (const baseKey of keys) {
         let item = null;
@@ -620,6 +623,8 @@
           }
         }
         if (item) {
+          item = hymnSelection.matchAutomelon(item, heading.automelon);
+          if (!item) break;
           match = {item, baseKey, resurrectionalApl};
           break;
         }

@@ -1,4 +1,9 @@
-// Extras din convert-service.js v1.3.2; comportament păstrat.
+/**
+ * Modificări din 2027-01-27
+ * - Aplică aceleași stiluri și scripturi bilingve pentru English-Arabic și Bilingual.
+ * - La conversie, în paragraful englez „Gladsome Light”, înlocuiește „for which cause all” cu „wherefore” în formula finală.
+ */
+// Extras din convert-service.js v1.3.2.
 import fs from "node:fs";
 
 // Formularea cântată local, exclusiv în paragraful englez al imnului.

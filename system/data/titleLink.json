@@ -2658,6 +2658,22 @@
       }
     ]
   },
+  "EXAPOSTEILARION OF THE FOREFEAST IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1mtLnpZAwAx7pGjZctZLnrsmT5eoL4NbB/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-2nd-AA-Orthros-Sunday before Theophany.pdf",
+        "description": "<p><b>Exaposteilarion of the Forefeast</b></p><p><i>Second Tone. Hearken, ye women | Archdiocese</i></p>",
+        "automelon": "HEARKEN YE WOMEN",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 02-01_to_05-01 Forefeast of Theophany",
+        "periodId": "menaion",
+        "feast": "Forefeast of Theophany",
+        "feastId": "02-01_to_05-01"
+      }
+    ]
+  },
   "EXAPOSTEILARION OF THE HOLY FATHERS IN TONE TWO": {
     "type": "multi",
     "versions": [
@@ -4236,6 +4252,22 @@
     "path": "Byzantine Music / EnglishByzantineMusic / Katavasiae",
     "automelon": ""
   },
+  "KATAVASIAE OF THEOPHANY · FIRST CANON IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1N_6VLjAEyxWi5wm6hTnofly-V4dlTKYG/view?usp=drivesdk",
+        "name": "24 FirstCanonOdes1-9-2nd-SA-Orthros-Forefeast of Theophany.pdf",
+        "description": "<p><b>The Katavasiae of Theophany · First Canon</b></p><p><i>Second Tone | St Anthony Mon</i></p>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 02-01_to_05-01 Forefeast of Theophany",
+        "periodId": "menaion",
+        "feast": "Forefeast of Theophany",
+        "feastId": "02-01_to_05-01"
+      }
+    ]
+  },
   "KATAVASIAE OF THIRD SUNDAY OF GREAT LENT CANON IN TONE ONE": {
     "type": "multi",
     "versions": [
@@ -5763,6 +5795,22 @@
     "automelon": "O ALL-LAUDED MARTYRS",
     "periodId": "triodion"
   },
+  "STICHERA FOR THE SUNDAY BEFORE THEOPHANY IN TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1nNnceCie_ZGLtyoM0H84U7Nt5u5ZrIP7/view?usp=drivesdk",
+        "name": "26 Praises-pl2nd-AA-Orthros-Sunday before Theophany.pdf",
+        "description": "<p><b>Stichera for the Sunday before Theophany</b></p><p><i>Plagal Second Tone. The Original Melody | Archdiocese</i></p>",
+        "automelon": "ORIGINAL MELODY",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 02-01_to_05-01 Forefeast of Theophany",
+        "periodId": "menaion",
+        "feast": "Forefeast of Theophany",
+        "feastId": "02-01_to_05-01"
+      }
+    ]
+  },
   "STICHERA OF THE PRAISES FOR THE FOREFEAST OF THE NATIVITY IN TONE SIX": {
     "type": "multi",
     "versions": [
@@ -6433,6 +6481,22 @@
         "periodId": "menaion",
         "feast": "Forefeast of the Nativity of Christ",
         "feastId": "26-11_to_24-12"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF THE FOREFEAST TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1M3onKThmPwGHxpmpCRck4U1h8tDA-8Ef/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-AA-Vespers-Forefeast of Theophany.pdf",
+        "description": "<p><b>[APL] Apolytikion of the Forefeast</b></p><p><i>Fourth Tone. Joseph was amazed | Archdiocese</i></p>",
+        "automelon": "JOSEPH WAS AMAZED",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 02-01_to_05-01 Forefeast of Theophany",
+        "periodId": "menaion",
+        "feast": "Forefeast of Theophany",
+        "feastId": "02-01_to_05-01"
       }
     ]
   },
@@ -10937,6 +11001,22 @@
       }
     ]
   },
+  "[V] [AP] DOXASTICON FOR THE FOREFEAST TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1aKp_Z9Pn7wvXu4hkr60QSMbegNBhf92h/view?usp=drivesdk",
+        "name": "27 PraisesApostichaDoxastikon-pl4th-GC-Orthros-Forefeast of Theophany.pdf",
+        "description": "[V] [AP] <b>Doxasticon for the Forefeast</b><p><i>Plagal Fourth Tone | Creemens</i></p>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 02-01_to_05-01 Forefeast of Theophany",
+        "periodId": "menaion",
+        "feast": "Forefeast of Theophany",
+        "feastId": "02-01_to_05-01"
+      }
+    ]
+  },
   "[V] [AP] DOXASTICON FOR THE HOLY CROSS TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -12054,6 +12134,22 @@
         "periodId": "menaion",
         "feast": "Sunday Tone 8, After-feast of the Entrance of the Theotokos",
         "feastId": "22-11"
+      }
+    ]
+  },
+  "[V] [LIHC] DOXASTICON FOR THE FOREFEAST TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1XEvUGanBUJFQnlHOrcS7Uve7B_vqaEtf/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-pl2nd-GC-Vespers-Forefeast of Theophany.pdf",
+        "description": "[V] [LIHC] <b>Doxasticon for the Forefeast</b><p><i>Plagal Second Tone | Creemens</i></p>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 02-01_to_05-01 Forefeast of Theophany",
+        "periodId": "menaion",
+        "feast": "Forefeast of Theophany",
+        "feastId": "02-01_to_05-01"
       }
     ]
   },
@@ -13253,6 +13349,22 @@
         "periodId": "",
         "feast": "",
         "feastId": ""
+      }
+    ]
+  },
+  "[V] [LIHC] STICHERA OF THE FOREFEAST TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1_6sqqD8gXbp_bL4vU72GQSIEeTja-M8N/view?usp=drivesdk",
+        "name": "01 LihcSticheras-4th-JEM-Vespers-Forefeast of Theophany.pdf",
+        "description": "[V] [LIHC] <b>Stichera of the Forefeast</b><p><i>Fourth Tone. As one valiant | El Massih</i></p>",
+        "automelon": "AS ONE VALIANT",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 02-01_to_05-01 Forefeast of Theophany",
+        "periodId": "menaion",
+        "feast": "Forefeast of Theophany",
+        "feastId": "02-01_to_05-01"
       }
     ]
   },

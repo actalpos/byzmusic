@@ -2,8 +2,7 @@
  * ============================================================
  * BYZMUSIC — titleLink-generator.js
  * ============================================================
- * Version: [versiune]
- * Updated: 2026-12-19
+ * Updated: 2027-01-27
  * Environment: Google Apps Script
  *
  * PURPOSE:
@@ -15,6 +14,11 @@
  * - Supports cross-month and cross-year ranges.
  *
  * CHANGELOG:
+ * 2027-01-27
+ * - Separă titlul de glas la deschiderea și închiderea tagurilor p, div și br, inclusiv când au atribute HTML.
+ * - Normalizează local cele opt glasuri din descrierile copiate, inclusiv după un rând nou, HTML sau „·”.
+ * - Extrage automelonul după punct și păstrează descrierea originală, versiunea după | și titlurile alternative @@.
+ * - Păstrează formatul anterior (**automelon**). Echivalențele de titluri rămân pe site, în titleAliases.json.
  * - 2026-12-19: Match duplicates within a title by label, periodId, feastId
  *   and automelon to preserve distinct Sunday and fixed-feast scores.
  * - Added support for permanent feast range folders.
@@ -442,8 +446,6 @@ function scanFolder(folder, result, allEntries, currentPath) {
       continue;
     }
 
-    const automelon = extractAutomelon(description);
-
     // split TITLE | VERSION
     const idx = description.lastIndexOf("|");
 
@@ -460,7 +462,8 @@ function scanFolder(folder, result, allEntries, currentPath) {
     // UPDATE 2026-11-10 — TITLE ALIASES (@@)
     // Fiecare titlu alternativ devine o cheie separata in JSON.
     // Eliminam duplicatele rezultate dupa normalizare.
-    const titleParts = titlePart.split("@@").map(part => part.trim()).filter(Boolean);
+    const titleParts = titlePart.split("@@").map(part => parseCopiedHeading(part.trim())).filter(Boolean);
+    const automelon = extractAutomelon(titleParts.join(" @@ "));
     const primaryPrefix = (titleParts[0] || "").match(/^((?:\[[A-Za-z]+\]\s*)+)/);
     const titles = [...new Set(titleParts.map((part, index) => {
       if (index > 0 && primaryPrefix && !/^\[[A-Za-z]+\]/.test(part)) {
@@ -603,6 +606,33 @@ function scanFolder(folder, result, allEntries, currentPath) {
   while (subFolders.hasNext()) {
     scanFolder(subFolders.next(), result, allEntries, newPath);
   }
+}
+
+// Local Apps Script mapping. Title aliases stay on the website.
+// Example: [V][LIHC] Stichera of the Forefeast
+//          Fourth Tone. As one valiant | El Massih
+const COPIED_TONES = {
+  "first": "One", "second": "Two", "third": "Three", "fourth": "Four",
+  "plagal first": "Five", "plagal second": "Six", "grave": "Seven",
+  "plagal third": "Seven", "plagal fourth": "Eight"
+};
+
+function parseCopiedHeading(part) {
+  // Preserve the original markup and keys of descriptions in the old format.
+  if (!part || /\(\s*\*\*/.test(part)) return part;
+  const plain = part.replace(/<\/?(?:p|div|br)\b[^>]*>/gi, "\n")
+    .replace(/<[^>]*>/g, "")
+    .replace(/&nbsp;|&#160;|\u00a0/gi, " ")
+    .replace(/&middot;|&#183;/gi, "·")
+    .trim();
+  const match = plain.match(/^(.+?)(?:\s*·\s*|\s+)((?:plagal\s+)?(?:first|second|third|fourth|grave))\s+tone(?:\.\s*(.*))?$/is);
+  if (!match) return part;
+  const tone = COPIED_TONES[match[2].toLowerCase().replace(/\s+/g, " ")];
+  const title = match[1].trim();
+  const body = title.replace(/^(?:\[[a-z]+\]\s*)+/i, "");
+  if (!tone || !body || /(?:\.|\bof|\bplagal)$/i.test(body)) return part;
+  const melody = (match[3] || "").trim().replace(/\.$/, "");
+  return title + " in Tone " + tone + (melody ? " (**" + melody + "**)" : "");
 }
 
 /******************************************************
