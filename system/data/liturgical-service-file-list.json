@@ -6,6 +6,18 @@
     "file": "Service_Texts/2025/12 December/28/Dec 28 2025 Bilingual ORTHROS.html"
   },
   {
+    "date": "2026-01-01",
+    "title": "Jan 01 Bilingual ORTHROS",
+    "order": -1,
+    "file": "Service_Texts/2026/01 January/01 Feasts of Circumcision of Christ & Basil the Great/Jan 01 Bilingual ORTHROS.html"
+  },
+  {
+    "date": "2026-01-01",
+    "title": "Jan 01 Bilingual READ",
+    "order": -1,
+    "file": "Service_Texts/2026/01 January/01 Feasts of Circumcision of Christ & Basil the Great/Jan 01 Bilingual READ.html"
+  },
+  {
     "date": "2026-01-11",
     "title": "Divine Liturgy Variables",
     "order": 0,
@@ -1570,5 +1582,29 @@
     "title": "Dec 27 2026 Bilingual READ",
     "order": -1,
     "file": "Service_Texts/2026/12 December/27 Sunday Tone 5, ‏Proto-martyr Stephen the archdeacon & Sunday after the Nativity of Christ/Dec 27 2026 Bilingual READ.html"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Dec 31 Bilingual LITART",
+    "order": -1,
+    "file": "Service_Texts/2027/01 January/01 Feasts of Circumcision of Christ & Basil the Great/Dec 31 Bilingual LITART.html"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Dec 31 Bilingual VESP",
+    "order": -1,
+    "file": "Service_Texts/2027/01 January/01 Feasts of Circumcision of Christ & Basil the Great/Dec 31 Bilingual VESP.html"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Jan 01 Bilingual ORTHROS",
+    "order": -1,
+    "file": "Service_Texts/2027/01 January/01 Feasts of Circumcision of Christ & Basil the Great/Jan 01 Bilingual ORTHROS.html"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Jan 01 Bilingual READ",
+    "order": -1,
+    "file": "Service_Texts/2027/01 January/01 Feasts of Circumcision of Christ & Basil the Great/Jan 01 Bilingual READ.html"
   }
 ]

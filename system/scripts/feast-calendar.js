@@ -81,6 +81,10 @@
   ];
 
   const VARIABLE_FEASTS = [
+    { feast_name: "Forefeast of Theophany", feastId: "02-01_to_05-01", weekday: null,
+      aliases: ["Forefeast of the Theophany", "Prefeast of Theophany", "Pre-feast of Theophany", "Forefeast of Epiphany"] },
+    { feast_name: "Afterfeast of Theophany", feastId: "07-01_to_14-01", weekday: null,
+      aliases: ["Afterfeast of the Theophany", "After-feast of Theophany", "After-feast of the Theophany", "Afterfeast of Epiphany"] },
     { feast_name: "Sunday after the Nativity of Christ", feastId: "26-12_to_31-12", weekday: 0,
       aliases: ["Sunday after Nativity", "Sunday after the Nativity", "Sun after Nativity", "SundayAfterNativity"] },
     { feast_name: "Afterfeast of the Nativity of Christ", feastId: "26-12_to_31-12", weekday: null,

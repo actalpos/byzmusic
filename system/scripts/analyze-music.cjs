@@ -117,7 +117,7 @@ const { spawnSync } = require('node:child_process');
 const crypto = require('node:crypto');
 
 const ROOT = path.join(os.homedir(), 'Documents', 'ByzMusic-Inbox');
-const VERSION = '6.3.11';
+const VERSION = '6.3.12';
 require('./feast-calendar.js');
 const { scoreIdiomelon } = require('./idiomela.js');
 const { permanentFeast, serviceFeastLabels } = globalThis.FeastCalendar;
@@ -293,6 +293,11 @@ function tonesIn(s) {
 function sectionFrom(filename, text) {
   // Nu atribuim un serviciu pe baza unui singur cuvant generic.
   const n = filename.replace(/\.pdf$/i,'').replace(/[_-]/g,' ');
+  const lihc = n.match(/\b(?:(\d+)(?:st|nd|rd|th) )?idiomelon at (?:the )?(?:lihc|lord i have cried)\b/i);
+  if (lihc) return {service:'Vespers',number:'01',section:'LihcIdiomelon'+(lihc[1]||''),source:'nume'};
+  // A megalynarion in honour of a saint is not necessarily the Liturgy's hymn to the Theotokos.
+  if (/\bmegalynarion for (?:st\.|st|saint) /i.test(n) && /megalynarion\s+for\s+saint\b/i.test(clean(text)))
+    return {service:'Common',number:'31',section:'Megalynarion',source:'nume + PDF'};
   if (/\bdoxa\s+praises\b/i.test(n)) return {service:'Orthros',number:'27',section:'PraisesDoxastikon',source:'nume'};
   if (/\b(?:kont|kontakion)\b/i.test(n) && /prefeast|forefeast/i.test(n)) return {service:'DivineLiturgy',number:'31',section:'Kontakion',source:'nume'};
   if (/\bdoxastika at (?:the )?lihc\b/i.test(n) &&
@@ -447,7 +452,7 @@ function commonCanon(filename,header) {
 }
 
 function catalogName(filename) {
-  const m = filename.match(/^(\d{2}[AB]?) ([A-Za-z][A-Za-z0-9]*)-((?:(?:pl)?(?:1st|2nd|3rd(?:-grave)?|4th)-)+)([A-Za-z0-9]+)-(Orthros|Vespers)-(.+)\.pdf$/i);
+  const m = filename.match(/^(\d{2}[AB]?) ([A-Za-z][A-Za-z0-9]*(?:\+[A-Za-z]+)?)-((?:(?:pl)?(?:1st|2nd|3rd(?:-grave)?|4th)-)+)([A-Za-z0-9]+)-(Orthros|Vespers|Common|DivineLiturgy)-(.+)\.pdf$/i);
   if (!m || !validFeastTitle(m[6])) return null;
   return {number:m[1],section:m[2],tone:m[3].slice(0,-1),code:m[4],service:m[5],title:m[6]};
 }
@@ -460,7 +465,8 @@ function analyze(file,access,services,originalName=null) {
   const ocrFooter = ex.ocrFooter || '';
   const originalHead = lines(base.text).slice(0,65).join(' ');
   const header = originalHead+' '+ocrHead;
-  const sec = sectionFrom(filename,base.text);
+  const catalog = catalogName(filename);
+  const sec = catalog ? {...catalog,source:'nume structurat'} : sectionFrom(filename,base.text);
   if (sec.section==='Unknown' && ocrHead) Object.assign(sec,sectionFrom(filename,ocrHead));
   const author = authorFrom(filename,header+' '+ocrFooter,access);
   const notes = [];
@@ -471,6 +477,9 @@ function analyze(file,access,services,originalName=null) {
   let tone = tonesIn(lines(ex.text).slice(0,35).join(' '))[0] || '?';
   if (tone === '?') { const ts=tonesIn(ocrHead); if(ts.length===1) tone=ts[0]; else if(ts.length>1) notes.push('OCR: glasuri multiple, verificare manuala.'); }
   if(tone==='?') { const t=filename.match(/(?:^|[-_])(pl[124](?:st|nd|th)|[1234](?:st|nd|rd|th))(?=[-_.]|$)/i); if(t) tone=t[1].toLowerCase(); }
+  // The ordinal before Idiomelon specifies its position, not its mode.
+  if (/^LihcIdiomelon/.test(sec.section) && !tonesIn(originalHead).length) tone='?';
+  if (/^Lihc/.test(sec.section) && /\bMode\s+Ni\b/i.test(originalHead) && !tonesIn(originalHead).length) tone='pl4th';
   let multiTone = false;
   let feast = feastFrom(filename+' '+header);
   let feastSource = feast ? 'partitura' : 'neconfirmata';
@@ -575,7 +584,6 @@ function analyze(file,access,services,originalName=null) {
     category='NECONFIRMAT';
     notes.push('Sectiune Unknown: necesita verificare manuala.');
   }
-  const catalog = catalogName(filename);
   const canon = commonCanon(filename,header);
   let textual=null;
   if(!catalog && !canon && category==='Menaion' && sec.section!=='Unknown' && (!feast || general || /forefeast|prefeast|prefestal|stichera.on.lihc/i.test(filename))) {
@@ -638,6 +646,14 @@ function analyze(file,access,services,originalName=null) {
                   /second.canon/i.test(filename) ? 'CanonOde9Second' : 'CanonOde9';
   }
   if(general && sec.section==='Exaposteilarion' && /\b1st Exaposteilarion\b/i.test(ex.text) && /\b2nd Exaposteilarion\b/i.test(ex.text)){const ts=tonesIn(ex.text);if(ts.length>1){multiTone=true;hymns=ts.map(t=>'Exaposteilarion — '+t);sec.section='Exaposteilaria';}}
+  // A structured score can name one of two commemorations in a single fixed folder.
+  if (catalog && general && !general.hymnFeast) {
+    const label = norm(catalog.title).replace(/^(?:st|saint) /,'');
+    const parts = general.title.split(/\s+&\s+/);
+    if (parts.length>1 && parts.every(x=>!permanentFeast(x)) &&
+        parts.some(x=>norm(x).replace(/^(?:st|saint) /,'')===label) &&
+        (' '+norm(originalHead)+' ').includes(' '+label+' ')) general.hymnFeast=catalog.title;
+  }
   if(general && !general.hymnFeast && services.some(s=>sameDate(s.date,general.date)&&s.feasts?.length>1)){
     // Chant notation can split a saint's name across syllables. Use the matched service heading.
     const matchedDoxa = textual && /Doxastikon$/i.test(sec.section) &&
@@ -714,8 +730,26 @@ function analyze(file,access,services,originalName=null) {
     multiTone=/-(?:pl)?[1-4]/.test(tone);
     hymns=[sec.section+' — '+tone];
   }
+  if (!catalog && sec.section==='Apolytikion' && /^b\d+\.pdf$/i.test(filename)) {
+    const full=extract(file,true);
+    const parts=lines(full.text).filter(line=>!/^\d+$/.test(line));
+    const group=[];
+    for (let i=0;i<parts.length;i++) {
+      if (!/^(Apolytikion|Kontakion)$/i.test(parts[i])) continue;
+      const mode=tonesIn(parts[i+1])[0];
+      if (mode) group.push({name:parts[i],mode});
+    }
+    if (group.length>=4 && group.filter(x=>/^Kontakion$/i.test(x.name)).length>=2 &&
+        group.filter(x=>/^Apolytikion$/i.test(x.name)).length>=2) {
+      hymns=group.map(x=>x.name+' — '+x.mode);
+      tone=[...new Set(group.map(x=>x.mode))].join('-');
+      multiTone=new Set(group.map(x=>x.mode)).size>1;
+      Object.assign(sec,{section:'Apolytikia+Kontakia',service:'Common',source:'PDF integral'});
+      notes.push('PDF compus: '+group.length+' imnuri. Pastram toate paginile.');
+    }
+  }
   const feastLabel = feast || 'Feast-UNCONFIRMED';
-  const tonePart = multiTone?'':`-${tone}`;
+  const tonePart = multiTone && sec.section!=='Apolytikia+Kontakia'?'':`-${tone}`;
   // Exceptie confirmata: PDF-ul Katherine contine trei exaposteilaria;
   // pastram fisierul integral si folosim un nume neutru pentru grup.
   const reusable = idiomelon && feast === idiomelon.feast && category === 'Menaion';
