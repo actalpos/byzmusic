@@ -83,6 +83,8 @@
 
 
 import "./feast-calendar.js";
+import { isToneLine } from "./service/titles.js";
+import { parseDateFromFilename } from "./service/dates.js";
 import fs from "node:fs";
 
 import os from "node:os";
@@ -258,6 +260,10 @@ const MONTH_NAME = [
 
 
 function getFileDate(filename) {
+  const parsed = parseDateFromFilename(path.basename(filename));
+  if (parsed?.isFeastDate) {
+    return {day:parsed.day, month:parsed.month - 1, year:parsed.filenameYear};
+  }
 
   const m = path.basename(filename).match(
 
@@ -429,7 +435,7 @@ function extractFeast(text, date) {
 
     new RegExp(
 
-      `\\b(?:Great\\s+)?Vespers\\s+of\\s+${month}\\s+0?${day}\\b`,
+      `\\b(?:Great\\s+)?Vespers\\s+of\\s+(?:[A-Za-z]+,?\\s+)?${month}\\s+0?${day}\\b`,
 
       "i"
 
@@ -503,7 +509,7 @@ function extractFeast(text, date) {
 
           !/^\d+$/.test(s) &&
 
-          !/^tone\b/i.test(s)
+          !/^tone\b/i.test(s) && !isToneLine(s)
 
       );
 

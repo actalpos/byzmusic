@@ -103,6 +103,7 @@
     return;
   }
   const hymnContext = hymnSelection.contextFromPath(window.location.pathname);
+  const titleAliases = await hymnSelection.loadTitleAliases();
 
 
     console.log("title-links.js loaded");
@@ -452,7 +453,7 @@
           /^(?:troparia|hymns?) after psalm (?:50|fifty)\b/.test(text)) return "PS50";
       if (/^(?:(?:resurrectional|festal|first|second|third|fourth) )?kathism(?:a|ata)\b/.test(text) ||
           /^sessional hymns?\b/.test(text)) return "KA";
-      if (/^apolytiki(?:on|a)\b/.test(text) ||
+      if (/^(?:resurrectional )?apolytiki(?:on|a)\b/.test(text) ||
           /^dismissal hymns?\b/.test(text)) return "APL";
       if (/\baposticha\b/.test(text)) return "AP";
       if (/\blitia\b/.test(text) || /\bartoklasia\b/.test(text)) return "LT";
@@ -467,7 +468,7 @@
     let kathismaTone = "";
     let currentMoment = "";
     document.querySelectorAll("p").forEach(paragraph => {
-      const tone = resurrectionalKathismaTone(paragraph.textContent || "");
+      const tone = resurrectionalKathismaTone(hymnSelection.headingWithTone(normalizeTitle(paragraph.textContent || ""), paragraph));
       if (tone) kathismaTone = tone;
       const headingMoment = momentFromHeading(paragraph.textContent || "");
       if (headingMoment) currentMoment = headingMoment;
@@ -798,23 +799,15 @@
             originalText
           );
 
-        const baseKey = hymnSelection.idiomelonTitle(normalizeTitle(originalText), paragraphs, index);
-        if (!baseKey) return;
+        const htmlMoment = detectMomentForParagraph(paragraph);
+        const keys = hymnSelection.serviceTitleKeys(normalizeTitle(originalText), paragraphs, index, SERVICE, htmlMoment, hymnContext, titleAliases);
+        let match, baseKey;
+        for (baseKey of keys) {
+          match = findTitleItem(baseKey, htmlAutomelon, htmlMoment, paragraphKathismaTones.get(paragraph));
+          if (match) break;
+        }
 
-        const htmlMoment =
-          detectMomentForParagraph(
-            paragraph
-          );
-
-        const match =
-          findTitleItem(
-            baseKey,
-            htmlAutomelon,
-            htmlMoment,
-            paragraphKathismaTones.get(paragraph)
-          );
-
-        if (!match) return;
+        if (!match) return hymnSelection.reportMissingTitle(keys, SERVICE, htmlMoment);
         const { item, resurrectionalApl } = match;
 
         if (

@@ -1,4 +1,7 @@
-export { idiomelonTitle } from "./idiomela.js";
+import { aliasForTitle } from "./title-matching.js";
+export { loadTitleAliases, reportMissingTitle } from "./title-matching.js";
+import { idiomelonTitle } from "./idiomela.js";
+export { idiomelonTitle };
 import "./feast-calendar.js";
 // Version: 1.1
 // Updated: 2026-11-13
@@ -6,6 +9,75 @@ import "./feast-calendar.js";
 // - Octoechos CommonOrthros/CommonVespers: fallback numai pentru tipul slujbei.
 // - Pastreaza prioritatea zilei si prioritatea Menaion; fara fallback intre slujbe.
 /** Shared, conservative selection of hymn PDF versions. ES module. */
+const toneNames = new Map([
+  ['first', 'one'], ['second', 'two'], ['third', 'three'], ['fourth', 'four'],
+  ['plagal first', 'five'], ['plagal second', 'six'], ['grave', 'seven'],
+  ['plagal third', 'seven'], ['plagal fourth', 'eight'],
+]);
+const toneWords = ['one','two','three','four','five','six','seven','eight'];
+
+export function normalizeTone(text) {
+  const line = String(text || '').trim().toLowerCase().replace(/\s+/g, ' ').replace(/\.$/, '');
+  const numbered = line.match(/^(?:in )?tone (one|two|three|four|five|six|seven|eight|[1-8])$/);
+  if (numbered) return toneWords[Number(numbered[1])-1] || numbered[1];
+  return toneNames.get(line.replace(/ tone$/, '')) || '';
+}
+
+// A title may end with a tone, or be followed by a separate tone paragraph.
+// nextElementSibling never crosses a cell or table row.
+export function headingWithTone(key, paragraph) {
+  // The middle dot can introduce either a tone or the opening words of a hymn.
+  const dot = key.lastIndexOf('·');
+  if (dot > 0) {
+    const tone = normalizeTone(key.slice(dot + 1));
+    if (tone) return key.slice(0, dot).trimEnd() + ' tone ' + tone;
+  }
+  const inline = dot < 0 && key.match(/^(.+?) (?:in )?(tone (?:one|two|three|four|five|six|seven|eight|[1-8])|(?:plagal )?(?:first|second|third|fourth|grave) tone|plagal (?:first|second|third|fourth))$/);
+  if (inline) return inline[1] + ' tone ' + normalizeTone(inline[2]);
+  if (/\btone\s+(?:one|two|three|four|five|six|seven|eight|[1-8])\b/.test(key)) return key;
+  const next = paragraph.nextElementSibling;
+  if (next?.tagName !== 'P') return key;
+  // An italic rubric can include the model melody after the tone.
+  const line = next.textContent.trim().replace(/\s+/g, ' ');
+  const rubric = next.querySelector?.('i, em')?.textContent.trim().replace(/\s+/g, ' ');
+  const tone = normalizeTone(rubric === line ? line.split('. ')[0] : line);
+  return tone ? key + ' tone ' + tone : key;
+}
+
+export function serviceTitleKey(key, paragraphs, index) {
+  const title = headingWithTone(key, paragraphs[index]);
+  const skipTone = title !== key && title.startsWith(key + ' tone ') &&
+    paragraphs[index+1] === paragraphs[index].nextElementSibling;
+  return idiomelonTitle(title, paragraphs, skipTone ? index+1 : index);
+}
+
+// Aliases are scoped to the service and section. Never exchange Vespers and Praises.
+export function serviceTitleKeys(key, paragraphs, index, service, moment, context, rules = null) {
+  const title = serviceTitleKey(key, paragraphs, index);
+  if (!title) return [];
+  const keys = [title];
+  const m = title.match(/^(.+) tone (one|two|three|four|five|six|seven|eight)$/);
+  if (rules) {
+    const alias = aliasForTitle(rules, title, service, moment, context, paragraphs, index);
+    if (alias && alias !== title) keys.push(alias);
+  } else if (m) {
+    // Compatibility fallback during the dictionary trial.
+    const add = alias => keys.push(alias + ' tone ' + m[2]);
+    if (m[1] === 'resurrectional stichera' &&
+        ((service === 'V' && moment === 'LIHC') || (service === 'O' && moment === 'PR'))) {
+      add('for the resurrection');
+    }
+    if (service === 'O' && moment === 'PR' && m[1] === 'praises') add('ainoi ( praises )');
+    if (service === 'O' && context?.isSunday) {
+      if (m[1] === 'hymns of ascent') add('anabathmoi from the octoechos');
+      if (m[1] === 'evlogetaria') add('evlogetaria ( benedictions )');
+    }
+  }
+  // Keep existing untuned entries available when no toned key matches.
+  if (title.startsWith(key + ' tone ')) keys.push(key);
+  return keys;
+}
+
 const DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 export function contextFromPath(pathname) {
   let path;

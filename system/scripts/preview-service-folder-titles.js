@@ -30,6 +30,8 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseDateFromFilename as parseServiceDate, serviceType as getServiceType, monthFolder } from "./service/dates.js";
+import { isToneLine } from "./service/titles.js";
 import { execFileSync } from "node:child_process";
 
 // ============================================================
@@ -71,6 +73,11 @@ const monthNames = [
 // ============================================================
 
 function parseDateFromFilename(filename) {
+  const parsed = parseServiceDate(filename);
+  if (parsed?.isFeastDate) {
+    return {year:parsed.filenameYear, month:String(parsed.month).padStart(2,"0"),
+      day:String(parsed.day).padStart(2,"0"), hasYear:true, isFeastDate:true};
+  }
   const match = filename.match(
     /^([A-Za-z]+)\s+(\d{1,2})(?:\s+(\d{4}))?\b/
   );
@@ -110,18 +117,6 @@ function parseDateFromFilename(filename) {
     day: String(date.getUTCDate()).padStart(2, "0"),
     hasYear
   };
-}
-
-// ============================================================
-// SERVICE TYPE
-// ============================================================
-
-function getServiceType(filename) {
-  if (/\bVESP\b/i.test(filename)) return "VESP";
-  if (/\bORTHROS\b/i.test(filename)) return "ORTHROS";
-  if (/\bLITART\b/i.test(filename)) return "LITART";
-  if (/\bREAD\b/i.test(filename)) return "READ";
-  return "OTHER";
 }
 
 // ============================================================
@@ -198,7 +193,7 @@ function extractTitle(text, date) {
   const isSunday = /\bSunday\b/i.test(heading);
   const toneMatch = heading.match(/\bTone\s+(\d+)\b/i);
 
-  const subtitle = lines[headingIndex + 1];
+  const subtitle = lines.slice(headingIndex + 1).find(line => !isToneLine(line));
 
   if (!subtitle || subtitle.length > 180) {
     throw new Error(
@@ -206,7 +201,7 @@ function extractTitle(text, date) {
     );
   }
 
-  const prefix = isSunday
+  const prefix = isSunday && (!date.isFeastDate || toneMatch)
     ? `Sunday${toneMatch ? ` Tone ${toneMatch[1]}` : ""}, `
     : "";
 
@@ -233,6 +228,7 @@ function getGroupKey(date) {
 function buildDestination(date, title) {
   const dayFolder = `${date.day} ${title}`;
 
+  if (date.isFeastDate) return path.join(serviceTextsDir, String(date.year), monthFolder(date.month), dayFolder);
   if (date.hasYear) {
     return path.join(
       serviceTextsDir,

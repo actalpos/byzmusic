@@ -94,6 +94,11 @@ function buildFeastTitle(heading, subtitle) {
   return sunday && tone ? `Sunday Tone ${tone[1]}, ${subtitle}` : subtitle;
 }
 
+// New headers sometimes put the tone and Eothinon on a separate line.
+export function isToneLine(line) {
+  return /^(?:(?:Plagal\s+)?(?:First|Second|Third|Fourth|Grave|1st|2nd|3rd|4th)\s+Tone\b|Tone\s+\d+\b|Eothinon\s+\d+\b)/i.test(line || "");
+}
+
 function extractTitle(rtfPath, date) {
 
   /*
@@ -203,9 +208,10 @@ function extractTitle(rtfPath, date) {
 
   const heading = lines[index];
 
-  let subtitle = lines[index + 1];
+  let next = index + 1;
+  while (isToneLine(lines[next])) next++;
+  let subtitle = lines[next++];
   // A subtitle ending in & continues on the next line.
-  let next = index + 2;
   while (subtitle && /&\s*$/.test(subtitle) && next < lines.length) {
     const continuation = lines[next++];
     if (/^(Priest|Choir|Reader|People|Deacon):/i.test(continuation)) break;

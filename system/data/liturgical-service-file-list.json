@@ -1606,5 +1606,23 @@
     "title": "Jan 01 Bilingual READ",
     "order": -1,
     "file": "Service_Texts/2027/01 January/01 Feasts of Circumcision of Christ & Basil the Great/Jan 01 Bilingual READ.html"
+  },
+  {
+    "date": "2027-01-03",
+    "title": "2027-01-03-Divine-Liturgy-Variables-English-Arabic",
+    "order": 0,
+    "file": "Service_Texts/2027/01 January/03 Sunday before Theophany · Forefeast of Theophany/2027-01-03-Divine-Liturgy-Variables-English-Arabic.html"
+  },
+  {
+    "date": "2027-01-03",
+    "title": "2027-01-03-Great-Vespers-English-Arabic",
+    "order": 1,
+    "file": "Service_Texts/2027/01 January/03 Sunday before Theophany · Forefeast of Theophany/2027-01-03-Great-Vespers-English-Arabic.html"
+  },
+  {
+    "date": "2027-01-03",
+    "title": "2027-01-03-Orthros-English-Arabic",
+    "order": 2,
+    "file": "Service_Texts/2027/01 January/03 Sunday before Theophany · Forefeast of Theophany/2027-01-03-Orthros-English-Arabic.html"
   }
 ]

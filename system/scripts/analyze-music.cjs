@@ -44,6 +44,8 @@
 
 'use strict';
 const readline = require('node:readline');
+const { parseDateFromFilename } = require('./service/dates.js');
+const { isToneLine } = require('./service/titles.js');
 
 /*
  BYZMUSIC — MUSIC LIVE LOCAL v6.2.9 (preview implicit)
@@ -160,7 +162,8 @@ function extract(file, full=false) {
 // OCR numai pentru partituri; imaginile circula prin pipe/buffer, fara fisiere temporare.
 function musicOCR(file, base, filename, access, services) {
   const head = lines(base.text).slice(0,65).join(' ');
-  const needHeader = !tonesIn(lines(base.text).slice(0,35).join(' ')).length ||
+  const needHeader = /^theophany[-_]katavasia/i.test(filename) ||
+    /Sunday Before Theophany/i.test(head) || !tonesIn(lines(base.text).slice(0,35).join(' ')).length ||
     sectionFrom(filename,base.text).section === 'Unknown' ||
     !(feastFrom(filename+' '+head) || matchMenaion(filename,base.text,services));
   const needAuthor = authorFrom(filename,head,access).note.includes('autor neconfirmat');
@@ -201,7 +204,8 @@ function serviceHeading(raw){
   const l=lines(raw).slice(0,8); const i=l.findIndex(x=>/^(?:great |festal |daily )?(?:vespers|orthros|divine liturgy variables|the litia and artoklasia)\b/i.test(x));
   if(i<0)return null;
   const date=explicitDate(l[i]); if(!date)return null;
-  const start = /^tone\b/i.test(l[i+1]||'') ? i+2 : i+1;
+  let start = i+1;
+  while (isToneLine(l[start]) || /^tone\b/i.test(l[start] || '')) start++;
   const title=(l[start]||'').replace(/[\u0600-\u08ff]/g,' ').trim(); if(!validFeastTitle(title))return {date,title:null};
   // The three names continue the preceding title, not a second commemoration.
   const continuation = l[start+1] || '';
@@ -210,6 +214,7 @@ function serviceHeading(raw){
   const heading = children ? title+' '+continuation : title.replace(/\s*&$/, '');
   const feasts=[heading];
   for(const row of l.slice(start+(children ? 2 : 1))) {
+    if (/^(?:Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\s+(?:morning|evening)\b/i.test(row) || isToneLine(row)) break;
     if(!validFeastTitle(row)||/^(?:the second antiphon|served|blessed|amen|come|save us|people|during|after|today|glory|o heavenly|the psalm)\b/i.test(row)||row.length>160||/[.!?:]$/.test(row)) break;
     feasts.push(row);
   }
@@ -293,6 +298,12 @@ function tonesIn(s) {
 function sectionFrom(filename, text) {
   // Nu atribuim un serviciu pe baza unui singur cuvant generic.
   const n = filename.replace(/\.pdf$/i,'').replace(/[_-]/g,' ');
+  if (/\bpraises aposticha doxa\b/i.test(n) ||
+      /doxasti[ck]on at the aposticha of the praises/i.test(clean(text))) {
+    return {service:'Orthros',number:'27',section:'PraisesApostichaDoxastikon',source:'nume sau antet'};
+  }
+  if (/\bstichera (?:on|at) (?:the )?lihc\b/i.test(n))
+    return {service:'Vespers',number:'01',section:'LihcSticheras',source:'nume'};
   const lihc = n.match(/\b(?:(\d+)(?:st|nd|rd|th) )?idiomelon at (?:the )?(?:lihc|lord i have cried)\b/i);
   if (lihc) return {service:'Vespers',number:'01',section:'LihcIdiomelon'+(lihc[1]||''),source:'nume'};
   // A megalynarion in honour of a saint is not necessarily the Liturgy's hymn to the Theotokos.
@@ -360,6 +371,8 @@ function feastFrom(s) {
   return null;
 }
 function serviceDate(filename, service) {
+  const parsed = parseDateFromFilename(filename);
+  if (parsed?.isFeastDate) return {month:parsed.month, day:parsed.day};
   const m = filename.match(/\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*[ ._-]+(\d{1,2})\b/i);
   const month = filename.match(/\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)/i);
   if (!m || !month) return null;
@@ -377,7 +390,7 @@ function feastDateFromText(text) {
 }
 function sameDate(a,b) { return !!(a && b && a.month===b.month && a.day===b.day); }
 function serviceType(filename) {
-  if (/\bREAD\b/i.test(filename)) return 'DivineLiturgy';
+  if (/\b(?:READ|Divine[- ]Liturgy)\b/i.test(filename)) return 'DivineLiturgy';
   if (/\bORTHROS\b|\bORTH\b/i.test(filename)) return 'Orthros';
   if (/\b(?:VESP(?:ERS)?|LITART|LITIA)\b/i.test(filename)) return 'Vespers';
   return null;
@@ -436,6 +449,36 @@ function textMatch(file,ex,sec,services) {
   return ocr.status===0?score(ocr.stdout.toString()):null;
 }
 
+// The feast date in the heading differs from the printed singing period.
+function forefeastCanon(filename, header) {
+  const m = norm(filename).match(/^theophany katavasiae? canon 1 (odes 1 8|ode 9)\b/);
+  if (!m || !/theophany january 6\b/.test(norm(header)) ||
+      !/\bfirst canon\b/i.test(header) || !/\bsecond mode\b/i.test(header) ||
+      !/\bsung january 2nd\s*[-–—]\s*(?:5|s)th\b/i.test(header)) return null;
+  const section = m[1]==='ode 9' ? 'KatavasiaOde9First' : 'KatavasiaeOdes1to8First';
+  return {section,tone:'2nd',range:permanentFeast('Forefeast of Theophany')};
+}
+
+function sundayScore(header, sec, services) {
+  if (sec.service !== 'Orthros' || !['Exaposteilarion','Praises'].includes(sec.section)) return null;
+  const usage = header.match(/January 2nd\s*[-–—]\s*([45])th,?\s+Sunday Before Theophany/i);
+  if (!usage) return null;
+  const matches = services.filter(s => s.service === sec.service && s.date?.month === 1 &&
+    s.date.day >= 2 && s.date.day <= Number(usage[1]) && /^Sunday before Theophany\b/i.test(s.heading));
+  if (matches.length !== 1) return null;
+  return {date:matches[0].date, title:matches[0].heading, hymnFeast:'Sunday before Theophany'};
+}
+
+function forefeastDoxa(filename, header, services) {
+  if (!/\bchrist the truth cometh pl 2nd\b/.test(norm(filename)) ||
+      !/forefeast of the feast of lights/i.test(header) ||
+      !lyricKey(header).includes('christthetruthcometh')) return false;
+  return services.some(s => s.service === 'Vespers' && /forefeast of theophany/i.test(s.heading) &&
+    serviceBlocks(s).some(b => /^doxasti[ck]on for the forefeast/i.test(b.title) &&
+      /plagal second tone/i.test(b.text) && lyricKey(b.text).includes('christthetruthcometh') &&
+      /\baposticha\b/i.test(s.raw.slice(s.raw.toLowerCase().indexOf('christ the truth cometh')))));
+}
+
 function commonCanon(filename,header) {
   const m=norm(filename).match(/\bkatavasiae? canon ([12]) (odes 1 8|ode 9)\b/);
   if (!m) return null;
@@ -468,6 +511,8 @@ function analyze(file,access,services,originalName=null) {
   const catalog = catalogName(filename);
   const sec = catalog ? {...catalog,source:'nume structurat'} : sectionFrom(filename,base.text);
   if (sec.section==='Unknown' && ocrHead) Object.assign(sec,sectionFrom(filename,ocrHead));
+  const doxa = !catalog && forefeastDoxa(filename,header,services);
+  if (doxa) Object.assign(sec,{service:'Vespers',number:'02',section:'LihcDoxastikon',source:'antet si text Service-PDF'});
   const author = authorFrom(filename,header+' '+ocrFooter,access);
   const notes = [];
   if (ocrHead.trim() || ocrFooter.trim()) notes.push('OCR selectiv: '+[ocrHead.trim()?'antet':'',ocrFooter.trim()?'subsol':''].filter(Boolean).join(' + '));
@@ -477,6 +522,8 @@ function analyze(file,access,services,originalName=null) {
   let tone = tonesIn(lines(ex.text).slice(0,35).join(' '))[0] || '?';
   if (tone === '?') { const ts=tonesIn(ocrHead); if(ts.length===1) tone=ts[0]; else if(ts.length>1) notes.push('OCR: glasuri multiple, verificare manuala.'); }
   if(tone==='?') { const t=filename.match(/(?:^|[-_])(pl[124](?:st|nd|th)|[1234](?:st|nd|rd|th))(?=[-_.]|$)/i); if(t) tone=t[1].toLowerCase(); }
+  if (doxa) tone='pl2nd';
+  if (sec.section==='PraisesApostichaDoxastikon' && /Mode\s+(?:Νη|Ni)(?=\s)/iu.test(originalHead+' ')) tone='pl4th';
   // The ordinal before Idiomelon specifies its position, not its mode.
   if (/^LihcIdiomelon/.test(sec.section) && !tonesIn(originalHead).length) tone='?';
   if (/^Lihc/.test(sec.section) && /\bMode\s+Ni\b/i.test(originalHead) && !tonesIn(originalHead).length) tone='pl4th';
@@ -584,7 +631,7 @@ function analyze(file,access,services,originalName=null) {
     category='NECONFIRMAT';
     notes.push('Sectiune Unknown: necesita verificare manuala.');
   }
-  const canon = commonCanon(filename,header);
+  const canon = forefeastCanon(filename,header) || commonCanon(filename,header);
   let textual=null;
   if(!catalog && !canon && category==='Menaion' && sec.section!=='Unknown' && (!feast || general || /forefeast|prefeast|prefestal|stichera.on.lihc/i.test(filename))) {
     textual=textMatch(file,ex,sec,services);
@@ -664,6 +711,9 @@ function analyze(file,access,services,originalName=null) {
   }
   // Identitate explicita a cantarii, nu doar titlul slujbei sau data.
   let range = permanentFeast(idiomelon ? idiomelon.feast : filename+' '+lines(base.text).slice(0,12).join(' ')+' '+ocrHead);
+  if (doxa || (sec.section==='LihcSticheras' && /forefeast of theophany/i.test(originalHead))) {
+    range=permanentFeast('Forefeast of Theophany');
+  }
   // A joint title (saint + feast) does not establish a reusable feast-only score.
   const kathisma = sec.section==='Kathismata';
   const afterPart = kathisma && /after[ _-]?feast/i.test(filename) &&
@@ -703,6 +753,14 @@ function analyze(file,access,services,originalName=null) {
       }
     }
     if(hits.size===1){general=[...hits.values()][0];feast=general.title;category='Menaion';feastSource='individual fixed feast in Service-PDF';}
+  }
+  const sunday = !catalog && !mixed && sundayScore(header,sec,services);
+  if (sunday) {
+    general=sunday;
+    range=null;
+    category='Menaion';
+    feast=sunday.hymnFeast;
+    feastSource='interval tiparit si antet unic Orthros';
   }
   const date = explicitDate(header) || general?.date;
   const dayId = date && [date.day,date.month].map(n=>String(n).padStart(2,'0')).join('-');
@@ -1086,4 +1144,5 @@ async function main() {
   else if (apply) await applyPlan(plan,manifest);
   else console.log('PREVIEW ONLY — foloseste --apply pentru executare cu confirmare.\n');
 }
-main().catch(err => { console.error('EROARE FATALA:', err); process.exitCode = 1; });
+module.exports = { sectionFrom, forefeastCanon, sundayScore, forefeastDoxa, serviceDate, serviceType, serviceHeading, serviceDocuments };
+if (require.main === module) main().catch(err => { console.error('EROARE FATALA:', err); process.exitCode = 1; });

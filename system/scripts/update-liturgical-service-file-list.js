@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { parseDateFromFilename, serviceType } from './service/dates.js';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const here=path.dirname(fileURLToPath(import.meta.url));
@@ -6,6 +7,12 @@ const root=path.resolve(here,'../../Service_Texts');
 const out=path.resolve(here,'../data/liturgical-service-file-list.json');
 const entries=[];
 const order=['Divine_Liturgy','Vespers','Orthros'];
+function serviceOrder(file) {
+  if (parseDateFromFilename(file)?.isFeastDate) {
+    return ['DIVINE LITURGY','VESP','ORTHROS'].indexOf(serviceType(file));
+  }
+  return order.findIndex(s=>file.startsWith(s));
+}
 const folders=(dir)=>fs.existsSync(dir)?fs.readdirSync(dir,{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>x.name):[];
 for (const year of folders(root)) {
   if (!/^\d{4}$/.test(year)) continue;
@@ -21,7 +28,7 @@ for (const year of folders(root)) {
       const dir=path.join(root,year,monthFolder,dayFolder);
       for (const file of fs.readdirSync(dir).filter(x=>/\.html$/i.test(x))) {
         const relative=path.relative(root,path.join(dir,file)).split(path.sep).join('/');
-        entries.push({date,title:file.replace(/\.html$/i,'').replaceAll('_',' '),order:order.findIndex(s=>file.startsWith(s)),file:`Service_Texts/${relative}`});
+        entries.push({date,title:file.replace(/\.html$/i,'').replaceAll('_',' '),order:serviceOrder(file),file:`Service_Texts/${relative}`});
       }
     }
   }

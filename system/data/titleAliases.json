@@ -1,0 +1,46 @@
+{
+  "V": {
+    "LIHC": {
+      "for the resurrection": [
+        "resurrectional stichera",
+        "stichera of the resurrection",
+        { "title": "stichera", "sunday": true, "verses": ["verse 10", "verse 9"] }
+      ],
+      "theotokion for the resurrection": [
+        { "title": "first theotokion", "sunday": true },
+        { "title": "first theotokion of the tone", "sunday": true },
+        { "title": "dogmatic theotokion", "sunday": true }
+      ]
+    },
+    "AP": {
+      "aposticha for the resurrection": [
+        {
+          "title": "aposticha",
+          "sunday": true,
+          "verses": ["the lord is king", "for he established the world", "holiness becometh thy house"]
+        }
+      ]
+    }
+  },
+  "O": {
+    "KA": {
+      "resurrectional kathismata hymns": [
+        { "title": "first kathismata hymns", "sunday": true },
+        { "title": "second kathismata hymns", "sunday": true }
+      ]
+    },
+    "PR": {
+      "for the resurrection": [
+        "resurrectional stichera",
+        "stichera of the resurrection",
+        { "title": "stichera", "sunday": true, "verses": ["verse 1", "verse 2"] }
+      ],
+      "ainoi ( praises )": ["praises"]
+    },
+    "*": {
+      "troparion": [{ "title": "resurrectional troparion · after rising from the tomb", "sunday": true }],
+      "anabathmoi from the octoechos": [{ "title": "hymns of ascent", "sunday": true }],
+      "evlogetaria ( benedictions )": [{ "title": "evlogetaria", "sunday": true }]
+    }
+  }
+}

@@ -53,6 +53,7 @@
       return;
     }
     const hymnContext = hymnSelection.contextFromPath(window.location.pathname);
+    const titleAliases = await hymnSelection.loadTitleAliases();
 
 
     console.log("layout-fixes-and-links loaded");
@@ -546,7 +547,7 @@
         currentMoment = "";
       }
 
-      const tone = resurrectionalKathismaTone(paragraph.textContent || "");
+      const tone = resurrectionalKathismaTone(hymnSelection.headingWithTone(normalizeTitle(paragraph.textContent || ""), paragraph));
       if (tone) kathismaTone = tone;
       const detected = momentFromHeading(paragraph.textContent || "");
       if (detected) currentMoment = detected;
@@ -563,65 +564,68 @@
       if (p.querySelector("a")) return;
       const originalText = p.textContent.trim();
       if (!originalText) return;
-      const baseKey = hymnSelection.idiomelonTitle(normalizeTitle(originalText), paragraphs, index);
-      if (!baseKey) return;
       const htmlMoment = paragraphMoments.get(p) || "";
       const SERVICE = paragraphServices.get(p) || DEFAULT_SERVICE;
-      let item = null;
-      let resurrectionalApl = false;
+      const keys = hymnSelection.serviceTitleKeys(normalizeTitle(originalText), paragraphs, index, SERVICE, htmlMoment, hymnContext, titleAliases);
+      let match;
+      for (const baseKey of keys) {
+        let item = null;
+        let resurrectionalApl = false;
 
-      if (htmlMoment === "KA" && isKathismaAplReference(baseKey)) {
-        const tone = paragraphKathismaTones.get(p);
-        if (!tone) return;
-        const alias = hymnSelection.resurrectionalAplTitle(`resurrectional theotokion tone ${tone}`, "APL");
-        if (!alias) return;
-        item = resolveScoped("APL", "", alias, true);
-        if (!item) return;
-        resurrectionalApl = true;
-      }
+        if (htmlMoment === "KA" && isKathismaAplReference(baseKey)) {
+          const tone = paragraphKathismaTones.get(p);
+          if (!tone) return;
+          const alias = hymnSelection.resurrectionalAplTitle(`resurrectional theotokion tone ${tone}`, "APL");
+          if (!alias) return;
+          item = resolveScoped("APL", "", alias, true);
+          if (!item) return;
+          resurrectionalApl = true;
+        }
 
-      if (!item && SERVICE) {
-        // Prioritate: momentul exact, apoi cheia fara moment.
-        // Nu alegem primul candidat inainte de filtrarea dupa sarbatoare.
-        item = resolveScoped(SERVICE, htmlMoment, baseKey);
-        if (!item) item = resolveScoped(SERVICE, "", baseKey);
-      }
+        if (!item && SERVICE) {
+          // Prioritate: momentul exact, apoi cheia fara moment.
+          // Nu alegem primul candidat inainte de filtrarea dupa sarbatoare.
+          item = resolveScoped(SERVICE, htmlMoment, baseKey);
+          if (!item) item = resolveScoped(SERVICE, "", baseKey);
+        }
 
-      // Titlu generic: selectam Theotokionul dupa zi, moment si glas.
-      const genericOctoechosTheotokion =
-        /^theotokion (?:from|for) the octoechos\b/.test(baseKey);
-      if (!item && genericOctoechosTheotokion) {
-        const day = hymnContext?.weekday || "";
-        const tone = extractTone(baseKey);
-        item = findOctoechosTheotokion(day, SERVICE, htmlMoment, tone);
-        console.debug("Octoechos Theotokion:", {
-          title: originalText, day, service: SERVICE,
-          moment: htmlMoment, tone, found: !!item
-        });
-      }
+        // Titlu generic: selectam Theotokionul dupa zi, moment si glas.
+        const genericOctoechosTheotokion =
+          /^theotokion (?:from|for) the octoechos\b/.test(baseKey);
+        if (!item && genericOctoechosTheotokion) {
+          const day = hymnContext?.weekday || "";
+          const tone = extractTone(baseKey);
+          item = findOctoechosTheotokion(day, SERVICE, htmlMoment, tone);
+          console.debug("Octoechos Theotokion:", {
+            title: originalText, day, service: SERVICE,
+            moment: htmlMoment, tone, found: !!item
+          });
+        }
 
-      // [APL] este global, dar se aplica numai in sectiunea Apolytikion.
-      if (!item && !genericOctoechosTheotokion && htmlMoment === "APL") {
-        const aplAlias = hymnSelection.resurrectionalAplTitle(baseKey, htmlMoment);
-        item = resolveScoped("APL", "", aplAlias || baseKey, !!aplAlias);
-        if (item && aplAlias) resurrectionalApl = true;
-      }
+        // [APL] este global, dar se aplica numai in sectiunea Apolytikion.
+        if (!item && !genericOctoechosTheotokion && htmlMoment === "APL") {
+          const aplAlias = hymnSelection.resurrectionalAplTitle(baseKey, htmlMoment);
+          item = resolveScoped("APL", "", aplAlias || baseKey, !!aplAlias);
+          if (item && aplAlias) resurrectionalApl = true;
+        }
 
-      // ----------------------------
-      // GLOBAL
-      // ----------------------------
+        // ----------------------------
+        // GLOBAL
+        // ----------------------------
 
-      if (!item && !genericOctoechosTheotokion) {
-        // Nu lasa un global sa mascheze o intrare explicita eligibila.
-        if (!eligibleGlobalCollision(baseKey)) {
-          item = resolveScoped("", "", baseKey);
+        if (!item && !genericOctoechosTheotokion) {
+          // Nu lasa un global sa mascheze o intrare explicita eligibila.
+          if (!eligibleGlobalCollision(baseKey)) {
+            item = resolveScoped("", "", baseKey);
+          }
+        }
+        if (item) {
+          match = {item, baseKey, resurrectionalApl};
+          break;
         }
       }
-
-      if (!item) {
-        return;
-      }
-
+      if (!match) return hymnSelection.reportMissingTitle(keys, SERVICE, htmlMoment);
+      const {item, baseKey, resurrectionalApl} = match;
 
       if (item.type === "multi" && Array.isArray(item.versions)) {
 

@@ -3,6 +3,8 @@ const MONTHS = ['January','February','March','April','May','June','July','August
 const ALIASES = {jan:1,january:1,feb:2,february:2,mar:3,march:3,apr:4,april:4,may:5,jun:6,june:6,jul:7,july:7,aug:8,august:8,sep:9,sept:9,september:9,oct:10,october:10,nov:11,november:11,dec:12,december:12};
 export const monthFolder = (month) => `${String(month).padStart(2,'0')} ${MONTHS[Number(month)-1]}`;
 export function serviceType(filename) {
+  if (/\bGreat[- ]Vespers\b/i.test(filename)) return 'VESP';
+  if (/\bDivine[- ]Liturgy\b/i.test(filename)) return 'DIVINE LITURGY';
   if (/\bRoyal\s+Hours\b/i.test(filename)) return 'ROYAL HOURS';
   for (const type of ['VIGIL','VESP','ORTHROS','LITIA','LITART','READ']) {
     if (new RegExp(`\\b${type}\\b`, 'i').test(filename)) return type;
@@ -10,6 +12,12 @@ export function serviceType(filename) {
   return 'OTHER';
 }
 export function parseDateFromFilename(filename) {
+  // YYYY-MM-DD is already the feast date, including for Great Vespers.
+  const iso = filename.match(/^(\d{4})-(\d{2})-(\d{2})\b/);
+  if (iso) {
+    const parsed = {month:Number(iso[2]), day:Number(iso[3]), filenameYear:Number(iso[1]), filename, isFeastDate:true};
+    return buildLiturgicalDate({...parsed, year:parsed.filenameYear}) ? parsed : null;
+  }
   // The leading number is a sequence number, not a calendar day.
   if (/^(?:\d+\s+)?Nativity\b.*\bRoyal\s+Hours\b/i.test(filename)) {
     return {month:12, day:24, filenameYear:null, filename, nativityHours:true};
@@ -22,10 +30,11 @@ export function parseDateFromFilename(filename) {
   if (filenameYear && !buildLiturgicalDate({month,day,year:filenameYear,filename})) return null;
   return {month,day,filenameYear,filename};
 }
-export function buildLiturgicalDate({month,day,year,filename,nativityHours}) {
+export function buildLiturgicalDate({month,day,year,filename,nativityHours,isFeastDate}) {
   if (!Number.isInteger(year) || year < 1900 || year > 2200) return null;
   const d = new Date(Date.UTC(year,month-1,day));
   if (d.getUTCFullYear() !== year || d.getUTCMonth() !== month-1 || d.getUTCDate() !== day) return null;
+  if (isFeastDate) return {year,month:String(month).padStart(2,'0'),day:String(day).padStart(2,'0')};
   if (nativityHours) return {year,month:'12',day:nativityHoursDay(year)};
   // The Dec 24 Nativity Vigil belongs to the feast on Dec 25.
   if (month === 12 && day === 24 && serviceType(filename) === 'VIGIL') {
