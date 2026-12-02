@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orthros – Sunday, December 06, 2026 | ByzMusic</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1f1f1f;
+      --muted: #66605b;
+      --accent: #8b1e1e;
+      --border: #e5dfd5;
+      --rubric: #9e2a2b;
+      --font-size: 17px;
+    }
+
+    body.dark {
+      --bg: #121212;
+      --card: #1c1c1e;
+      --text: #eaeaea;
+      --muted: #a0a0a5;
+      --accent: #e06c6c;
+      --border: #2e2e32;
+      --rubric: #ef767a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      font-size: var(--font-size);
+      line-height: 1.65;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .toolbar-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    button:hover {
+      border-color: var(--accent);
+    }
+
+    button.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+    }
+
+    .service-header {
+      text-align: center;
+      padding: 20px 12px 28px;
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .service-header h1 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+      color: var(--accent);
+    }
+
+    .service-header p {
+      margin: 4px 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .section-title {
+      background: var(--card);
+      border-left: 4px solid var(--accent);
+      border-right: 4px solid var(--accent);
+      padding: 12px 16px;
+      margin: 28px 0 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      border-radius: 6px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    .bilingual-row {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .col-en {
+      text-align: left;
+    }
+
+    .col-ar {
+      direction: rtl;
+      text-align: right;
+      font-family: "Geeza Pro", "Amiri", "Traditional Arabic", "Noto Naskh Arabic", serif;
+      font-size: calc(var(--font-size) * 1.15);
+      line-height: 1.85;
+    }
+
+    .role {
+      font-weight: 700;
+      color: var(--rubric);
+    }
+
+    .rubric {
+      font-style: italic;
+      color: var(--rubric);
+      font-size: 0.9em;
+    }
+
+    body.only-en .bilingual-row,
+    body.only-en .section-title {
+      grid-template-columns: 1fr;
+    }
+    body.only-en .col-ar {
+      display: none;
+    }
+
+    body.only-ar .bilingual-row,
+    body.only-ar .section-title {
+      grid-template-columns: 1fr;
+    }
+    body.only-ar .col-en {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      .bilingual-row,
+      .section-title {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .col-ar {
+        border-top: 1px dashed var(--border);
+        padding-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <div class="toolbar-group" id="lang-controls">
+      <button type="button" data-mode="both" class="active">EN + AR</button>
+      <button type="button" data-mode="only-en">English</button>
+      <button type="button" data-mode="only-ar">عربي</button>
+    </div>
+    <div class="toolbar-group">
+      <button type="button" id="font-down">A-</button>
+      <button type="button" id="font-up">A+</button>
+      <button type="button" id="theme-toggle">🌓 Theme</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <header class="service-header">
+      <h1>Orthros on Sunday, December 06, 2026</h1>
+      <p><strong>Tone 2 / Eothinon 5</strong></p>
+      <p>St. Nicholas the Wonderworker, Archbishop of Myra in Lycia</p>
+    </header>
+
+    <div class="bilingual-row">
+      <div class="col-en"><span class="role">Priest:</span> Blessed is our God, always, now and ever, and unto ages of ages.</div>
+      <div class="col-ar"><span class="role">الكاهن:</span> تَبارَكَ اللهُ إلهُنا كلَّ حينٍ، الآنَ وَكُلَّ أَوانٍ وإلى دَهْرِ الدَّاهِرين.</div>
+    </div>
+
+    <div class="bilingual-row">
+      <div class="col-en"><span class="role">Choir:</span> Amen.</div>
+      <div class="col-ar"><span class="role">الجوقة:</span> آمين.</div>
+    </div>
+
+    <div class="bilingual-row">
+      <div class="col-en">
+        <span class="role">Priest:</span> Glory to Thee, our God, glory to Thee.<br>
+        O heavenly King, the Comforter, Spirit of Truth, Who art in all places, and fillest all things, Treasury of good things, and Giver of life, come, and dwell in us, and cleanse us from every stain; and save our souls, O good One.
+      </div>
+      <div class="col-ar">
+        <span class="role">الكاهن:</span> المَجْدُ لَكَ يا إلهَنا المَجْدُ لَك.<br>
+        أيُّها المَلِكُ السَّماويّ، المُعَزّي، روحُ الحَقّ، الحاضِرُ في كُلِّ مَكانٍ والمالِئُ الكُل، كَنْزُ الصَّالِحات، ورازِقُ الحَياة، هلُمَّ واسْكُنْ فينا وطَهِّرْنا مِنْ كُلِّ دَنَس، وخَلِّصْ أيُّها الصَّالِحُ نُفوسَنا.
+      </div>
+    </div>
+
+    <div class="bilingual-row">
+      <div class="col-en">
+        <span class="role">Reader:</span> Holy God, Holy Mighty, Holy Immortal: have mercy on us. <span class="rubric">(thrice)</span><br>
+        Glory to the Father and to the Son and to the Holy Spirit, both now and ever, and unto ages of ages. Amen.<br>
+        All-holy Trinity, have mercy on us. Lord, cleanse us from our sins. Master, pardon our iniquities. Holy One, visit and heal our infirmities for thy name’s sake.
+      </div>
+      <div class="col-ar">
+        <span class="role">القارئ:</span> قُدّوسٌ الله، قُدّوسٌ القَويّ، قُدّوسٌ الذي لا يَموتُ، ارحَمنا. <span class="rubric">(ثلاثًا)</span><br>
+        المَجدُ لِلآبِ والابنِ والرّوحِ القُدُس، الآنَ وَكُلَّ أَوانٍ وَإلى دَهرِ الدّاهِرينَ. آمين.<br>
+        أَيُّها الثّالوثُ القُدّوسُ ارْحَمنا، يا رَبُّ اغْفِرْ خَطايانا، يا سَيِّدُ تَجاوَزْ عَنْ سَيِّئاتِنا، يا قُدُّوسُ اطَّلِعْ واشْفِ أَمْراضَنا، مِنْ أَجلِ اسْمِكَ.
+      </div>
+    </div>
+
+    <div class="section-title">
+      <div class="col-en">Psalm 3</div>
+      <div class="col-ar">المزمور 3</div>
+    </div>
+
+    <div class="bilingual-row">
+      <div class="col-en">
+        O Lord, why are they multiplied that afflict me? Many rise up against me. Many say unto my soul: There is no salvation for him in his God. But Thou, O Lord, art my helper, my glory, and the lifter up of my head. I cried unto the Lord with my voice, and He heard me out of His holy mountain. I laid me down and slept; I awoke, for the Lord will help me.
+      </div>
+      <div class="col-ar">
+        يا رَبُّ لِماذا كَثُرَ الذين يُحْزِنونَني؟ كَثيرونَ قاموا عَلَيّ. كَثيرونَ يَقولونَ لِنَفْسي لا خَلاصَ لَهُ بِإِلهِه. وأَنْتَ يا رَبُّ، ناصِري ومَجْدي ورافِعُ رأسي. بِصَوْتي إلى الرَّبِّ صَرَخْتُ، فَأَجابَني مِنْ جَبَلِ قُدْسِه. أنا رَقَدْتُ ونِمْتُ ثُمَّ قُمْتُ، لأَنَّ الرَّبَّ يَنصُرُني.
+      </div>
+    </div>
+
+    <div class="section-title">
+      <div class="col-en">Resurrectional Apolytikion in Tone Two</div>
+      <div class="col-ar">أبوليتيكيون القيامة باللحنِ الثاني</div>
+    </div>
+
+    <div class="bilingual-row">
+      <div class="col-en">
+        When Thou didst descend unto death, O Life Immortal, then didst Thou slay Hades with the lightning of Thy Divinity. And when Thou didst also raise the dead out of the nethermost depths, all the powers in the Heavens cried out: O Life-giver, Christ our God, glory be to Thee.
+      </div>
+      <div class="col-ar">
+        عِنْدَما انْحَدَرْتَ إلى المَوْت، أيُّها الحَياةُ الذي لا يَموت، حينَئِذٍ أمَتَّ الجَحيمَ بِبَرْقِ لاهوتِك. وعِنْدَما أقَمْتَ الأمْواتَ مِنْ تَحْتِ الثَّرى، صَرَخَ نَحْوكَ جَميعُ القُوّاتِ السَّماويين: أيُّها المَسيحُ الإلهُ، مُعْطي الحَياةِ المَجْدُ لَك.
+      </div>
+    </div>
+
+    <div class="section-title">
+      <div class="col-en">Apolytikion for St. Nicholas in Tone Four</div>
+      <div class="col-ar">أبوليتيكيون لِلقِدّيسِ نيقولاوس باللحنِ الرابع</div>
+    </div>
+
+    <div class="bilingual-row">
+      <div class="col-en">
+        <span class="rubric">Glory to the Father and to the Son and to the Holy Spirit.</span><br>
+        Thy works of justice did reveal thee to thy community as a canon of faith, the likeness of humility and the teacher of abstinence, O thou Father and great Bishop Nicholas. Wherefore, by humility thou didst achieve exaltation, and by thy meekness wealth. Intercede, therefore, intercede with Christ that He will save our souls.
+      </div>
+      <div class="col-ar">
+        <span class="rubric">المَجْدُ للآبِ والإبنِ والروحِ القُدُس.</span><br>
+        لَقَدْ أظْهَرَتْكَ أفْعالُ الحقِّ لِرَعِيَّتِكَ قانوناً للإيمانِ، وصورَةً لِلْوَداعةِ، ومُعَلِّما لِلإمْساكِ، أيُّها الأبُ ورئيسُ الكَهَنَةِ نيقولاوس. فَلِذلكَ أحْرَزْتَ بالتَواضُعِ الرِّفْعَة، وبالمَسكَنَةِ الغِنى. فَتَشَفَّعْ إلى المسيحِ الإلهِ أنْ يُخَلِّصَ نفوسَنا.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      let currentSize = 17;
+
+      document.getElementById('font-down').addEventListener('click', function () {
+        currentSize = Math.max(13, currentSize - 1);
+        document.documentElement.style.setProperty('--font-size', currentSize + 'px');
+      });
+
+      document.getElementById('font-up').addEventListener('click', function () {
+        currentSize = Math.min(28, currentSize + 1);
+        document.documentElement.style.setProperty('--font-size', currentSize + 'px');
+      });
+
+      document.getElementById('theme-toggle').addEventListener('click', function () {
+        document.body.classList.toggle('dark');
+        this.classList.toggle('active');
+      });
+
+      const langButtons = document.querySelectorAll('#lang-controls button');
+      langButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const mode = btn.getAttribute('data-mode');
+          document.body.classList.remove('only-en', 'only-ar');
+          langButtons.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+
+          if (mode === 'only-en' || mode === 'only-ar') {
+            document.body.classList.add(mode);
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

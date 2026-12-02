@@ -87,6 +87,13 @@ function comparable(value) {
 
 
 
+// v1.1.2: nu adăugăm Sunday fără glas; păstrăm subtitlul autentic.
+function buildFeastTitle(heading, subtitle) {
+  const sunday = /\bSunday\b/i.test(heading);
+  const tone = heading.match(/\bTone\s+(\d+)\b/i);
+  return sunday && tone ? `Sunday Tone ${tone[1]}, ${subtitle}` : subtitle;
+}
+
 function extractTitle(rtfPath, date) {
 
   /*
@@ -212,27 +219,11 @@ function extractTitle(rtfPath, date) {
 
 
 
-  // Pentru duminici adaugă Sunday Tone N.
-
-  const sunday = /\bSunday\b/i.test(heading);
-
-  const tone = heading.match(/\bTone\s+(\d+)\b/i);
-
-
-
-  const prefix = sunday
-
-    ? `Sunday${tone ? ` Tone ${tone[1]}` : ""}, `
-
-    : "";
-
-
-
-  return safeTitle(prefix + subtitle);
+  return safeTitle(buildFeastTitle(heading, subtitle));
 
 }
 
 
 
 
-export { clean, safeTitle, comparable, extractTitle };
+export { clean, safeTitle, comparable, extractTitle, buildFeastTitle };

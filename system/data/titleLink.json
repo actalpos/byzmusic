@@ -1993,6 +1993,22 @@
     "feast": "- St Gregory the Theologian",
     "feastId": "25-01"
   },
+  "EXAPOSTEILARIA & THEOTOKION FOR ST. NICHOLAS IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1sz_0ZTkXDnSdcKxbwj2CUQE3sp-o7p6N/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-2nd-AA-Orthros-Nicholas the wonderworker, archbishop of Myra in Lycia.pdf",
+        "description": "<b>THE EXAPOSTEILARIA &amp; THEOTOKION FOR ST. NICHOLAS IN TONE TWO (**</b><i><b>Hearken, ye women</b></i><b>**) | Archdiocese</b>",
+        "automelon": "HEARKEN YE WOMEN",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
+      }
+    ]
+  },
   "EXAPOSTEILARIA AND THEOTOKION FOR SOULS SATURDAY": {
     "url": "https://drive.google.com/file/d/1E8Catx6PgC2MeZGfKdrfJgPcBkxww5qz/view?usp=drivesdk",
     "name": "9 Exaposteilarion-3rd-AA-EN-W-SaturdaySouls.pdf",
@@ -5247,6 +5263,22 @@
       }
     ]
   },
+  "[APL] APOLYTIKION FOR ST. NICHOLAS TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1YNNQuIrLdDZbIptqqlIaBUJ0GhtQtKUo/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-SA-Vespers-Nicholas the wonderworker, archbishop of Myra in Lycia.pdf",
+        "description": "[APL] <b>APOLYTIKION FOR ST. NICHOLAS<br />IN TONE FOUR | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
+      }
+    ]
+  },
   "[APL] APOLYTIKION OF ST. ANDREW THE APOSTLE TONE FOUR": {
     "type": "multi",
     "versions": [
@@ -5615,6 +5647,22 @@
         "periodId": "menaion",
         "feast": "The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
         "feastId": "10-11-17"
+      }
+    ]
+  },
+  "[LT] DOXASTICON & THEOTOKION OF THE LITIA PROCESSION TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1qvgqHBg9mRbAClX-Pfi1GRkyAx9t_643/view?usp=drivesdk",
+        "name": "08 LitiaDoxastikon-?-GC-Vespers-Nicholas the wonderworker, archbishop of Myra in Lycia.pdf",
+        "description": "[LT] <b>DOXASTICON &amp; THEOTOKION OF THE LITIA PROCESSION IN TONE EIGHT | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
       }
     ]
   },
@@ -6938,14 +6986,14 @@
     "versions": [
       {
         "label": "Karam",
-        "url": "https://drive.google.com/file/d/1jy9I4qetB6ym2tWmP_Yo7DyqeW0hGGEc/view?usp=drivesdk",
-        "name": "10 AfterPsalm50Troparia-2nd.pdf",
-        "description": "[O] FESTAL TROPARIA AFTER PSALM 50 IN TONE TWO | Karam",
+        "url": "https://drive.google.com/file/d/1CwYWAUYdnNjSHuVxynZGYcsQRw-EwMA_/view?usp=drivesdk",
+        "name": "23 AfterPsalm50-2nd-Karam-Orthros-StRaphaelOfBrooklyn.pdf",
+        "description": "[O] FESTAL TROPARIA AFTER PSALM 50 IN TONE TWO | Karam",
         "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
-        "periodId": "octoechos",
-        "feast": "",
-        "feastId": "Sunday"
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 07 St Raphael Of Brooklyn",
+        "periodId": "menaion",
+        "feast": "St Raphael Of Brooklyn",
+        "feastId": "07-11"
       },
       {
         "label": "Creemens",
@@ -7332,6 +7380,22 @@
         "periodId": "menaion",
         "feast": "St Apostle Luke",
         "feastId": "18-10"
+      }
+    ]
+  },
+  "[O] [PR] FOR ST. NICHOLAS TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1XLUpCxorgeZodKKmUzRhsJBypD8XQk9B/view?usp=drivesdk",
+        "name": "26 Praises-1st-AA-Orthros-Nicholas the wonderworker, archbishop of Myra in Lycia.pdf",
+        "description": "[O] [PR] <b>For St. Nicholas in Tone One<br />(**</b><i><b>Thou art the joy</b></i><b>**) | Archdiocese</b>",
+        "automelon": "THOU ART THE JOY",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
       }
     ]
   },
@@ -7955,17 +8019,6 @@
     "type": "multi",
     "versions": [
       {
-        "label": "St Anthony",
-        "url": "https://drive.google.com/file/d/1oAWJgS4SUB2UpE2_wf_UmtWeCQuncGXF/view?usp=drivesdk",
-        "name": "17 Theotokion-pl4th-DoxastikonEothion.pdf",
-        "description": "[O] [PR] THEOTOKION IN TONE EIGHT | St Anthony",
-        "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
-        "periodId": "octoechos",
-        "feast": "",
-        "feastId": "Sunday"
-      },
-      {
         "label": "El Massih",
         "url": "https://drive.google.com/file/d/1KCYWDa6nv3Vap8ixwjHH_vLsWDVHM4dY/view?usp=drivesdk",
         "name": "28 PraisesDoxastikonTheotokion-O Lady do thou receive-pl4th-ElMassih-W.pdf",
@@ -7975,23 +8028,23 @@
         "periodId": "menaion",
         "feast": "Repose St John Theologian",
         "feastId": "26-09"
+      },
+      {
+        "label": "St Anthony",
+        "url": "https://drive.google.com/file/d/1oAWJgS4SUB2UpE2_wf_UmtWeCQuncGXF/view?usp=drivesdk",
+        "name": "17 Theotokion-pl4th-DoxastikonEothion.pdf",
+        "description": "[O] [PR] THEOTOKION IN TONE EIGHT | St Anthony",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
       }
     ]
   },
   "[O] [PR] THEOTOKION TONE FIVE": {
     "type": "multi",
     "versions": [
-      {
-        "label": "St Anthony",
-        "url": "https://drive.google.com/file/d/1FTV1izeSwfyyDHmWBX5twH5CAc9CW3zW/view?usp=drivesdk",
-        "name": "17 Theotokion-pl1st-DoxastikonEothion.pdf",
-        "description": "[O] [PR] THEOTOKION IN TONE FIVE | St Anthony",
-        "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
-        "periodId": "octoechos",
-        "feast": "",
-        "feastId": "Sunday"
-      },
       {
         "label": "El Massih",
         "url": "https://drive.google.com/file/d/1H6Pz_hgx0flmUlSc6H90LC4Vwxb3w_KL/view?usp=drivesdk",
@@ -8002,6 +8055,17 @@
         "periodId": "menaion",
         "feast": "Nektarios of Aegina and Pentapolis, the Wonderworker",
         "feastId": "09-11"
+      },
+      {
+        "label": "St Anthony",
+        "url": "https://drive.google.com/file/d/1FTV1izeSwfyyDHmWBX5twH5CAc9CW3zW/view?usp=drivesdk",
+        "name": "17 Theotokion-pl1st-DoxastikonEothion.pdf",
+        "description": "[O] [PR] THEOTOKION IN TONE FIVE | St Anthony",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
       }
     ]
   },
@@ -8588,6 +8652,22 @@
       }
     ]
   },
+  "[V] [AP] DOXASTICON FOR FOREFEAST OF THE NATIVITY TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1lf5rB-t1S1KH0Jpc963RdBoMRf8xUu6i/view?usp=drivesdk",
+        "name": "06 ApostichaForefeastDoxasyikon-gc.pdf",
+        "description": "[V] [AP] <b>DOXASTICON FOR FOREFEAST OF<br />THE NATIVITY IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
+      }
+    ]
+  },
   "[V] [AP] DOXASTICON FOR PENTECOST TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -8697,6 +8777,22 @@
         "periodId": "menaion",
         "feast": "Nektarios of Aegina and Pentapolis, the Wonderworker",
         "feastId": "09-11"
+      }
+    ]
+  },
+  "[V] [AP] DOXASTICON FOR ST. NICHOLAS TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/13nkkmJmC9hSsQw10y-sNrTVykQS5j9Ht/view?usp=drivesdk",
+        "name": "05 ApostichaDoxastikon-1206-nicholas-GC.pdf",
+        "description": "[V] [AP] <b>DOXASTICON FOR ST. NICHOLAS<br />IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
       }
     ]
   },
@@ -9392,6 +9488,22 @@
       }
     ]
   },
+  "[V] [LIHC] ALSO FOR ST. NICHOLAS TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "B Crow",
+        "url": "https://drive.google.com/file/d/10ySOdQjTNgSL9pLbbBSzUySeYChmPr7h/view?usp=drivesdk",
+        "name": "01 LihcSticheras-2nd-BC-Vespers-Nicholas the wonderworker, archbishop of Myra in Lycia.pdf",
+        "description": "[V] [LIHC] <b>Also for St. Nicholas in Tone Two<br />(**</b><i><b>With what fair crowns</b></i><b>**) | B Crow</b>",
+        "automelon": "WITH WHAT FAIR CROWNS",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
+      }
+    ]
+  },
   "[V] [LIHC] DOXASTICON FOR ALL SAINTS TONE SIX": {
     "type": "multi",
     "versions": [
@@ -9576,6 +9688,22 @@
         "periodId": "menaion",
         "feast": "St Apostle Luke",
         "feastId": "18-10"
+      }
+    ]
+  },
+  "[V] [LIHC] DOXASTICON FOR ST. NICHOLAS TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "B Crow",
+        "url": "https://drive.google.com/file/d/17ZBsfGUSW3yxy-iaMiCV93mgj_1ENFhE/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-2nd-BC-Vespers-Nicholas the wonderworker, archbishop of Myra in Lycia.pdf",
+        "description": "[V] [LIHC] <b>DOXASTICON FOR ST. NICHOLAS<br />IN TONE SIX | B Crow</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
       }
     ]
   },
@@ -10181,6 +10309,22 @@
         "periodId": "menaion",
         "feast": "Nektarios of Aegina and Pentapolis, the Wonderworker",
         "feastId": "09-11"
+      }
+    ]
+  },
+  "[V] [LIHC] FOR ST. NICHOLAS TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1J5XlOQsrDENGjF6qu4RsLAIVbbXUEG8Z/view?usp=drivesdk",
+        "name": "01 LihcSticheras-2nd-AA-Vespers-Nicholas the wonderworker, archbishop of Myra in Lycia.pdf",
+        "description": "[V] [LIHC] <b>For St. Nicholas in Tone Two<br />(**</b><i><b>When he took Thee</b></i><b>**) | Archdiocese</b>",
+        "automelon": "WHEN HE TOOK THEE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
       }
     ]
   },
