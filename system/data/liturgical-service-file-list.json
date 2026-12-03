@@ -1326,6 +1326,30 @@
     "file": "Service_Texts/2026/11 November/30 The Holy Apostle Andrew the First-Called/Nov 30 READ.html"
   },
   {
+    "date": "2026-12-04",
+    "title": "Dec 03 Bilingual LITART",
+    "order": -1,
+    "file": "Service_Texts/2026/12 December/04 Great-martyr Barbara & Venerable John of Damascus/Dec 03 Bilingual LITART.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Dec 03 Bilingual VESP",
+    "order": -1,
+    "file": "Service_Texts/2026/12 December/04 Great-martyr Barbara & Venerable John of Damascus/Dec 03 Bilingual VESP.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Dec 04 Bilingual ORTHROS",
+    "order": -1,
+    "file": "Service_Texts/2026/12 December/04 Great-martyr Barbara & Venerable John of Damascus/Dec 04 Bilingual ORTHROS.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Dec 04 Bilingual READ",
+    "order": -1,
+    "file": "Service_Texts/2026/12 December/04 Great-martyr Barbara & Venerable John of Damascus/Dec 04 Bilingual READ.html"
+  },
+  {
     "date": "2026-12-06",
     "title": "Dec 05 2026 Bilingual LITART",
     "order": -1,
@@ -1348,11 +1372,5 @@
     "title": "Dec 06 2026 Bilingual READ",
     "order": -1,
     "file": "Service_Texts/2026/12 December/06 Nicholas the wonderworker, archbishop of Myra in Lycia/Dec 06 2026 Bilingual READ.html"
-  },
-  {
-    "date": "2026-12-06",
-    "title": "test",
-    "order": -1,
-    "file": "Service_Texts/2026/12 December/06 Nicholas the wonderworker, archbishop of Myra in Lycia/test.html"
   }
 ]

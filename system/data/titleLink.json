@@ -2113,6 +2113,22 @@
       }
     ]
   },
+  "EXAPOSTEILARION & THEOTOKION FROM THE MENAION IN TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1N4daYpfg3pW9AbDkCO_-w5gciXbb2ZiL/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-3rd-AA-Orthros-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "<b>EXAPOSTEILARION &amp; THEOTOKION FROM THE MENAION IN TONE THREE<br /></b>(**<i>While standing in the Temple’s courts</i>**) | Archdiocese",
+        "automelon": "WHILE STANDING IN THE TEMPLE’S COURTS",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
+      }
+    ]
+  },
   "EXAPOSTEILARION & THEOTOKION OF ALL SAINTS IN TONE TWO": {
     "url": "https://drive.google.com/file/d/1WPWyaWYx3cGFoWv_ICmbYehRAtogDVxT/view?usp=drivesdk",
     "name": "23 Exaposteilarion-2nd-AA-Orthros-SundayOfAllSaints.pdf",
@@ -5295,6 +5311,38 @@
       }
     ]
   },
+  "[APL] APOLYTIKION OF ST. BARBARA TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/175NXMemVcHqV2bJ5SeRA8DYsmYkz5Yhw/view?usp=drivesdk",
+        "name": "08 Apolytikion-3rd-CK-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "[APL] <b>APOLYTIKION OF ST. BARBARA<br />IN TONE EIGHT | Karam</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF ST. JOHN OF DAMASCUS TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1f0K5CH90rOf5OFdLfxcRWgh7wd6u6sJH/view?usp=drivesdk",
+        "name": "08 Apolytikion-pl4th-JEM-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "[APL] <b>APOLYTIKION OF ST. JOHN OF DAMASCUS IN TONE THREE</b><b> | El Massih</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
+      }
+    ]
+  },
   "[APL] APOLYTIKION OF ST. KATHERINE THE GREAT-MARTYR TONE FIVE": {
     "type": "multi",
     "versions": [
@@ -7212,6 +7260,22 @@
       }
     ]
   },
+  "[O] [PR] DOXASTICON FOR ST. BARBARA TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1o9IjDo9HhVNKOnYb2EWTGHzZE0H3BrzF/view?usp=drivesdk",
+        "name": "12-4-Saint-Barbara-All-Orthros-Hymns-GC-PraisesDoastikon.pdf",
+        "description": "[O] [PR] <b>DOXASTICON FOR ST. BARBARA<br />IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
+      }
+    ]
+  },
   "[O] [PR] DOXASTICON OF FOREFEAST OF THE NATIVITY TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -7300,6 +7364,22 @@
         "periodId": "menaion",
         "feast": "The Holy Apostle Andrew the First-Called",
         "feastId": "30-11"
+      }
+    ]
+  },
+  "[O] [PR] FOR ST. BARBARA TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1bkhQP25ep-UYwbyuZVg8N3ZuQJ67qlNt/view?usp=drivesdk",
+        "name": "26 Praises-?-GC-Orthros-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "[O] [PR] <b>For St. Barbara in Tone One | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
       }
     ]
   },
@@ -7706,6 +7786,22 @@
         "periodId": "menaion",
         "feast": "John Chrysostom, archbishop of Constantinople",
         "feastId": "13-11"
+      }
+    ]
+  },
+  "[O] [PR] THE DOXASTICON FOR ST. NICHOLAS TONE FIVE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/158IZx1GYjHF7QV_2TsIH6m0XIOZ0M-lC/view?usp=drivesdk",
+        "name": "27 PraisesDoxastikon-1st-GC-Orthros-Nicholas the wonderworker, archbishop of Myra in Lycia.pdf",
+        "description": "[O] [PR] <b>THE Doxasticon FOR ST. NICHOLAS in Tone FIVE | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
       }
     ]
   },
@@ -8190,14 +8286,14 @@
     "versions": [
       {
         "label": "Creemens",
-        "url": "https://drive.google.com/file/d/1r-UjSH4jfbDY4jbDfohMX9_9leGj9Egy/view?usp=drivesdk",
-        "name": "25 PostPsalm50-1st-GC-The Holy Apostle Andrew.pdf",
-        "description": "[O] [PS50] FESTAL TROPARIA AFTER PSALM 50 IN TONE TWO | Creemens",
+        "url": "https://drive.google.com/file/d/1ps0iMrRFFhqrD3MzfMZNPE7jaylsHx9i/view?usp=drivesdk",
+        "name": "23 AfterPsalm50Hymns-?-GC-Orthros-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "[O] [PS50]  <b>FESTAL TROPARIA</b><b> AFTER PSALM 50 IN TONE TWO | Creemens</b>",
         "automelon": "",
-        "path": "MyPrivateEnglishMusic / Menaion / 03 November / 30 The Holy Apostle Andrew the First-Called",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
         "periodId": "menaion",
-        "feast": "The Holy Apostle Andrew the First-Called",
-        "feastId": "30-11"
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
       }
     ]
   },
@@ -8491,6 +8587,22 @@
       }
     ]
   },
+  "[V] [AP] APOSTICHA FOR ST. JOHN OF DAMASCUS TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1so6TLl_9p5O2wepa68g0s8k0w-xfF7dI/view?usp=drivesdk",
+        "name": "06 Aposticha-pl4th-JEM-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "[V] [AP] <b>APOSTICHA </b><b>FOR ST. JOHN OF DAMASCUS</b><b> IN TONE EIGHT<br />(**</b><i><b>O strange wonder</b></i><b>**) | El Massih</b>",
+        "automelon": "O STRANGE WONDER",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
+      }
+    ]
+  },
   "[V] [AP] APOSTICHA FOR THE AFTER-FEAST TONE TWO": {
     "type": "multi",
     "versions": [
@@ -8729,6 +8841,22 @@
         "periodId": "menaion",
         "feast": "July St Profet Elijah",
         "feastId": "20-07"
+      }
+    ]
+  },
+  "[V] [AP] DOXASTICON FOR ST. JOHN OF DAMASCUS TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1iq_LnRByJT3dd1qgRpBnZx1aBWoBw4BI/view?usp=drivesdk",
+        "name": "07 ApostichaDoxastikon-1st-GC-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "[V] [AP] <b>DOXASTICON FOR ST. JOHN OF DAMASCUS IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
       }
     ]
   },
@@ -9584,6 +9712,22 @@
       }
     ]
   },
+  "[V] [LIHC] DOXASTICON FOR ST. BARBARA TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1MKmGhyqI56l7G0mwfXrSau2kXS5ZkKwa/view?usp=drivesdk",
+        "name": "04 Saints-Barbara-and-John-of-Damascus-Vespers-lihc-doxastikon-gc.pdf",
+        "description": "[V] [LIHC] <b>DOXASTICON FOR ST. BARBARA<br />IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
+      }
+    ]
+  },
   "[V] [LIHC] DOXASTICON FOR ST. DEMETRIOS TONE SIX": {
     "type": "multi",
     "versions": [
@@ -10184,6 +10328,22 @@
       }
     ]
   },
+  "[V] [LIHC] FOR ST. BARBARA TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1mzqHxZfJwxIB4GWl_7xTPOuekWRSLnQh/view?usp=drivesdk",
+        "name": "01 LihcSticheras-2nd-AA-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "<b>[V] [LIHC] For St. Barbara in Tone Two<br />(**</b><i><b>When he took Thee</b></i><b>**) | Archdiocese</b>",
+        "automelon": "WHEN HE TOOK THEE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
+      }
+    ]
+  },
   "[V] [LIHC] FOR ST. DEMETRIOS TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -10229,6 +10389,22 @@
         "periodId": "menaion",
         "feast": "The Holy Apostle James",
         "feastId": "23-10"
+      }
+    ]
+  },
+  "[V] [LIHC] FOR ST. JOHN OF DAMASCUS TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/14jjH02kNqlRjydsnIAAhvrK4l6GY0B8v/view?usp=drivesdk",
+        "name": "01 LihcSticheras-pl4th-JEM-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "[V] [LIHC] <b>For St. John of Damascus in Tone Eight (**</b><i><b>What shall we now call you</b></i><b>**) | El Massih</b>",
+        "automelon": "WHAT SHALL WE NOW CALL YOU",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
       }
     ]
   },
@@ -11202,6 +11378,22 @@
       }
     ]
   },
+  "[V] [LIHC] ثيوطوكية من المعزي باللحنِ الثاني": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Murr",
+        "url": "https://drive.google.com/file/d/1TUrXxZBtTtsIb6D5DhlOUxIBjLbWxkeZ/view?usp=drivesdk",
+        "name": "03 Dogmatic Theotokion 2nd.pdf",
+        "description": "[V] [LIHC] <b>ثيوطوكية</b><b> </b><b>من</b><b> </b><b>المعزي</b><b> </b><b>باللحنِ</b><b> </b><b>الثاني | El Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
   "[V] [LIHC] ذُكصا للصَليب المُقَدَّس باللحنِ الثاني": {
     "type": "multi",
     "versions": [
@@ -11242,6 +11434,38 @@
         "periodId": "menaion",
         "feast": "- Exaltation of the Holy Cross",
         "feastId": "14-09"
+      }
+    ]
+  },
+  "[V] [LIHC] للقيامة باللحنِ الثاني": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Murr",
+        "url": "https://drive.google.com/file/d/1GDz2MuEc4eNEv1ANO9ly55tN2jXYMyMl/view?usp=drivesdk",
+        "name": "02 Stichera 2nd.pdf",
+        "description": "[V] [LIHC] <b>للقيامة</b><b> </b><b>باللحنِ</b><b> </b><b>الثاني | El Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
+  "[V] [LIHC] يا ربِّ إليكَ صَرَخت باللحنِ الثاني": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Murr",
+        "url": "https://drive.google.com/file/d/1_wXHBIaYFmoRg-KysFDJIV1jc8dzJONE/view?usp=drivesdk",
+        "name": "01 Lord I have cried 2nd.pdf",
+        "description": "[V] [LIHC] <b>\"</b><b>يا</b><b> </b><b>ربِّ</b><b> </b><b>إليكَ</b><b> </b><b>صَرَخت</b><b>\" </b><b>باللحنِ</b><b> </b><b>الثاني | El Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
       }
     ]
   },
@@ -11348,6 +11572,22 @@
     "periodId": "menaion",
     "feast": "- Exaltation of the Holy Cross",
     "feastId": "14-09"
+  },
+  "الله الرَّبُّ باللحنِ الثامِن": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El-Murr",
+        "url": "https://drive.google.com/file/d/1cV8oWkIurXcBL89L4judWJlNiC7tddlR/view?usp=drivesdk",
+        "name": "الله الرب ظهر.pdf",
+        "description": "<b>\"</b><b>الله</b><b> </b><b>الرَّبُّ</b><b>\" </b><b>باللحنِ</b><b> </b><b>الثامِن | El-Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Orthros / 1 God Is The Lord",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
   },
   "بروكيمنُن للعيدِ باللحنِ الرابِع": {
     "url": "https://drive.google.com/file/d/1jL4sXnw4wbQOJ8FFRCxuonv6gK-l84dX/view?usp=drivesdk",
