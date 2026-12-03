@@ -1478,6 +1478,22 @@
       }
     ]
   },
+  "DOXASTICON FOR ST. JOHN OF DAMASCUS IN TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1iq_LnRByJT3dd1qgRpBnZx1aBWoBw4BI/view?usp=drivesdk",
+        "name": "07 ApostichaDoxastikon-1st-GC-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "<b>DOXASTICON FOR ST. JOHN OF DAMASCUS IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "periodId": "menaion",
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
+      }
+    ]
+  },
   "DOXASTICON FOR THE ASCENSION IN TONE FOUR": {
     "type": "multi",
     "versions": [
@@ -5316,8 +5332,8 @@
     "versions": [
       {
         "label": "Karam",
-        "url": "https://drive.google.com/file/d/175NXMemVcHqV2bJ5SeRA8DYsmYkz5Yhw/view?usp=drivesdk",
-        "name": "08 Apolytikion-3rd-CK-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "url": "https://drive.google.com/file/d/1f0K5CH90rOf5OFdLfxcRWgh7wd6u6sJH/view?usp=drivesdk",
+        "name": "08 Apolytikion-pl4th-JEM-Vespers-Great-martyr Barbara.pdf",
         "description": "[APL] <b>APOLYTIKION OF ST. BARBARA<br />IN TONE EIGHT | Karam</b>",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
@@ -5332,8 +5348,8 @@
     "versions": [
       {
         "label": "El Massih",
-        "url": "https://drive.google.com/file/d/1f0K5CH90rOf5OFdLfxcRWgh7wd6u6sJH/view?usp=drivesdk",
-        "name": "08 Apolytikion-pl4th-JEM-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "url": "https://drive.google.com/file/d/175NXMemVcHqV2bJ5SeRA8DYsmYkz5Yhw/view?usp=drivesdk",
+        "name": "08 Apolytikion-3rd-CK-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
         "description": "[APL] <b>APOLYTIKION OF ST. JOHN OF DAMASCUS IN TONE THREE</b><b> | El Massih</b>",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
@@ -8841,22 +8857,6 @@
         "periodId": "menaion",
         "feast": "July St Profet Elijah",
         "feastId": "20-07"
-      }
-    ]
-  },
-  "[V] [AP] DOXASTICON FOR ST. JOHN OF DAMASCUS TONE SIX": {
-    "type": "multi",
-    "versions": [
-      {
-        "label": "Creemens",
-        "url": "https://drive.google.com/file/d/1iq_LnRByJT3dd1qgRpBnZx1aBWoBw4BI/view?usp=drivesdk",
-        "name": "07 ApostichaDoxastikon-1st-GC-Vespers-Great-martyr Barbara & Venerable John of Damascus.pdf",
-        "description": "[V] [AP] <b>DOXASTICON FOR ST. JOHN OF DAMASCUS IN TONE SIX | Creemens</b>",
-        "automelon": "",
-        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
-        "periodId": "menaion",
-        "feast": "Great-martyr Barbara & Venerable John of Damascus",
-        "feastId": "04-12"
       }
     ]
   },
