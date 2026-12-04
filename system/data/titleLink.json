@@ -2033,6 +2033,22 @@
     "automelon": "",
     "periodId": "triodion"
   },
+  "EXAPOSTEILARIA AND THEOTOKION FOR ST. SABA IN TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1k9yi3y209GUJs0KlvT7dirh4GwqgZMEt/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-3rd-AA-Orthros-God-bearing Father Saba the Sanctified.pdf",
+        "description": "<b>EXAPOSTEILARIA AND THEOTOKION FOR ST. SABA IN TONE THREE | Archdiocese</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
+      }
+    ]
+  },
   "EXAPOSTEILARIA FOR LAZARUS SATURDAY IN TONE THREE": {
     "type": "multi",
     "versions": [
@@ -3847,6 +3863,22 @@
       }
     ]
   },
+  "KATHISMATA HYMNS OF ST. SABA": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1Qm1n0Wnlwmi4g1adigScyRX5K5I4SXkw/view?usp=drivesdk",
+        "name": "21 Kathismata-AA-Orthros-God-bearing Father Saba the Sanctified.pdf",
+        "description": "<b>KATHISMATA HYMNS OF ST. SABA | Archdiocese</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
+      }
+    ]
+  },
   "KATHISMATA HYMNS OF THE BAPTIST’S BEHEADING": {
     "type": "multi",
     "versions": [
@@ -4773,6 +4805,22 @@
     "feast": "St Julian",
     "feastId": "06-02"
   },
+  "PROKEIMENON FOR ST. SABA IN TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Kazan",
+        "url": "https://drive.google.com/file/d/1AFr0FnCrBu00t0CJS950IwyDN_MhVpcs/view?usp=drivesdk",
+        "name": "prokeimenon-precious_in_the_sight_of_the_lord.pdf",
+        "description": "<b>PROKEIMENON FOR ST. SABA<br />IN TONE FOUR | Kazan</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
+      }
+    ]
+  },
   "PROKEIMENON FOR THE ASCENSION IN TONE FOUR": {
     "url": "https://drive.google.com/file/d/14ns3pTVhXSlA54JSy5Aw8JaThTCSGiRu/view?usp=drivesdk",
     "name": "21 Prokeimenon-4th-Orthros-Ascension-W.pdf",
@@ -5372,6 +5420,22 @@
         "periodId": "menaion",
         "feast": "Leave-Taking (Apodosis) of Entrance of Theotokos",
         "feastId": "25-11"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF ST. SABA THE SANCTIFIED TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/1FdJrxGMzTdbaUVUM_P4yd27jachpROn_/view?usp=drivesdk",
+        "name": "08 Apolytikion-3rd-CK-Vespers-God-bearing Father Saba the Sanctified.pdf",
+        "description": "[APL] <b>APOLYTIKION OF ST. SABA THE SANCTIFIED IN TONE THREE | Karam</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
       }
     ]
   },
@@ -7050,14 +7114,14 @@
     "versions": [
       {
         "label": "Karam",
-        "url": "https://drive.google.com/file/d/1CwYWAUYdnNjSHuVxynZGYcsQRw-EwMA_/view?usp=drivesdk",
-        "name": "23 AfterPsalm50-2nd-Karam-Orthros-StRaphaelOfBrooklyn.pdf",
-        "description": "[O] FESTAL TROPARIA AFTER PSALM 50 IN TONE TWO | Karam",
+        "url": "https://drive.google.com/file/d/1jy9I4qetB6ym2tWmP_Yo7DyqeW0hGGEc/view?usp=drivesdk",
+        "name": "10 AfterPsalm50Troparia-2nd.pdf",
+        "description": "[O] FESTAL TROPARIA AFTER PSALM 50 IN TONE TWO | Karam",
         "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 07 St Raphael Of Brooklyn",
-        "periodId": "menaion",
-        "feast": "St Raphael Of Brooklyn",
-        "feastId": "07-11"
+        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
       },
       {
         "label": "Creemens",
@@ -7511,6 +7575,22 @@
       }
     ]
   },
+  "[O] [PR] FOR ST. SABA TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1ah_XmDjIgFiXgIwj1JL2SNzOT8f2AOiG/view?usp=drivesdk",
+        "name": "26 Praises-1st-AA-Orthros-God-bearing Father Saba the Sanctified.pdf",
+        "description": "[O] [PR] <b>For St. Saba in Tone One | Archdiocese</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
+      }
+    ]
+  },
   "[O] [PR] FOR THE ARCHANGEL MICHAEL TONE ONE": {
     "type": "multi",
     "versions": [
@@ -7837,6 +7917,22 @@
       }
     ]
   },
+  "[O] [PR] THE DOXASTICON FOR ST. SABA TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1Ez-bzwt6kbY5dNdENRFIhqlgbAWtIh0U/view?usp=drivesdk",
+        "name": "26 Praises-pl2nd-JEM-Orthros-God-bearing Father Saba the Sanctified.pdf",
+        "description": "[O] [PR] <b>THE DOXASTICON FOR ST. SABA<br />IN TONE SIX | El Massih</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
+      }
+    ]
+  },
   "[O] [PR] THE DOXASTICON FOR THE ARCHANGEL MICHAEL TONE FIVE": {
     "type": "multi",
     "versions": [
@@ -8131,17 +8227,6 @@
     "type": "multi",
     "versions": [
       {
-        "label": "El Massih",
-        "url": "https://drive.google.com/file/d/1KCYWDa6nv3Vap8ixwjHH_vLsWDVHM4dY/view?usp=drivesdk",
-        "name": "28 PraisesDoxastikonTheotokion-O Lady do thou receive-pl4th-ElMassih-W.pdf",
-        "description": "[O] [PR] THEOTOKION IN TONE EIGHT | El Massih",
-        "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 01 September / 26 Repose St John Theologian",
-        "periodId": "menaion",
-        "feast": "Repose St John Theologian",
-        "feastId": "26-09"
-      },
-      {
         "label": "St Anthony",
         "url": "https://drive.google.com/file/d/1oAWJgS4SUB2UpE2_wf_UmtWeCQuncGXF/view?usp=drivesdk",
         "name": "17 Theotokion-pl4th-DoxastikonEothion.pdf",
@@ -8151,23 +8236,23 @@
         "periodId": "octoechos",
         "feast": "",
         "feastId": "Sunday"
+      },
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1KCYWDa6nv3Vap8ixwjHH_vLsWDVHM4dY/view?usp=drivesdk",
+        "name": "28 PraisesDoxastikonTheotokion-O Lady do thou receive-pl4th-ElMassih-W.pdf",
+        "description": "[O] [PR] THEOTOKION IN TONE EIGHT | El Massih",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 01 September / 26 Repose St John Theologian",
+        "periodId": "menaion",
+        "feast": "Repose St John Theologian",
+        "feastId": "26-09"
       }
     ]
   },
   "[O] [PR] THEOTOKION TONE FIVE": {
     "type": "multi",
     "versions": [
-      {
-        "label": "El Massih",
-        "url": "https://drive.google.com/file/d/1H6Pz_hgx0flmUlSc6H90LC4Vwxb3w_KL/view?usp=drivesdk",
-        "name": "26 PraisesTheotokion-pl1st-ElMassih-Orthros-StNektarios.pdf",
-        "description": "[O] [PR] <b>THEOTOKION IN TONE FIVE | El Massih</b>",
-        "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 09 Nektarios of Aegina and Pentapolis, the Wonderworker",
-        "periodId": "menaion",
-        "feast": "Nektarios of Aegina and Pentapolis, the Wonderworker",
-        "feastId": "09-11"
-      },
       {
         "label": "St Anthony",
         "url": "https://drive.google.com/file/d/1FTV1izeSwfyyDHmWBX5twH5CAc9CW3zW/view?usp=drivesdk",
@@ -8178,6 +8263,17 @@
         "periodId": "octoechos",
         "feast": "",
         "feastId": "Sunday"
+      },
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1H6Pz_hgx0flmUlSc6H90LC4Vwxb3w_KL/view?usp=drivesdk",
+        "name": "26 PraisesTheotokion-pl1st-ElMassih-Orthros-StNektarios.pdf",
+        "description": "[O] [PR] <b>THEOTOKION IN TONE FIVE | El Massih</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 09 Nektarios of Aegina and Pentapolis, the Wonderworker",
+        "periodId": "menaion",
+        "feast": "Nektarios of Aegina and Pentapolis, the Wonderworker",
+        "feastId": "09-11"
       }
     ]
   },
@@ -8983,6 +9079,22 @@
       }
     ]
   },
+  "[V] [AP] DOXASTICON FOR ST. SABA TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1A3tNBx3ZxfihM3sdEgPPse--gM8bdFrS/view?usp=drivesdk",
+        "name": "06 ApostichaDoxastikon-pl4th-JEM-Vespers-God-bearing Father Saba the Sanctified.pdf",
+        "description": "[V] [AP] <b>DOXASTICON FOR ST. SABA<br />IN TONE EIGHT | El Massih</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
+      }
+    ]
+  },
   "[V] [AP] DOXASTICON FOR ST. SOPHIA AND HER DAUGHTERS TONE SIX": {
     "type": "multi",
     "versions": [
@@ -9360,6 +9472,22 @@
         "periodId": "menaion",
         "feast": "St Raphael Of Brooklyn",
         "feastId": "07-11"
+      }
+    ]
+  },
+  "[V] [AP] THE APOSTICHA FOR ST. SABA TONE FIVE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1LMdR3Wz8gDawolwD_PhMneHhGRM18w8i/view?usp=drivesdk",
+        "name": "06 Aposticha-pl1st-JEM-Vespers-God-bearing Father Saba the Sanctified.pdf",
+        "description": "[V] [AP] <b>THE APOSTICHA FOR ST. SABA IN TONE FIVE (**</b><i><b>The original melody</b></i><b>**) | El Massih</b>",
+        "automelon": "ORIGINAL MELODY",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
       }
     ]
   },
@@ -10237,6 +10365,22 @@
       }
     ]
   },
+  "[V] [LIHC] DOXASTICON OF ST. SABA TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1KQLJbC5V8U5eLg7Od2wguTgG0IC5Dr51/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-pl2nd-JEM-Vespers-God-bearing Father Saba the Sanctified.pdf",
+        "description": "[V] [LIHC] <b>DOXASTICON OF ST. SABA IN TONE SIX | El Massih</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
+      }
+    ]
+  },
   "[V] [LIHC] DOXASTICON OF THE CONSECRATION TONE TWO": {
     "type": "multi",
     "versions": [
@@ -10549,6 +10693,22 @@
         "periodId": "menaion",
         "feast": "St Raphael Of Brooklyn",
         "feastId": "07-11"
+      }
+    ]
+  },
+  "[V] [LIHC] FOR ST. SABA TONE FIVE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1MR50D_slaUHwGiYj7Z9Er4CRHJdoCs-h/view?usp=drivesdk",
+        "name": "01 LihcSticherasA-pl1st-JEM-Vespers-God-bearing Father Saba the Sanctified.pdf",
+        "description": "[V] [LIHC] <b>For St. Saba in Tone Five | El Massih</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 05 God-bearing Father Saba the Sanctified",
+        "periodId": "menaion",
+        "feast": "God-bearing Father Saba the Sanctified",
+        "feastId": "05-12"
       }
     ]
   },
