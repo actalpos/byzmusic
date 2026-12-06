@@ -1006,6 +1006,22 @@
       }
     ]
   },
+  "APOSTICHA FOR THE CONCEPTION IN TONE FIVE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/11ia8azaw5Azg73Ushe4oxMQ1qmZA0hIV/view?usp=drivesdk",
+        "name": "06 Aposticha-pl1st-JEM-Vespers-Conception of the Theotokos by Righteous Anna.pdf",
+        "description": "<span style=\"font-weight: 700;\"><u>APOSTICHA FOR THE CONCEPTION IN TONE FIVE (**</u></span><span style=\"font-weight: 700;\"><i><u>Rejoice</u></i></span><span style=\"font-weight: 700;\"><u>**) | El Massih</u></span>",
+        "automelon": "REJOICE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      }
+    ]
+  },
   "APOSTICHA FOR THE DEPARTED IN TONE TWO": {
     "url": "https://drive.google.com/file/d/1Mh6rRDWnQjoShP5ZvYiEt5CsLE2orqg9/view?usp=drivesdk",
     "name": "13 ApostichaOrthros-2nd-AA-EN-W-SaturdaySouls.pdf",
@@ -2145,6 +2161,22 @@
       }
     ]
   },
+  "EXAPOSTEILARION & THEOTOKION FOR THE CONCEPTION IN TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1I893zGF506APN46TN-R-qUtgHw8D8Oyv/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-3rd-AA-Orthros-Consecration of the Church of the Resurrection in Jerusalem.pdf",
+        "description": "<u style=\"font-weight: 700;\">EXAPOSTEILARIon &amp; THEOTOKION FOR THE CONCEPTION IN TONE THREE | Archdiocese</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      }
+    ]
+  },
   "EXAPOSTEILARION & THEOTOKION FROM THE MENAION IN TONE THREE": {
     "type": "multi",
     "versions": [
@@ -2304,6 +2336,22 @@
         "periodId": "menaion",
         "feast": "The Holy Apostle Andrew the First-Called",
         "feastId": "30-11"
+      }
+    ]
+  },
+  "EXAPOSTEILARION FOR THE CONCECRATION IN TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1E9CTbZ2Wuv1sQR-nlyuiG5Vh0Rx-EWk0/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-3rd-AA-Orthros-Conception of the Theotokos by Righteous Anna.pdf",
+        "description": "<u style=\"font-weight: 700;\">EXAPOSTEILARION FOR THE CONCECRATION IN TONE THREE | Archdiocese</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
       }
     ]
   },
@@ -5423,6 +5471,38 @@
       }
     ]
   },
+  "[APL] APOLYTIKION OF CONCEPTION OF THE THEOTOKOS BY ST. ANNA TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1fzitVK8p0InbnoaRCjbkGJ9Z86ZdxNnC/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-JEM-Vespers-Conception of the Theotokos by Righteous Anna.pdf",
+        "description": "[APL] <u>APOLYTIKION OF CONCEPTION OF THE THEOTOKOS BY ST. ANNA IN TONE FOUR  @@ </u>APOLYTIKION OF CONCEPTION OF THEOTOKOS BY ST. ANNA IN TONE FOUR <u>| El Massih</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF CONCEPTION OF THEOTOKOS BY ST. ANNA TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1fzitVK8p0InbnoaRCjbkGJ9Z86ZdxNnC/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-JEM-Vespers-Conception of the Theotokos by Righteous Anna.pdf",
+        "description": "[APL] <u>APOLYTIKION OF CONCEPTION OF THE THEOTOKOS BY ST. ANNA IN TONE FOUR  @@ </u>APOLYTIKION OF CONCEPTION OF THEOTOKOS BY ST. ANNA IN TONE FOUR <u>| El Massih</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      }
+    ]
+  },
   "[APL] APOLYTIKION OF ST. ANDREW THE APOSTLE TONE FOUR": {
     "type": "multi",
     "versions": [
@@ -5500,6 +5580,22 @@
         "periodId": "menaion",
         "feast": "God-bearing Father Saba the Sanctified",
         "feastId": "05-12"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF THE CONSECRATION TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1piggXNQ2SZJsfrJlpz5yojUh17zGdKBn/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-SA-Consecration of the Church of the Resurrection in Jerusalem.pdf",
+        "description": "[APL] <u style=\"font-weight: 700;\">APOLYTIKION OF THE CONSECRATION IN TONE FOUR | St Anthony Mon</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
       }
     ]
   },
@@ -7468,6 +7564,22 @@
       }
     ]
   },
+  "[O] [PR] DOXASTICON FOR THE CONCECRATION TONE FIVE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1JpNoJR60s3hZEBNV-UYLDJsX3nvfQAmj/view?usp=drivesdk",
+        "name": "27 PraisesDoxastikon-1st-GC-Orthros-Consecration of the Church of the Resurrection in Jerusalem.pdf",
+        "description": "<u style=\"font-weight: 700;\">[O] [PR] DOXASTICON FOR THE CONCECRATION IN TONE FIVE  | Creemens</u>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      }
+    ]
+  },
   "[O] [PR] DOXASTICON OF FOREFEAST OF THE NATIVITY TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -7716,6 +7828,22 @@
         "periodId": "menaion",
         "feast": "The Synaxis of the Archangels Michael, Gabriel & Raphael and all the bodiless powers of Heaven",
         "feastId": "08-11"
+      }
+    ]
+  },
+  "[O] [PR] FOR THE CONCEPTION TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1xHQjRk3K5CC1nZV56FxJmRCqZC058-W_/view?usp=drivesdk",
+        "name": "26 Praises-2nd-JEM-Orthros-Conception of the Theotokos by Righteous Anna.pdf",
+        "description": "[O] [PR] For the Conception in Tone Two (**<i>O house of Ephratha</i>**) | El Massih",
+        "automelon": "O HOUSE OF EPHRATHA",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
       }
     ]
   },
@@ -9341,6 +9469,22 @@
       }
     ]
   },
+  "[V] [AP] DOXASTICON FOR THE CONCEPTION TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1EncGfOL_a29g9I-f3FY6y7NdNq4Toe2x/view?usp=drivesdk",
+        "name": "07 ApostichaDoxastikon-?-GC-Vespers-Conception of the Theotokos by Righteous Anna and Consecration of the Church of the Resurrection in Jerusalem.pdf",
+        "description": "[V] [AP] <span style=\"font-weight: 700;\"><u>DOXASTICON </u></span><span style=\"font-weight: 700;\"><u>FOR THE CONCEPTION IN TONE TWO | Creemens</u></span>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      }
+    ]
+  },
   "[V] [AP] DOXASTICON FOR THE DORMITION TONE FOUR": {
     "type": "multi",
     "versions": [
@@ -9536,6 +9680,33 @@
         "periodId": "menaion",
         "feast": "The Holy Apostle James",
         "feastId": "23-10"
+      }
+    ]
+  },
+  "[V] [AP] DOXASTICON OF THE CONSECRATION TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/1FgpKha_9t3pFbssGusMww4FeBoJ0hcHN/view?usp=drivesdk",
+        "name": "07 ApostichaDoxastikon-2nd-CK-Vespers-Consecration of the Church of the Resurrection in Jerusalem.pdf",
+        "description": "[V] [AP] <u style=\"font-weight: 700;\">DOXASTICON OF THE CONSECRATION IN TONE TWO | Karam</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      },
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1oHFXqIH_wC6sonRkKWQiXajAZPHDAgtI/view?usp=drivesdk",
+        "name": "07 ApostichaDoxastikon-?-GC-Vespers-Consecration of the Church of the Resurrection in Jerusalem.pdf",
+        "description": "[V] [AP] <u style=\"font-weight: 700;\">DOXASTICON OF THE CONSECRATION IN TONE TWO | Creemens</u>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
       }
     ]
   },
@@ -10300,6 +10471,49 @@
       }
     ]
   },
+  "[V] [LIHC] DOXASTICON FOR THE CONCECRATION TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/11Du09_TxK-VLCFBFnplAgmp063mul54r/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-pl2nd-CK-Vespers-Consecration of the Church of the Resurrection in Jerusalem.pdf",
+        "description": "[V] [LIHC] <u style=\"font-weight: 700;\">DOXASTICON FOR THE CONCECRATION IN TONE SIX | Karam</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      },
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1nzYH1tqu9q3V9K-czrtAG4RPO9WvUpQP/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-1st-GC-Vespers-Consecration of the Church of the Resurrection in Jerusalem.pdf",
+        "description": "[V] [LIHC] <u style=\"font-weight: 700;\">DOXASTICON FOR THE CONCECRATION IN TONE SIX | Creemens</u>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      }
+    ]
+  },
+  "[V] [LIHC] DOXASTICON FOR THE CONCEPTION TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1_gHbIkN4IAd4gnOeJceTueNsnr-RH1cp/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-1st-GC-Vespers-Conception of the Theotokos by Righteous Anna.pdf",
+        "description": "[V] [LIHC] <u style=\"font-weight: 700;\">DOXASTICON FOR THE CONCEPTION IN TONE ONE | Creemens</u>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      }
+    ]
+  },
   "[V] [LIHC] DOXASTICON FOR THE DORMITION IN THE EIGHT TONES": {
     "type": "multi",
     "versions": [
@@ -10978,9 +11192,36 @@
       }
     ]
   },
+  "[V] [LIHC] FOR THE CONCEPTION TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1mvTCzdxeA8jyP-BlPWWozo4_Ka8aUAa-/view?usp=drivesdk",
+        "name": "01 LihcSticherasA-4th-JEM-Vespers-Conception of the Theotokos by Righteous Anna.pdf",
+        "description": "[V] [LIHC] For the Conception in Tone Four (**<i>Thou who wast called from on high</i>**) | El Massih",
+        "automelon": "THOU WHO WAST CALLED FROM ON HIGH",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      }
+    ]
+  },
   "[V] [LIHC] FOR THE CONSECRATION TONE SIX": {
     "type": "multi",
     "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1YKLe8smj6kQTsa-3OnQHOs3_NZIS418B/view?usp=drivesdk",
+        "name": "01 LihcSticheras-pl2nd-AA-Vespers-Consecration of the Church of the Resurrection in Jerusalem.pdf",
+        "description": "[V] [LIHC] For the Consecration in Tone Six (**<i>Ye angelic hosts</i>**) | Archdiocese",
+        "automelon": "YE ANGELIC HOSTS",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 09 Conception of the Theotokos by Righteous Anna",
+        "periodId": "menaion",
+        "feast": "Conception of the Theotokos by Righteous Anna",
+        "feastId": "09-12"
+      },
       {
         "label": "Fr S Dedes",
         "url": "https://drive.google.com/file/d/1Bq9mHXMawz742FVt-zCiBrGoN4kVYc8E/view?usp=drivesdk",
