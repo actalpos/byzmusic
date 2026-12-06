@@ -478,16 +478,25 @@
     /**********************
      * MOMENTUL SLUJBEI — stare actualizata la fiecare antet
      **********************/
+    // Referinta din Kathismata catre Theotokionul glasului invierii.
+    function isKathismaAplReference(text) {
+      return /^(?:\(\s*)?theotokion of the resurrectional apolytikion(?:\s*\))?$/.test(text);
+    }
+    function resurrectionalKathismaTone(text) {
+      const match = normalizeTitle(text).match(/^resurrectional kathismata(?: hymns)? tone (one|two|three|four|five|six|seven|eight)$/);
+      return match ? match[1] : "";
+    }
+
     function momentFromHeading(rawText) {
       const text = normalizeTitle(rawText);
-      if (!text || text.length > 120) return "";
+      if (!text || text.length > 120 || isKathismaAplReference(text)) return "";
       if (/^(?:at the )?praises(?: stichera)?\b/.test(text) ||
         /^stichera (?:at|of) the praises\b/.test(text) ||
         /^ainoi\b/.test(text)) return "PR";
       if (/^exaposteilar(?:ion|ia)\b/.test(text)) return "EX";
       if (/^(?:troparia |hymns? )?after (?:the )?psalm 50\b/.test(text) ||
         /^(?:troparia|hymns?) after psalm (?:50|fifty)\b/.test(text)) return "PS50";
-      if (/^kathism(?:a|ata)\b/.test(text) ||
+      if (/^(?:(?:resurrectional|festal|first|second|third|fourth) )?kathism(?:a|ata)\b/.test(text) ||
         /^sessional hymns?\b/.test(text)) return "KA";
       if (/\bapolytiki(?:on|a)\b/.test(text) ||
         /^dismissal hymns?\b/.test(text)) return "APL";
@@ -502,6 +511,8 @@
     // Pentru alte HTML-uri, DEFAULT_SERVICE ramane fix, ca in v1.2.
     // Momentul se detecteaza in toate documentele, ca pana acum.
     const paragraphMoments = new Map();
+    const paragraphKathismaTones = new Map();
+    let kathismaTone = "";
     const paragraphServices = new Map();
     let currentService = DEFAULT_SERVICE;
     let currentMoment = "";
@@ -527,9 +538,13 @@
         currentMoment = "";
       }
 
+      const tone = resurrectionalKathismaTone(paragraph.textContent || "");
+      if (tone) kathismaTone = tone;
       const detected = momentFromHeading(paragraph.textContent || "");
       if (detected) currentMoment = detected;
       paragraphServices.set(paragraph, currentService);
+      if (currentMoment !== "KA") kathismaTone = "";
+      paragraphKathismaTones.set(paragraph, kathismaTone);
       paragraphMoments.set(paragraph, currentMoment);
     });
 
@@ -546,7 +561,17 @@
       let item = null;
       let resurrectionalApl = false;
 
-      if (SERVICE) {
+      if (htmlMoment === "KA" && isKathismaAplReference(baseKey)) {
+        const tone = paragraphKathismaTones.get(p);
+        if (!tone) return;
+        const alias = hymnSelection.resurrectionalAplTitle(`resurrectional theotokion tone ${tone}`, "APL");
+        if (!alias) return;
+        item = resolveScoped("APL", "", alias, true);
+        if (!item) return;
+        resurrectionalApl = true;
+      }
+
+      if (!item && SERVICE) {
         // Prioritate: momentul exact, apoi cheia fara moment.
         // Nu alegem primul candidat inainte de filtrarea dupa sarbatoare.
         item = resolveScoped(SERVICE, htmlMoment, baseKey);

@@ -4982,6 +4982,70 @@
       }
     ]
   },
+  "RESURRECTIONAL KATHISMATA HYMNS IN TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/12TcCKcSUru28-FmKTNVPvD3kx80RavVQ/view?usp=drivesdk",
+        "name": "04 Kathismata-1st.pdf",
+        "description": "<b>RESURRECTIONAL KATHISMATA HYMNS IN TONE ONE | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
+  "RESURRECTIONAL KATHISMATA HYMNS IN TONE SEVEN": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1gNHJZ9vhbP6LD1aqo5UmvH9XH70wphFJ/view?usp=drivesdk",
+        "name": "04 Kathismata-pl3rdGrave.pdf",
+        "description": "<b>RESURRECTIONAL KATHISMATA HYMNS IN TONE SEVEN | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
+  "RESURRECTIONAL KATHISMATA HYMNS IN TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/11CH3pRokRsZxdwYJzpRvsRo1sJdIzwsQ/view?usp=drivesdk",
+        "name": "04 Kathismata-3rd.pdf",
+        "description": "<b>RESURRECTIONAL KATHISMATA HYMNS IN TONE THREE | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
+  "RESURRECTIONAL KATHISMATA HYMNS IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/14YiLUydqe8h0J2ByZ-3aQvBvT1mnGPIS/view?usp=drivesdk",
+        "name": "04 Kathismata-2nd.pdf",
+        "description": "<b>RESURRECTIONAL KATHISMATA HYMNS IN TONE TWO | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
   "RIGHT O ALL-HOLY THEOTOKOS FORSAKE ME NOT IN THE YEARS OF MY LIFE O INTECESSOR FOR MANKIND BUT HELP ME AND HAVE MERCY ON ME.": {
     "url": "https://drive.google.com/file/d/185xHn4adH3583dMWymJCkCAxE_iYdBlU/view?usp=drivesdk",
     "name": "6 OAllHolyTheotokos-2nd.pdf",
@@ -7177,6 +7241,38 @@
       }
     ]
   },
+  "[O] [KA] FOR ST. NICHOLAS TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/1sf224oFQWvt5-M5LeaT0ofXvteGb_AXU/view?usp=drivesdk",
+        "name": "22 Kathisma2-4th-Karam-Orthros-StNicholas1.pdf",
+        "description": "[O] [KA] <b>For St. Nicholas in Tone Four<br />(**</b><i><b>On this day thou hast appeared</b></i><b>**)</b><b> | Karam</b>",
+        "automelon": "ON THIS DAY THOU HAST APPEARED",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
+      }
+    ]
+  },
+  "[O] [KA] FOR ST. NICHOLAS TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/1e_0_a4qQSqHvAe86JsiS6envBpUvQf3I/view?usp=drivesdk",
+        "name": "22 Kathisma1-1st-Karam-Orthros-StNicholas1.pdf",
+        "description": "[O] [KA] For St. Nicholas in Tone One<br />(**The soldiers standing guard**) | Karam",
+        "automelon": "SOLDIERS STANDING GUARD",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
+      }
+    ]
+  },
   "[O] [KA] FOURTH TONE. JOSEPH WAS AMAZED": {
     "type": "multi",
     "versions": [
@@ -7238,6 +7334,22 @@
         "periodId": "octoechos",
         "feast": "",
         "feastId": "Sunday"
+      }
+    ]
+  },
+  "[O] [KA] THIRD KATHISMA FOR ST. NICHOLAS TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/1weTYMpVtcEWwavdW8aSWMeXpUjWHHnro/view?usp=drivesdk",
+        "name": "22 Kathisma3-4th-Karam-Orthros-StNicholas1.pdf",
+        "description": "[O] [KA] <b>Third Kathisma for St. Nicholas in<br />Tone Four (**</b><i><b>Be quick to anticipate</b></i><b>**) | Karam</b>",
+        "automelon": "BE QUICK TO ANTICIPATE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 06 Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "periodId": "menaion",
+        "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
+        "feastId": "06-12"
       }
     ]
   },

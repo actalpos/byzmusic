@@ -416,9 +416,18 @@
     // A section heading changes the current moment for the heading itself
     // and all following paragraphs until another recognized heading.
     // A generic hymn title (e.g. THEOTOKION) must not reset the moment.
+    // Referinta din Kathismata catre Theotokionul glasului invierii.
+    function isKathismaAplReference(text) {
+      return /^(?:\(\s*)?theotokion of the resurrectional apolytikion(?:\s*\))?$/.test(text);
+    }
+    function resurrectionalKathismaTone(text) {
+      const match = normalizeTitle(text).match(/^resurrectional kathismata(?: hymns)? tone (one|two|three|four|five|six|seven|eight)$/);
+      return match ? match[1] : "";
+    }
+
     function momentFromHeading(rawText) {
       const text = normalizeTitle(rawText);
-      if (!text || text.length > 120) return "";
+      if (!text || text.length > 120 || isKathismaAplReference(text)) return "";
 
       if (/^(?:at the )?praises(?: stichera)?\b/.test(text) ||
           /^stichera (?:at|of) the praises\b/.test(text) ||
@@ -426,7 +435,7 @@
       if (/^exaposteilar(?:ion|ia)\b/.test(text)) return "EX";
       if (/^(?:troparia |hymns? )?after (?:the )?psalm 50\b/.test(text) ||
           /^(?:troparia|hymns?) after psalm (?:50|fifty)\b/.test(text)) return "PS50";
-      if (/^kathism(?:a|ata)\b/.test(text) ||
+      if (/^(?:(?:resurrectional|festal|first|second|third|fourth) )?kathism(?:a|ata)\b/.test(text) ||
           /^sessional hymns?\b/.test(text)) return "KA";
       if (/^apolytiki(?:on|a)\b/.test(text) ||
           /^dismissal hymns?\b/.test(text)) return "APL";
@@ -439,10 +448,16 @@
     // Scan once in document order. Unlike backward searches limited to 100
     // paragraphs, the moment persists until the next recognized section.
     const paragraphMoments = new Map();
+    const paragraphKathismaTones = new Map();
+    let kathismaTone = "";
     let currentMoment = "";
     document.querySelectorAll("p").forEach(paragraph => {
+      const tone = resurrectionalKathismaTone(paragraph.textContent || "");
+      if (tone) kathismaTone = tone;
       const headingMoment = momentFromHeading(paragraph.textContent || "");
       if (headingMoment) currentMoment = headingMoment;
+      if (currentMoment !== "KA") kathismaTone = "";
+      paragraphKathismaTones.set(paragraph, kathismaTone);
       paragraphMoments.set(paragraph, currentMoment);
     });
 
@@ -715,13 +730,21 @@
     function findTitleItem(
       baseKey,
       htmlAutomelon,
-      htmlMoment
+      htmlMoment,
+      kathismaTone
     ) {
       let item = null;
       const alias = hymnSelection.resurrectionalAplTitle(baseKey, htmlMoment);
       const lookup = (service, moment, title, apl = false) =>
         (htmlAutomelon && resolveScoped(service, moment, title, htmlAutomelon, apl)) ||
         resolveScoped(service, moment, title, "", apl);
+      if (htmlMoment === "KA" && isKathismaAplReference(baseKey)) {
+        if (!kathismaTone) return null;
+        const reference = hymnSelection.resurrectionalAplTitle(`resurrectional theotokion tone ${kathismaTone}`, "APL");
+        if (!reference) return null;
+        item = lookup("APL", "", reference, true);
+        return item ? { item, resurrectionalApl: true } : null;
+      }
       if (SERVICE) item = lookup(SERVICE, htmlMoment, baseKey) || lookup(SERVICE, "", baseKey);
       if (!item && htmlMoment === "APL") {
         item = lookup("APL", "", alias || baseKey, !!alias);
@@ -771,7 +794,8 @@
           findTitleItem(
             baseKey,
             htmlAutomelon,
-            htmlMoment
+            htmlMoment,
+            paragraphKathismaTones.get(paragraph)
           );
 
         if (!match) return;
