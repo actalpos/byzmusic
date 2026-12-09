@@ -9458,6 +9458,22 @@
       }
     ]
   },
+  "[V] [AP] DOXASTICON FOR ST. SPYRIDON TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1TOsKQPDXLqjgt2taXejEVspXJ0lojZkg/view?usp=drivesdk",
+        "name": "07 ApostichaDoxastikon-4th-GC-Vespers-Spyridon, bishop of Trimythous, the Wonderworker.pdf",
+        "description": "[V] [AP] <u style=\"font-weight: 700;\">DOXASTICON FOR ST. SPYRIDON IN TONE TWO | Creemens</u>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 12 Spyridon, bishop of Trimythous, the Wonderworker",
+        "periodId": "menaion",
+        "feast": "Spyridon, bishop of Trimythous, the Wonderworker",
+        "feastId": "12-12"
+      }
+    ]
+  },
   "[V] [AP] DOXASTICON FOR ST. STEPHEN TONE SIX": {
     "type": "multi",
     "versions": [
@@ -10444,6 +10460,22 @@
       }
     ]
   },
+  "[V] [LIHC] DOXASTICON FOR ST. SPYRIDON TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/17dbHK-9lG_5kK1nEAguuTca4AnNfc4bN/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-1st-GC-Vespers-Spyridon, bishop of Trimythous, the Wonderworker.pdf",
+        "description": "[V] [LIHC] <u style=\"font-weight: 700;\">DOXASTICON FOR ST. SPYRIDON IN TONE ONE | Creemens</u>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 12 Spyridon, bishop of Trimythous, the Wonderworker",
+        "periodId": "menaion",
+        "feast": "Spyridon, bishop of Trimythous, the Wonderworker",
+        "feastId": "12-12"
+      }
+    ]
+  },
   "[V] [LIHC] DOXASTICON FOR ST. STEPHEN TONE SIX": {
     "type": "multi",
     "versions": [
@@ -11158,6 +11190,22 @@
         "periodId": "menaion",
         "feast": "Sofia and her daughters",
         "feastId": "17-09"
+      }
+    ]
+  },
+  "[V] [LIHC] FOR ST. SPYRIDON TONE FIVE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/154Qi67v0Z6Qhb-6kIx4Uj2MbASkMmcpT/view?usp=drivesdk",
+        "name": "01 LihcSticheras-pl1st-JEM-Vespers-Spyridon, bishop of Trimythous, the Wonderworker.pdf",
+        "description": "[V] [LIHC] For St. Spyridon in Tone Five (**<i>Rejoice</i>**) | El Massih",
+        "automelon": "REJOICE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 12 Spyridon, bishop of Trimythous, the Wonderworker",
+        "periodId": "menaion",
+        "feast": "Spyridon, bishop of Trimythous, the Wonderworker",
+        "feastId": "12-12"
       }
     ]
   },
