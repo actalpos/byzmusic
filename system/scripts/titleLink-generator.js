@@ -1,3 +1,27 @@
+/**
+ * ============================================================
+ * BYZMUSIC — titleLink-generator.js
+ * ============================================================
+ * Version: [versiune]
+ * Updated: 2026-12-09
+ * Environment: Google Apps Script
+ *
+ * PURPOSE:
+ * Generate titleLink.json from Google Drive music folders.
+ *
+ * FEAST ID FORMATS:
+ * - Fixed feast: DD-MM
+ * - Variable feast: DD-MM_to_DD-MM
+ * - Supports cross-month and cross-year ranges.
+ *
+ * CHANGELOG:
+ * - Added support for permanent feast range folders.
+ * - Preserved compatibility with existing fixed-date folders.
+ * - Preserved existing Octoechos classification.
+ *
+ * ============================================================
+ */
+
 // Version: 1.4
 // Updated: 2026-11-13
 // CHANGELOG:
@@ -353,6 +377,14 @@ function extractFeastFromPath(path) {
     const month = LITURGICAL_MONTHS[monthMatch[1]];
     if (!month) continue;
 
+    const fullRange = feastFolder.match(/^(\d{2}-\d{2})_to_(\d{2}-\d{2})\s+(.+)$/);
+    if (fullRange) {
+      const valid = x => { const [d,m] = x.split('-').map(Number); return m >= 1 && m <= 12 && d >= 1 && d <= new Date(Date.UTC(2024,m,0)).getUTCDate(); };
+      if (valid(fullRange[1]) && valid(fullRange[2]) && fullRange[1].slice(3) === month)
+        return { feast: fullRange[3].trim(), feastId: fullRange[1] + "_to_" + fullRange[2] };
+      continue;
+    }
+
     // Interval de zile din aceeasi luna: 11-17 Sunday of the Holy Fathers
     // feastId: 10-11-17 (calendaristic MM-DD-DD).
     const rangeMatch = feastFolder.match(/^(\d{1,2})\s*[-–—]\s*(\d{1,2})\s+(.+)$/);
@@ -363,7 +395,7 @@ function extractFeastFromPath(path) {
       if (from >= 1 && from <= to && to <= maxDay) {
         return {
           feast: rangeMatch[3].trim(),
-          feastId: month + "-" + String(from).padStart(2, "0") + "-" + String(to).padStart(2, "0")
+          feastId: String(from).padStart(2, "0") + "-" + month + "_to_" + String(to).padStart(2, "0") + "-" + month
         };
       }
       continue;

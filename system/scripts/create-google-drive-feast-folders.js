@@ -82,6 +82,7 @@
 
 
 
+import "./feast-calendar.js";
 import fs from "node:fs";
 
 import os from "node:os";
@@ -602,16 +603,32 @@ function processFile(file, apply, titleOverride = null) {
 
 
 
-  const folderName =
-
-    `${String(date.day).padStart(2, "0")} ${feast}`;
-
-
-
-  const monthFolder = LITURGICAL_MONTHS[date.month];
-
-
-
+  const calendarDate = `${String(date.day).padStart(2,"0")}-${String(date.month+1).padStart(2,"0")}`;
+  const calendar = globalThis.FeastCalendar;
+  const title = feast.replace(/^Sunday Tone \d+,\s*/i, "");
+  const labels = title.split(/\s+&\s+/).map(x=>x.trim());
+  const matched = labels.map(x=>calendar.permanentFeast(x, calendarDate, true));
+  const destinations = new Map();
+  function add(range, label) {
+    const month = LITURGICAL_MONTHS[range ? range.month-1 : date.month];
+    const folder = safeFolderName(range ? range.folder : `${String(date.day).padStart(2,"0")} ${label}`);
+    destinations.set(month+'/'+folder, {month, folder});
+  }
+  if (matched.some(Boolean)) {
+    if (labels.some(x=>!x)) throw new Error("Titlu incomplet: " + title);
+    labels.forEach((label,i)=>add(matched[i],label));
+  } else {
+    if (/&\s*$/.test(title)) throw new Error("Titlu incomplet: " + title);
+    add(null, feast);
+  }
+  // Registered usage periods without weekday restrictions are reusable.
+  for (const rule of calendar.variableFeasts) {
+    if (rule.weekday === null) {
+      const range = calendar.permanentFeast(rule.feast_name, calendarDate, true);
+      if (range) add(range);
+    }
+  }
+  for (const {month: monthFolder, folder: folderName} of destinations.values()) {
   console.log(
 
     `\nRTF: ${path.basename(file)}`
@@ -710,6 +727,7 @@ function processFile(file, apply, titleOverride = null) {
 
   }
 
+  }
 }
 
 
@@ -740,7 +758,7 @@ if (titleIndex >= 0 && (!titleOverride || titleOverride.startsWith("--"))) {
   throw new Error("--title necesită un titlu.");
 }
 const files = args.filter((a, i) =>
-  !a.startsWith("--") && i !== titleIndex + 1
+  !a.startsWith("--") && (titleIndex < 0 || i !== titleIndex + 1)
 );
 
 

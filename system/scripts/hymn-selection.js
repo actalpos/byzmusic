@@ -1,3 +1,4 @@
+import "./feast-calendar.js";
 // Version: 1.1
 // Updated: 2026-11-13
 // CHANGELOG:
@@ -24,7 +25,7 @@ export function selectHymnVersions(versions, context, {afterFeastId='', afterFea
   const others = versions.filter(v => !['menaion','octoechos'].includes(String(v.periodId||'').toLowerCase()));
   const general = others.filter(v => !v.feastId && !v.periodId);
   if (!context) return general;
-  const menaion = scoped.filter(v => v.periodId==='menaion' && v.feastId===(afterFeast ? afterFeastId : context.feastId));
+  const menaion = scoped.filter(v => v.periodId==='menaion' && (v.feastId===(afterFeast ? afterFeastId : context.feastId) || (!afterFeast && globalThis.FeastCalendar.rangeMatches(v.feastId, context.feastId, DAYS.indexOf(context.weekday), v.feast))));
   const octoechos = afterFeast ? [] : scoped.filter(v => v.periodId==='octoechos' && String(v.feastId||'').toLowerCase()===context.weekday.toLowerCase());
   if (!afterFeast && resurrectionalApl && !octoechos.length) {
     octoechos.push(...scoped.filter(v => v.periodId === "octoechos" && String(v.feastId || "").toLowerCase() === "sunday"));

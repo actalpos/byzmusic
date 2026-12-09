@@ -203,7 +203,14 @@ function extractTitle(rtfPath, date) {
 
   const heading = lines[index];
 
-  const subtitle = lines[index + 1];
+  let subtitle = lines[index + 1];
+  // A subtitle ending in & continues on the next line.
+  let next = index + 2;
+  while (subtitle && /&\s*$/.test(subtitle) && next < lines.length) {
+    const continuation = lines[next++];
+    if (/^(Priest|Choir|Reader|People|Deacon):/i.test(continuation)) break;
+    subtitle += " " + continuation;
+  }
 
 
 

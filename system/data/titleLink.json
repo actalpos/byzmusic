@@ -2177,6 +2177,22 @@
       }
     ]
   },
+  "EXAPOSTEILARION & THEOTOKION FOR ST. HERMAN IN TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1bcdnMZ1nuMdM4oMR6v_fY0joAdqZvOdf/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-3rd-AA-Orthros-Herman of Alaska, Enlightener of the Aleuts.pdf",
+        "description": "<b>EXAPOSTEILARION &amp; THEOTOKION FOR ST. HERMAN IN TONE THREE<br />(**</b><i><b>From the heights our Savior, Christ</b></i><b>**) | Archdiocese</b>",
+        "automelon": "FROM THE HEIGHTS OUR SAVIOR CHRIST",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 13 Herman of Alaska, Enlightener of the Aleuts",
+        "periodId": "menaion",
+        "feast": "Herman of Alaska, Enlightener of the Aleuts",
+        "feastId": "13-12"
+      }
+    ]
+  },
   "EXAPOSTEILARION & THEOTOKION FOR THE CONCEPTION IN TONE THREE": {
     "type": "multi",
     "versions": [
@@ -2245,7 +2261,7 @@
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 11 July / 13-19 July First Sunday of the Holy Fathers of the 4th Ecumenical Council",
         "periodId": "menaion",
         "feast": "July First Sunday of the Holy Fathers of the 4th Ecumenical Council",
-        "feastId": "07-13-19"
+        "feastId": "13-07_to_19-07"
       }
     ]
   },
@@ -2368,6 +2384,22 @@
         "periodId": "menaion",
         "feast": "Conception of the Theotokos by Righteous Anna",
         "feastId": "09-12"
+      }
+    ]
+  },
+  "EXAPOSTEILARION FOR THE FOREFATHERS IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1JvvPMG_zSaCMZZKAmumjf9MaNF0pEXc-/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-2nd-AA-Orthros-Sunday of the Forefathers of Jesus.pdf",
+        "description": "<b>EXAPOSTEILARION FOR THE FOREFATHERS IN TONE TWO<br />(**</b><i><b>Hearken, ye women</b></i><b>**) | Archdiocese</b>",
+        "automelon": "HEARKEN YE WOMEN",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 11-12_to_17-12 Sunday of the Forefathers of Jesus",
+        "periodId": "menaion",
+        "feast": "Sunday of the Forefathers of Jesus",
+        "feastId": "11-12_to_17-12"
       }
     ]
   },
@@ -4119,14 +4151,14 @@
     "versions": [
       {
         "label": "Archdiocese",
-        "url": "https://drive.google.com/file/d/1h0l0T5yHX1s1fijhUxwX6DlMlA5kZkEN/view?usp=drivesdk",
-        "name": "40 Kontakion-3rd-AA-Orthros-Spyridon, bishop of Trimythous, the Wonderworker.pdf",
-        "description": "<u style=\"font-weight: 700;\">KONTAKION OF PREPARATION OF CHRIST’S NATIVITY IN TONE THREE | Archdiocese</u>",
-        "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 12 Spyridon, bishop of Trimythous, the Wonderworker",
+        "url": "https://drive.google.com/file/d/1Dw5Oc_Nw1eEO0s95UGybZe70y6VvYEdh/view?usp=drivesdk",
+        "name": "41 kontakion-prefeast-nativity_of_christ-htm.pdf",
+        "description": "<b>KONTAKION OF PREPARATION OF CHRIST’S NATIVITY IN TONE THREE<br />(</b><i><b>**The original melody**</b></i><b>) | Archdiocese</b>",
+        "automelon": "ORIGINAL MELODY",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 29 Sunday Tone 1, Martyr Paramonos and the 370 Martyrs in Bithynia",
         "periodId": "menaion",
-        "feast": "Spyridon, bishop of Trimythous, the Wonderworker",
-        "feastId": "12-12"
+        "feast": "Sunday Tone 1, Martyr Paramonos and the 370 Martyrs in Bithynia",
+        "feastId": "29-11"
       }
     ]
   },
@@ -5434,6 +5466,22 @@
       }
     ]
   },
+  "THIRD KATHISMA FOR ST. HERMAN IN TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/1Kl-kru8Twcb7H3KwjQq40Z67kRqIHP_s/view?usp=drivesdk",
+        "name": "21 Kathismata-pl4th-CK-Orthros-Herman of Alaska, Enlightener of the Aleuts.pdf",
+        "description": "<b>Third Kathisma for St. Herman in<br />Tone Eight (**</b><i><b>By conceiving the Wisdom</b></i><b>**) | Karam</b>",
+        "automelon": "BY CONCEIVING THE WISDOM",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 13 Herman of Alaska, Enlightener of the Aleuts",
+        "periodId": "menaion",
+        "feast": "Herman of Alaska, Enlightener of the Aleuts",
+        "feastId": "13-12"
+      }
+    ]
+  },
   "TRIADIKON": {
     "type": "multi",
     "versions": [
@@ -5495,6 +5543,22 @@
         "periodId": "menaion",
         "feast": "Sunday Tone 7, Martyrs Guria, Shamuna and Habib the Deacon of Edessa",
         "feastId": "15-11"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION FOR ST. HERMAN OF ALASKA TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1rnKL6bBGbfMMBVSaaJ7NIwyb1eRRt1ER/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-SA-Vespers-Herman of Alaska, Enlightener of the Aleuts.pdf",
+        "description": "[APL] <b>APOLYTIKION FOR ST. HERMAN<br />OF ALASKA IN TONE FOUR | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 13 Herman of Alaska, Enlightener of the Aleuts",
+        "periodId": "menaion",
+        "feast": "Herman of Alaska, Enlightener of the Aleuts",
+        "feastId": "13-12"
       }
     ]
   },
@@ -5704,6 +5768,22 @@
         "periodId": "menaion",
         "feast": "The Entrance of the Theotokos",
         "feastId": "21-11"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF THE FOREFATHERS TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/1wjMroQD1niWta1F92XC4lh7EwB0h2cTB/view?usp=drivesdk",
+        "name": "08 Apolytikion-2nd-CK-Vespers-Sunday of the Forefathers of Jesus.pdf",
+        "description": "[APL] <b>APOLYTIKION OF THE FOREFATHERS IN TONE TWO | Karam</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 11-12_to_17-12 Sunday of the Forefathers of Jesus",
+        "periodId": "menaion",
+        "feast": "Sunday of the Forefathers of Jesus",
+        "feastId": "11-12_to_17-12"
       }
     ]
   },
@@ -6009,7 +6089,7 @@
         "path": "MyPrivateEnglishMusic / Menaion / 02 October / 11-17 The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
         "periodId": "menaion",
         "feast": "The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
-        "feastId": "10-11-17"
+        "feastId": "11-10_to_17-10"
       }
     ]
   },
@@ -6586,7 +6666,7 @@
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 02 October / 11-17 The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
         "periodId": "menaion",
         "feast": "The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
-        "feastId": "10-11-17"
+        "feastId": "11-10_to_17-10"
       }
     ]
   },
@@ -7655,6 +7735,22 @@
       }
     ]
   },
+  "[O] [PR] DOXASTICON FOR THE FOREFATHERS TONE SEVEN": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/13HbmPMfioFVdkJn2yphI-xS69i50qCGV/view?usp=drivesdk",
+        "name": "27 PraisesDoxastikon-?-GC-Orthros-Herman of Alaska, Enlightener of the Aleuts.pdf",
+        "description": "[O] [PR] <b>DOXASTICON FOR THE FOREFATHERS IN TONE SEVEN | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 13 Herman of Alaska, Enlightener of the Aleuts",
+        "periodId": "menaion",
+        "feast": "Herman of Alaska, Enlightener of the Aleuts",
+        "feastId": "13-12"
+      }
+    ]
+  },
   "[O] [PR] DOXASTICON OF FOREFEAST OF THE NATIVITY TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -7759,6 +7855,22 @@
         "periodId": "menaion",
         "feast": "Great-martyr Barbara & Venerable John of Damascus",
         "feastId": "04-12"
+      }
+    ]
+  },
+  "[O] [PR] FOR ST. HERMAN TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1c_oJTLeQlNFftGj2cS_xd3f0xbN5ABDW/view?usp=drivesdk",
+        "name": "26 Praises-pl4th-JEM-Orthros-Herman of Alaska, Enlightener of the Aleuts.pdf",
+        "description": "[O] [PR] <b>For St. Herman in Tone Eight<br />(**</b><i><b>What shall we now call you</b></i><b>**) | El Massih</b>",
+        "automelon": "WHAT SHALL WE NOW CALL YOU",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 13 Herman of Alaska, Enlightener of the Aleuts",
+        "periodId": "menaion",
+        "feast": "Herman of Alaska, Enlightener of the Aleuts",
+        "feastId": "13-12"
       }
     ]
   },
@@ -7983,6 +8095,22 @@
         "periodId": "menaion",
         "feast": "Leave-Taking (Apodosis) of Entrance of Theotokos",
         "feastId": "25-11"
+      }
+    ]
+  },
+  "[O] [PR] FOR THE FOREFATHERS TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1cMPwqh0iDyQYnBkM2oyuoyge8KmkBXpd/view?usp=drivesdk",
+        "name": "26 Praises-2nd-JEM-Orthros-Sunday of the Forefathers of Jesus.pdf",
+        "description": "<b>[O] [PR] For the Forefathers in Tone Two<br /></b>(<i>**O house of Ephratha**</i>) | El Massih",
+        "automelon": "O HOUSE OF EPHRATHA",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 11-12_to_17-12 Sunday of the Forefathers of Jesus",
+        "periodId": "menaion",
+        "feast": "Sunday of the Forefathers of Jesus",
+        "feastId": "11-12_to_17-12"
       }
     ]
   },
@@ -8745,14 +8873,14 @@
     "versions": [
       {
         "label": "Creemens",
-        "url": "https://drive.google.com/file/d/1ps0iMrRFFhqrD3MzfMZNPE7jaylsHx9i/view?usp=drivesdk",
-        "name": "23 AfterPsalm50Hymns-?-GC-Orthros-Great-martyr Barbara & Venerable John of Damascus.pdf",
-        "description": "[O] [PS50]  <b>FESTAL TROPARIA</b><b> AFTER PSALM 50 IN TONE TWO | Creemens</b>",
+        "url": "https://drive.google.com/file/d/1r-UjSH4jfbDY4jbDfohMX9_9leGj9Egy/view?usp=drivesdk",
+        "name": "25 PostPsalm50-1st-GC-The Holy Apostle Andrew.pdf",
+        "description": "[O] [PS50] FESTAL TROPARIA AFTER PSALM 50 IN TONE TWO | Creemens",
         "automelon": "",
-        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
+        "path": "MyPrivateEnglishMusic / Menaion / 03 November / 30 The Holy Apostle Andrew the First-Called",
         "periodId": "menaion",
-        "feast": "Great-martyr Barbara & Venerable John of Damascus",
-        "feastId": "04-12"
+        "feast": "The Holy Apostle Andrew the First-Called",
+        "feastId": "30-11"
       }
     ]
   },
@@ -9679,7 +9807,7 @@
         "path": "MyPrivateEnglishMusic / Menaion / 02 October / 11-17 The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
         "periodId": "menaion",
         "feast": "The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
-        "feastId": "10-11-17"
+        "feastId": "11-10_to_17-10"
       }
     ]
   },
@@ -9695,7 +9823,7 @@
         "path": "MyPrivateEnglishMusic / Menaion / 11 July / 13-19 Sunday of Holy Fathers of the Ecumenical Council",
         "periodId": "menaion",
         "feast": "Sunday of Holy Fathers of the Ecumenical Council",
-        "feastId": "07-13-19"
+        "feastId": "13-07_to_19-07"
       }
     ]
   },
@@ -10735,7 +10863,7 @@
         "path": "MyPrivateEnglishMusic / Menaion / 02 October / 11-17 The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
         "periodId": "menaion",
         "feast": "The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
-        "feastId": "10-11-17"
+        "feastId": "11-10_to_17-10"
       }
     ]
   },
@@ -11466,7 +11594,7 @@
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 02 October / 11-17 The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
         "periodId": "menaion",
         "feast": "The Sunday of the Holy Fathers of the Seventh Ecumenical Council",
-        "feastId": "10-11-17"
+        "feastId": "11-10_to_17-10"
       },
       {
         "label": "Boyer",
@@ -11477,7 +11605,7 @@
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 11 July / 13-19 July First Sunday of the Holy Fathers of the 4th Ecumenical Council",
         "periodId": "menaion",
         "feast": "July First Sunday of the Holy Fathers of the 4th Ecumenical Council",
-        "feastId": "07-13-19"
+        "feastId": "13-07_to_19-07"
       },
       {
         "label": "AA - w",

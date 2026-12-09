@@ -117,7 +117,9 @@ const { spawnSync } = require('node:child_process');
 const crypto = require('node:crypto');
 
 const ROOT = path.join(os.homedir(), 'Documents', 'ByzMusic-Inbox');
-const VERSION = '6.3.6';
+const VERSION = '6.3.8';
+require('./feast-calendar.js');
+const { permanentFeast } = globalThis.FeastCalendar;
 const SWIFT = path.join(__dirname, 'extract-pdf.swift');
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 const TONES = {1:'1st',2:'2nd',3:'3rd',4:'4th',5:'pl1st',6:'pl2nd',7:'pl3rd-grave',8:'pl4th'};
@@ -198,9 +200,10 @@ function serviceHeading(raw){
   const l=lines(raw).slice(0,8); const i=l.findIndex(x=>/^(?:great |festal |daily )?(?:vespers|orthros|divine liturgy variables|the litia and artoklasia)\b/i.test(x));
   if(i<0)return null;
   const date=explicitDate(l[i]); if(!date)return null;
-  const title=(l[i+1]||'').replace(/[\u0600-\u08ff]/g,' ').trim(); if(!validFeastTitle(title))return {date,title:null};
+  const start = /^tone\b/i.test(l[i+1]||'') ? i+2 : i+1;
+  const title=(l[start]||'').replace(/[\u0600-\u08ff]/g,' ').trim(); if(!validFeastTitle(title))return {date,title:null};
   const feasts=[title];
-  for(const row of l.slice(i+2)) {
+  for(const row of l.slice(start+1)) {
     if(!validFeastTitle(row)||/^(?:the second antiphon|served|blessed|amen|come|save us|people|during|after|today|glory|o heavenly|the psalm)\b/i.test(row)||row.length>160||/[.!?:]$/.test(row)) break;
     feasts.push(row);
   }
@@ -279,6 +282,8 @@ function tonesIn(s) {
 function sectionFrom(filename, text) {
   // Nu atribuim un serviciu pe baza unui singur cuvant generic.
   const n = filename.replace(/\.pdf$/i,'').replace(/[_-]/g,' ');
+  if (/\bdoxa\s+praises\b/i.test(n)) return {service:'Orthros',number:'27',section:'PraisesDoxastikon',source:'nume'};
+  if (/\b(?:kont|kontakion)\b/i.test(n) && /prefeast|forefeast/i.test(n)) return {service:'DivineLiturgy',number:'31',section:'Kontakion',source:'nume'};
   if (/\bdoxa\s+aposticha\b/i.test(n)) return {service:'Vespers',number:'07',section:'ApostichaDoxastikon',source:'nume'};
   if (/\bdoxa\s+lihc\b/i.test(n)) return {service:'Vespers',number:'02',section:'LihcDoxastikon',source:'nume'};
   if (/forefeast|prefeast|prefestal/i.test(n)) { if(/lihc/i.test(n)) return {service:'Vespers',number:'03',section:'LihcTheotokion',source:'nume'}; if(/aposticha/i.test(n)) return {service:'Vespers',number:'07',section:'ApostichaTheotokion',source:'nume'}; }
@@ -352,6 +357,7 @@ function feastDateFromText(text) {
 }
 function sameDate(a,b) { return !!(a && b && a.month===b.month && a.day===b.day); }
 function serviceType(filename) {
+  if (/\bREAD\b/i.test(filename)) return 'DivineLiturgy';
   if (/\bORTHROS\b|\bORTH\b/i.test(filename)) return 'Orthros';
   if (/\b(?:VESP(?:ERS)?|LITART|LITIA)\b/i.test(filename)) return 'Vespers';
   return null;
@@ -589,6 +595,24 @@ function analyze(file,access,services,originalName=null) {
     if(resolved){general=resolved;feast=resolved.hymnFeast;}
     else {category='NECONFIRMAT';notes.push('Sarbatoarea individuala sau data de utilizare neconfirmata.');}
   }
+  // Identitate explicita a cantarii, nu doar titlul slujbei sau data.
+  const range = permanentFeast(filename+' '+lines(base.text).slice(0,12).join(' ')+' '+ocrHead);
+  if (range && (category==='Menaion' || category==='NECONFIRMAT') && sec.section!=='Unknown') {
+    feast=range.feast_name; feastSource='identitate explicita: calendar permanent'; category='Menaion';
+    notes.push('Folder permanent: '+range.folder);
+  }
+  // In a mixed fixed/variable service, use the individual fixed feast.
+  if (!range && sec.section !== 'Unknown') {
+    const hits = new Map();
+    const evidence = norm(filename+' '+lines(base.text).slice(0,12).join(' ')+' '+ocrHead).split(' ');
+    for (const svc of services.filter(s=>s.service===sec.service && s.date && !/LITART|LITIA/i.test(s.name) && s.feasts?.some(f=>permanentFeast(f)))) {
+      for (const label of svc.feasts.filter(f=>!permanentFeast(f))) {
+        const words=norm(label).split(' ').filter(w=>w.length>=6 && !/^(enlightener|wonderworker|archbishop|apostle|martyr|theotokos|righteous)$/.test(w));
+        if(words.some(w=>evidence.includes(w))) hits.set(JSON.stringify([svc.date,label]),{date:svc.date,title:label});
+      }
+    }
+    if(hits.size===1){general=[...hits.values()][0];feast=general.title;category='Menaion';feastSource='individual fixed feast in Service-PDF';}
+  }
   const feastLabel = feast || 'Feast-UNCONFIRMED';
   const tonePart = multiTone?'':`-${tone}`;
   // Exceptie confirmata: PDF-ul Katherine contine trei exaposteilaria;
@@ -613,7 +637,9 @@ function analyze(file,access,services,originalName=null) {
     const datedNov21 = /\bnovember 21(st)?\b/.test(pdfHeader) ||
       (/(?:^|[^0-9])1121(?:[^0-9]|$)/.test(filename) &&
        /(?:entry|entrance)[-_ ](?:of[-_ ](?:the[-_ ])?)?theotokos|theotokos[-_ ](?:entry|entrance)/i.test(filename));
-    if (feast==='After-feast of the Entrance of the Theotokos' && datedNov22) {
+    if (range && feast===range.feast_name) {
+      destination += '/'+String((range.month+3)%12+1).padStart(2,'0')+' '+MONTHS[range.month-1]+'/'+range.folder;
+    } else if (feast==='After-feast of the Entrance of the Theotokos' && datedNov22) {
       destination += '/03 November/22 Sunday Tone 8, After-feast of the Entrance of the Theotokos';
     } else if (feast==='Entrance of the Theotokos into the Temple' && datedNov21) {
       destination += '/03 November/21 Entrance of the Theotokos into the Temple';
@@ -653,7 +679,7 @@ function filenameOnlyCanonConfirmed(r) {
 function localTarget(r) {
   if (/lihc.*sticheras.*doxastikon/i.test(r.filename)) return null;
   if (/glory-at-the-aposticha-and-idiomelon-after-the-orthros-gospel/i.test(r.filename)) return null;
-  if (/(?:prefestal|prefeast|forefeast)/i.test(r.filename) && !r.textual) return null;
+  if (/(?:prefestal|prefeast|forefeast)/i.test(r.filename) && !r.textual && !permanentFeast(r.feast)) return null;
   const prefix = r.access === 'Public'
     ? 'Byzantine Music/EnglishByzantineMusic/'
     : 'MyPrivateEnglishMusic/';

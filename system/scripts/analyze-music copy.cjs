@@ -117,13 +117,13 @@ const { spawnSync } = require('node:child_process');
 const crypto = require('node:crypto');
 
 const ROOT = path.join(os.homedir(), 'Documents', 'ByzMusic-Inbox');
-const VERSION = '6.3.3';
+const VERSION = '6.3.6';
 const SWIFT = path.join(__dirname, 'extract-pdf.swift');
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 const TONES = {1:'1st',2:'2nd',3:'3rd',4:'4th',5:'pl1st',6:'pl2nd',7:'pl3rd-grave',8:'pl4th'};
 const PLAGAL = {first:'pl1st',second:'pl2nd',third:'pl3rd-grave',fourth:'pl4th','1st':'pl1st','2nd':'pl2nd','3rd':'pl3rd-grave','4th':'pl4th'};
 const SECTIONS = [
-  ['Vespers','02','LihcDoxastikon',/doxastikon.{0,45}(lord.{0,15}cried|lihc)|doxastikon.at.lord/i],
+  ['Vespers','02','LihcDoxastikon',/lihc.{0,25}doxastik[oc]n|doxastik[oc]n.{0,45}(lord.{0,15}cried|lihc)|doxastikon.at.lord/i],
   ['Vespers','03','LihcTheotokion',/dogmatic.{0,15}theotokion|lihc.{0,25}theotokion/i],
   ['Vespers','01','LihcSticheras',/stichera.{0,35}(lihc|lord.{0,15}cried)|stichera.on.lihc/i],
   ['Vespers','05','LitiaDoxastikon',/(lity|litia).{0,25}doxastikon|doxastikon.{0,25}(lity|litia)/i],
@@ -199,7 +199,35 @@ function serviceHeading(raw){
   if(i<0)return null;
   const date=explicitDate(l[i]); if(!date)return null;
   const title=(l[i+1]||'').replace(/[\u0600-\u08ff]/g,' ').trim(); if(!validFeastTitle(title))return {date,title:null};
-  return {date,title};
+  const feasts=[title];
+  for(const row of l.slice(i+2)) {
+    if(!validFeastTitle(row)||/^(?:the second antiphon|served|blessed|amen|come|save us|people|during|after|today|glory|o heavenly|the psalm)\b/i.test(row)||row.length>160||/[.!?:]$/.test(row)) break;
+    feasts.push(row);
+  }
+  return {date,title,feasts};
+}
+// Match individual feast independently of the common day folder.
+function combinedFeast(filename,raw,services,confirmedService=null){
+  const key=x=>norm(x).replace(/\bconsecr(?:ation|aton|ate|ated|ating)?\b/g,'consecration');
+  const name=key(filename), head=key(lines(raw).slice(0,12).join(' '));
+  const date=explicitDate(filename,true)||explicitDate(raw);
+  const groups=new Map();
+  for(const svc of services){
+    if(!svc.date||!validFeastTitle(svc.heading)||svc.feasts?.length<2)continue;
+    if(confirmedService&&!sameDate(svc.date,confirmedService.date))continue;
+    const k=JSON.stringify([svc.date,svc.heading]);
+    groups.set(k,{date:svc.date,title:svc.heading,feasts:svc.feasts});
+  }
+  const hits=[];
+  for(const g of groups.values()){
+    const stop=new Set('church theotokos righteous saint holy great martyr apostle bishop archbishop sunday tone jerusalem'.split(' '));
+    const matches=g.feasts.filter(f=>key(f).split(' ').some(w=>w.length>=6&&!stop.has(w)&&name.split(' ').includes(w)));
+    const fallback=g.feasts.filter(f=>key(f).split(' ').some(w=>w.length>=6&&!stop.has(w)&&head.split(' ').includes(w)));
+    const chosen=fallback.length===1?fallback:matches.length?matches:fallback;
+    if(chosen.length===1&&(confirmedService||!date||sameDate(date,g.date)))hits.push({...g,hymnFeast:chosen[0]});
+    else if(chosen.length===2&&matches.length===2&&(confirmedService||!date||sameDate(date,g.date)))hits.push({...g,hymnFeast:chosen.join(' and ')});
+  }
+  return hits.length===1?hits[0]:null;
 }
 function matchMenaion(filename,raw,services){
   const head=lines(raw).slice(0,12).join(' ');
@@ -232,6 +260,9 @@ function tonesIn(s) {
   const found = [];
   const greek = text.match(/(?:mode|tone)\s*(?:(π\s*[./]?\s*λ|p\s*[./]?\s*l|plagal)\.?\s*)?(πα|pa|νη|ni)(?![a-zα-ω])/iu);
   if(greek) { if(greek[1]) found.push(/^(πα|pa)$/iu.test(greek[2])?'pl1st':'pl4th'); else if(/^(πα|pa)$/iu.test(greek[2])) found.push('1st'); }
+  if (/\b(?:mode|tone)\s+thi\b/i.test(text)) found.push('4th');
+  const named=text.match(/\b(?:mode|tone)\s+(one|two|three|four|five|six|seven|eight)\b/);
+  if(named) found.push(TONES[['one','two','three','four','five','six','seven','eight'].indexOf(named[1])+1]);
   const ordinal={first:'1st',second:'2nd',third:'3rd',fourth:'4th'};
   
   const patterns = [
@@ -248,6 +279,8 @@ function tonesIn(s) {
 function sectionFrom(filename, text) {
   // Nu atribuim un serviciu pe baza unui singur cuvant generic.
   const n = filename.replace(/\.pdf$/i,'').replace(/[_-]/g,' ');
+  if (/\bdoxa\s+aposticha\b/i.test(n)) return {service:'Vespers',number:'07',section:'ApostichaDoxastikon',source:'nume'};
+  if (/\bdoxa\s+lihc\b/i.test(n)) return {service:'Vespers',number:'02',section:'LihcDoxastikon',source:'nume'};
   if (/forefeast|prefeast|prefestal/i.test(n)) { if(/lihc/i.test(n)) return {service:'Vespers',number:'03',section:'LihcTheotokion',source:'nume'}; if(/aposticha/i.test(n)) return {service:'Vespers',number:'07',section:'ApostichaTheotokion',source:'nume'}; }
   if (/doxastikon.*olihc/i.test(n)) return {service:'Vespers',number:'02',section:'LihcDoxastikon',source:'nume'};
   if (/afterpsalm5[p0]idiomelon/i.test(n)) return {service:'Orthros',number:'23',section:'AfterPsalm50Idiomelon',source:'nume'};
@@ -331,7 +364,7 @@ function serviceDocuments() {
     const data = extract(path.join(dir,name),true);
     const text = lines(data.text).join(' ');
     const heading=serviceHeading(data.text);
-    return {name,service,date:heading?.date||serviceDate(name,service),heading:heading?.title,raw:data.text,text,status:data.status,feast:heading?.title||feastFrom(name+' '+text)};
+    return {name,service,date:heading?.date||serviceDate(name,service),heading:heading?.title,feasts:heading?.feasts||[],raw:data.text,text,status:data.status,feast:heading?.title||feastFrom(name+' '+text)};
   });
   for(const d of docs){ if(validFeastTitle(d.heading))continue; const titles=[...new Set(docs.filter(x=>sameDate(x.date,d.date)&&validFeastTitle(x.heading)).map(x=>x.heading))]; if(titles.length===1){d.heading=titles[0];d.feast=titles[0];} }
   return docs;
@@ -377,8 +410,8 @@ function textMatch(file,ex,sec,services) {
   return ocr.status===0?score(ocr.stdout.toString()):null;
 }
 
-function analyze(file,access,services) {
-  const filename = path.basename(file);
+function analyze(file,access,services,originalName=null) {
+  const filename = originalName || path.basename(file);
   const base = extract(file);
   const ex = musicOCR(file,base,filename,access,services);
   const ocrHead = ex.ocrHeader || '';
@@ -400,7 +433,33 @@ function analyze(file,access,services) {
   let feast = feastFrom(filename+' '+header);
   let feastSource = feast ? 'partitura' : 'neconfirmata';
   let general = !feast ? (matchMenaion(filename,ex.text,services) || matchMenaion(filename,ocrHead,services)) : null;
-  if(general){feast=general.title;feastSource='data si titlu Service-PDF + partitura';}
+  const combined=combinedFeast(filename,header,services);
+  if(combined)general=combined;
+  // Reutilizare: data originala nu exclude o cantare confirmata in slujba.
+  if(!general && sec.section!=='Unknown') {
+    const hits=new Map();
+    for(const svc of services.filter(s=>s.service===sec.service && s.date && validFeastTitle(s.heading))) {
+      const g=combinedFeast(filename,header,services,svc);
+      const labels=g?[g.hymnFeast]:[svc.heading];
+      const stop=new Set('church theotokos righteous saint holy great martyr apostle bishop archbishop sunday tone jerusalem elevation'.split(' '));
+      const key=x=>norm(x).replace(/\bconsecr(?:ation|aton|ate|ated|ating)?\b/g,'consecration');
+      const evidence=key(filename+' '+header);
+      const sectionKey=sec.section.replace(/(?:A|B)$/,'').toLowerCase();
+      for(const label of labels){
+        const words=key(label).split(' ').filter(w=>w.length>=5&&!stop.has(w));
+        if(!words.some(w=>evidence.split(' ').includes(w)))continue;
+        const confirmed=serviceBlocks(svc).some(b=>{
+          const title=key(b.title);
+          const moment=sectionKey==='apolytikion'?/\bapolytikion\b/.test(title):sectionFrom('',b.title).section.toLowerCase()===sectionKey;
+          return moment && words.some(w=>title.split(' ').includes(w));
+        });
+        if(confirmed)hits.set(JSON.stringify([svc.date,svc.heading,label]),g||{date:svc.date,title:svc.heading,hymnFeast:label});
+      }
+    }
+    if(hits.size===1){general=[...hits.values()][0];notes.push('Reutilizare confirmata prin titlul si momentul din Service-PDF; data originala nu limiteaza destinatia.');}
+    else if(hits.size>1)notes.push('Reutilizare: mai multe servicii candidate; selectati serviciul curent.');
+  }
+  if(general){feast=general.hymnFeast||general.title;feastSource='data si titlu Service-PDF + partitura';}
   let category = 'Menaion';
   let matchedIncipit = null;
 
@@ -471,9 +530,9 @@ function analyze(file,access,services) {
   let textual=null;
   if(category==='Menaion' && sec.section!=='Unknown' && (!feast || general || /forefeast|prefeast|prefestal|stichera.on.lihc/i.test(filename))) {
     textual=textMatch(file,ex,sec,services);
-    if(textual){ const svc=textual.svc; general={date:svc.date,title:svc.heading}; feast=svc.heading; feastSource='text Service-PDF'; notes.push('Text confirmat: '+svc.name+' / '+textual.title+' / scor '+textual.score);
+    if(textual){ const svc=textual.svc; general=combinedFeast(filename,header,services,svc)||(general && sameDate(general.date,svc.date)?general:{date:svc.date,title:svc.heading}); feast=general.hymnFeast||svc.heading; feastSource='text Service-PDF'; notes.push('Text confirmat: '+svc.name+' / '+textual.title+' / scor '+textual.score);
       const words={one:'1st',two:'2nd',three:'3rd',four:'4th',five:'pl1st',six:'pl2nd',seven:'pl3rd-grave',eight:'pl4th'}; const t=textual.title.match(/in tone (one|two|three|four|five|six|seven|eight)/i); if(t && tone==='?')tone=words[t[1].toLowerCase()];
-      if(sec.section==='LihcSticheras' && /^(?:also )?for /i.test(textual.title)) sec.section+=/^also /i.test(textual.title)?'B':'A';
+      if(sec.section==='LihcSticheras' && !general.feasts?.length && /^(?:also )?for /i.test(textual.title)) sec.section+=/^also /i.test(textual.title)?'B':'A';
     }
   }
   const candidateServices=services.filter(s => s.service===sec.service);
@@ -525,6 +584,11 @@ function analyze(file,access,services) {
                   /second.canon/i.test(filename) ? 'CanonOde9Second' : 'CanonOde9';
   }
   if(general && sec.section==='Exaposteilarion' && /\b1st Exaposteilarion\b/i.test(ex.text) && /\b2nd Exaposteilarion\b/i.test(ex.text)){const ts=tonesIn(ex.text);if(ts.length>1){multiTone=true;hymns=ts.map(t=>'Exaposteilarion — '+t);sec.section='Exaposteilaria';}}
+  if(general && !general.hymnFeast && services.some(s=>sameDate(s.date,general.date)&&s.feasts?.length>1)){
+    const resolved=combinedFeast(filename,header,services,textual?.svc);
+    if(resolved){general=resolved;feast=resolved.hymnFeast;}
+    else {category='NECONFIRMAT';notes.push('Sarbatoarea individuala sau data de utilizare neconfirmata.');}
+  }
   const feastLabel = feast || 'Feast-UNCONFIRMED';
   const tonePart = multiTone?'':`-${tone}`;
   // Exceptie confirmata: PDF-ul Katherine contine trei exaposteilaria;
@@ -587,6 +651,7 @@ function filenameOnlyCanonConfirmed(r) {
     r.destination.endsWith('/03 November/21 Entrance of the Theotokos into the Temple');
 }
 function localTarget(r) {
+  if (/lihc.*sticheras.*doxastikon/i.test(r.filename)) return null;
   if (/glory-at-the-aposticha-and-idiomelon-after-the-orthros-gospel/i.test(r.filename)) return null;
   if (/(?:prefestal|prefeast|forefeast)/i.test(r.filename) && !r.textual) return null;
   const prefix = r.access === 'Public'
@@ -661,6 +726,9 @@ async function renameOnly(plan, manifest) {
       try {fs.unlinkSync(p.source);}
       catch(e) {fs.unlinkSync(target);throw e;}
       const record={source:p.source,renamed:target,finalTarget:p.target,sha256,result:{...p.result,filename:path.basename(target)},time:new Date().toISOString()};
+      const old=manifest.findIndex(m=>m.renamed===p.source);
+      if(old>=0){record.source=manifest[old].source; manifest.splice(old,1);}
+      delete record.result.manifestRecord; delete record.result.actualSource;
       manifest.push(record);
       saveManifest(manifest);
       fs.appendFileSync(logFile,JSON.stringify({status:'RENAMED',...record})+'\n');
@@ -689,7 +757,7 @@ function buildPlan(results) {
   const plan = [];
   const reserved = new Set();
   for (const r of results) {
-    const source = path.join(ROOT, 'Music-PDF', r.access, r.filename);
+    const source = r.actualSource || path.join(ROOT, 'Music-PDF', r.access, r.filename);
     const target = localTarget(r);
     let reason = '';
     if (!target) {
@@ -711,7 +779,7 @@ function buildPlan(results) {
     else if (fs.existsSync(target)) reason = 'destinatia exista deja';
     else if (!fs.existsSync(source)) reason = 'sursa lipseste';
     if (target) reserved.add(target);
-    plan.push({source, target, reason, result:r});
+    plan.push({source, target, reason, result:r, fromManifest:!!r.manifestRecord});
   }
   return plan;
 }
@@ -788,10 +856,14 @@ async function main() {
   for (const access of ['Public','Restricted']) {
     const dir=path.join(ROOT,'Music-PDF',access);
     if (!fs.existsSync(dir)) {console.log('Folder lipsa:',dir);continue;}
-    const alreadyRenamed=new Set(manifest.map(m=>m.renamed));
+    const alreadyRenamed=new Map(manifest.map(m=>[m.renamed,m]));
     for (const name of fs.readdirSync(dir).filter(n=>/\.pdf$/i.test(n)).sort()) {
-      if (alreadyRenamed.has(path.join(dir,name))) continue;
-      results.push(analyze(path.join(dir,name),access,services));
+      const file=path.join(dir,name), m=alreadyRenamed.get(file);
+      if(m){
+        if(path.dirname(m.source)!==dir || fingerprint(file)!==m.sha256) continue;
+        const r=analyze(file,access,services,path.basename(m.source));
+        r.actualSource=file; r.manifestRecord=m; results.push(r);
+      } else results.push(analyze(file,access,services));
     }
   }
   // A/B numai pentru pozitii distincte 07 in aceeasi sarbatoare.
@@ -822,12 +894,12 @@ async function main() {
     r.notes.forEach(n=>console.log('  NOTE: '+n));
     if (r.ex.error) console.log('  ERROR: '+r.ex.error);
   }
-  console.log(`\nTotal PDF-uri muzicale: ${results.length + manifest.filter(m=>fs.existsSync(m.renamed)).length}`);
+  console.log(`\nTotal PDF-uri muzicale: ${results.length + manifest.filter(m=>fs.existsSync(m.renamed)&&!results.some(r=>r.actualSource===m.renamed)).length}`);
   const plan = buildPlan(results);
   // Fisiere redenumite anterior: folosim clasificarea validata in manifest,
   // nu incercam sa deducem din nou sarbatoarea din numele normalizat.
   for (const m of manifest) {
-    if (!fs.existsSync(m.renamed)) continue;
+    if (!fs.existsSync(m.renamed) || plan.some(p=>p.source===m.renamed)) continue;
     const original=plan.findIndex(p=>p.source===m.source);
     if (original>=0) plan.splice(original,1);
     const valid=path.dirname(m.renamed)===path.dirname(m.source) &&
@@ -841,7 +913,7 @@ async function main() {
   for (const p of plan) console.log((p.reason ? 'SKIP' : 'READY') + ': ' + p.result.filename +
     (p.reason ? ' — ' + p.reason : ' => ' + p.target));
   console.log(`READY: ${plan.filter(p=>!p.reason).length}; SKIP: ${plan.filter(p=>p.reason).length}`);
-  if (rename) await renameOnly(plan.filter(p=>!p.fromManifest),manifest);
+  if (rename) await renameOnly(plan,manifest);
   else if (apply) await applyPlan(plan,manifest);
   else console.log('PREVIEW ONLY — foloseste --apply pentru executare cu confirmare.\n');
 }
