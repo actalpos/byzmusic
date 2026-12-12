@@ -7353,13 +7353,6 @@
       }
     ]
   },
-  "[O] [PR] AINOI ( PRAISES ) TONE THREE": {
-    "url": "https://drive.google.com/file/d/1F1gHmvqAArg1b2dGpPfgO_W7FMEIBrRH/view?usp=drivesdk",
-    "name": "14 LetEveryBreath-3rd.pdf",
-    "description": "[O] [PR] AINOI (PRAISES) IN TONE THREE",
-    "path": "Byzantine Music / EnglishByzantineMusic / Orthros",
-    "automelon": ""
-  },
   "[O] RESURRECTIONAL KATHISMATA HYMNS TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -7664,6 +7657,13 @@
       }
     ]
   },
+  "[O] [PR] AINOI ( PRAISES ) TONE THREE": {
+    "url": "https://drive.google.com/file/d/1F1gHmvqAArg1b2dGpPfgO_W7FMEIBrRH/view?usp=drivesdk",
+    "name": "14 LetEveryBreath-3rd.pdf",
+    "description": "[O] [PR] AINOI (PRAISES) IN TONE THREE",
+    "path": "Byzantine Music / EnglishByzantineMusic / Orthros",
+    "automelon": ""
+  },
   "[O] [PR] AINOI ( PRAISES ) TONE TWO": {
     "url": "https://drive.google.com/file/d/1UvSorQwCIaVbzLV9YAnwGdGW9y7iSIL6/view?usp=drivesdk",
     "name": "14 LetEveryBreath-2nd.pdf",
@@ -7732,22 +7732,6 @@
         "periodId": "menaion",
         "feast": "Conception of the Theotokos by Righteous Anna",
         "feastId": "09-12"
-      }
-    ]
-  },
-  "[O] [PR] DOXASTICON FOR THE FOREFATHERS TONE SEVEN": {
-    "type": "multi",
-    "versions": [
-      {
-        "label": "Creemens",
-        "url": "https://drive.google.com/file/d/13HbmPMfioFVdkJn2yphI-xS69i50qCGV/view?usp=drivesdk",
-        "name": "27 PraisesDoxastikon-?-GC-Orthros-Herman of Alaska, Enlightener of the Aleuts.pdf",
-        "description": "[O] [PR] <b>DOXASTICON FOR THE FOREFATHERS IN TONE SEVEN | Creemens</b>",
-        "automelon": "",
-        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 13 Herman of Alaska, Enlightener of the Aleuts",
-        "periodId": "menaion",
-        "feast": "Herman of Alaska, Enlightener of the Aleuts",
-        "feastId": "13-12"
       }
     ]
   },
