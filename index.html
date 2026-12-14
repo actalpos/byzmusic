@@ -122,10 +122,19 @@
 
             Object.keys(grouped).sort().forEach(day => {
                 const monthName = MONTHS[Number(m) - 1];
+                const feastNames = new Set();
+                grouped[day].forEach(f => {
+                    const dayFolder = f.file.split("/")[3] || "";
+                    const feastName = dayFolder.replace(/^\d{2}(?:\s+|$)/, "").trim();
+                    if (feastName) feastNames.add(feastName);
+                });
 
                 const header = document.createElement("div");
                 header.className = "fs-3 mb-3";
                 header.innerText = `${monthName} ${day}`;
+                if (feastNames.size) {
+                    header.innerText += ` — ${[...feastNames].join("; ")}`;
+                }
                 list.appendChild(header);
 
                 grouped[day].forEach(f => {
