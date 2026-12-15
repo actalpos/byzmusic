@@ -1550,6 +1550,22 @@
     "automelon": "",
     "periodId": "triodion"
   },
+  "DOXASTICON FOR THE FOREFEAST IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1ka2-GV3eIwWxt-EAt38WHC_p3f8mLJKd/view?usp=drivesdk",
+        "name": "Behold the time of our salvation-2nd-Creemens-ForefeastNativity.pdf",
+        "description": "<b>DOXASTICON FOR THE FOREFEAST<br />IN TONE TWO | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 03 November / 26-11_to_24-12 Forefeast of the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Forefeast of the Nativity of Christ",
+        "feastId": "26-11_to_24-12"
+      }
+    ]
+  },
   "DOXASTICON FOR THE FOURTH SUNDAY OF LENT IN TONE ONE": {
     "type": "multi",
     "versions": [
@@ -3087,6 +3103,22 @@
     "automelon": "UNTO THEM THAT FEAR THEE",
     "periodId": "triodion"
   },
+  "FOR THE FOREFEAST OF THE NATIVITY IN TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1ECWIeYbGrZKIQgVPn-Tp_TvPfvWSYrtu/view?usp=drivesdk",
+        "name": "03 O Pure Living Palace-1st-JEM-Vespers-Sunday before the Nativity.pdf",
+        "description": "<b>For the Forefeast of the Nativity in Tone One (**</b><i><b>O all-lauded Martyrs</b></i><b>**) | El Massih</b>",
+        "automelon": "O ALL-LAUDED MARTYRS",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 26-11_to_24-12 Forefeast of the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Forefeast of the Nativity of Christ",
+        "feastId": "26-11_to_24-12"
+      }
+    ]
+  },
   "FOR THE FOURTH WEDNESDAY IN TONE FOUR": {
     "type": "multi",
     "versions": [
@@ -4151,14 +4183,14 @@
     "versions": [
       {
         "label": "Archdiocese",
-        "url": "https://drive.google.com/file/d/1Dw5Oc_Nw1eEO0s95UGybZe70y6VvYEdh/view?usp=drivesdk",
-        "name": "41 kontakion-prefeast-nativity_of_christ-htm.pdf",
-        "description": "<b>KONTAKION OF PREPARATION OF CHRIST’S NATIVITY IN TONE THREE<br />(</b><i><b>**The original melody**</b></i><b>) | Archdiocese</b>",
-        "automelon": "ORIGINAL MELODY",
-        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 29 Sunday Tone 1, Martyr Paramonos and the 370 Martyrs in Bithynia",
+        "url": "https://drive.google.com/file/d/1h0l0T5yHX1s1fijhUxwX6DlMlA5kZkEN/view?usp=drivesdk",
+        "name": "40 Kontakion-3rd-AA-Orthros-Spyridon, bishop of Trimythous, the Wonderworker.pdf",
+        "description": "<u style=\"font-weight: 700;\">KONTAKION OF PREPARATION OF CHRIST’S NATIVITY IN TONE THREE | Archdiocese</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 12 Spyridon, bishop of Trimythous, the Wonderworker",
         "periodId": "menaion",
-        "feast": "Sunday Tone 1, Martyr Paramonos and the 370 Martyrs in Bithynia",
-        "feastId": "29-11"
+        "feast": "Spyridon, bishop of Trimythous, the Wonderworker",
+        "feastId": "12-12"
       }
     ]
   },
@@ -5706,6 +5738,22 @@
       }
     ]
   },
+  "[APL] APOLYTIKION OF SUNDAY BEFORE THE NATIVITY TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St ANthony Mon",
+        "url": "https://drive.google.com/file/d/1IeDGmjfpLU_qBO3umDTNyWfA5wJN4pTj/view?usp=drivesdk",
+        "name": "08 Apolytikion-2nd-SA-Vespers-Sunday before the Nativity.pdf",
+        "description": "[APL] <b>APOLYTIKION OF SUNDAY BEFORE THE NATIVITY IN TONE TWO | St ANthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 18-12_to_24-12 Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "periodId": "menaion",
+        "feast": "Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "feastId": "18-12_to_24-12"
+      }
+    ]
+  },
   "[APL] APOLYTIKION OF THE CONSECRATION TONE FOUR": {
     "type": "multi",
     "versions": [
@@ -5784,6 +5832,22 @@
         "periodId": "menaion",
         "feast": "Sunday of the Forefathers of Jesus",
         "feastId": "11-12_to_17-12"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF THE FOREFEAST OF THE NATIVITY TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1UhEhh_wZvuSCJJ6GSPxKNch7Ft8ROSf_/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-AA-Vespers-Forefeast of the Nativity of Christ.pdf",
+        "description": "[APL] <b>APOLYTIKION OF THE FOREFEAST OF THE NATIVITY IN TONE FOUR<br />(**</b><i><b>Joseph was amazed</b></i><b>**) | Archdiocese</b>",
+        "automelon": "JOSEPH WAS AMAZED",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 26-11_to_24-12 Forefeast of the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Forefeast of the Nativity of Christ",
+        "feastId": "26-11_to_24-12"
       }
     ]
   },
@@ -7422,14 +7486,14 @@
     "versions": [
       {
         "label": "Karam",
-        "url": "https://drive.google.com/file/d/1jy9I4qetB6ym2tWmP_Yo7DyqeW0hGGEc/view?usp=drivesdk",
-        "name": "10 AfterPsalm50Troparia-2nd.pdf",
-        "description": "[O] FESTAL TROPARIA AFTER PSALM 50 IN TONE TWO | Karam",
+        "url": "https://drive.google.com/file/d/1CwYWAUYdnNjSHuVxynZGYcsQRw-EwMA_/view?usp=drivesdk",
+        "name": "23 AfterPsalm50-2nd-Karam-Orthros-StRaphaelOfBrooklyn.pdf",
+        "description": "[O] FESTAL TROPARIA AFTER PSALM 50 IN TONE TWO | Karam",
         "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
-        "periodId": "octoechos",
-        "feast": "",
-        "feastId": "Sunday"
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 07 St Raphael Of Brooklyn",
+        "periodId": "menaion",
+        "feast": "St Raphael Of Brooklyn",
+        "feastId": "07-11"
       },
       {
         "label": "Creemens",
@@ -8697,17 +8761,6 @@
     "type": "multi",
     "versions": [
       {
-        "label": "St Anthony",
-        "url": "https://drive.google.com/file/d/1oAWJgS4SUB2UpE2_wf_UmtWeCQuncGXF/view?usp=drivesdk",
-        "name": "17 Theotokion-pl4th-DoxastikonEothion.pdf",
-        "description": "[O] [PR] THEOTOKION IN TONE EIGHT | St Anthony",
-        "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
-        "periodId": "octoechos",
-        "feast": "",
-        "feastId": "Sunday"
-      },
-      {
         "label": "El Massih",
         "url": "https://drive.google.com/file/d/1KCYWDa6nv3Vap8ixwjHH_vLsWDVHM4dY/view?usp=drivesdk",
         "name": "28 PraisesDoxastikonTheotokion-O Lady do thou receive-pl4th-ElMassih-W.pdf",
@@ -8717,23 +8770,23 @@
         "periodId": "menaion",
         "feast": "Repose St John Theologian",
         "feastId": "26-09"
+      },
+      {
+        "label": "St Anthony",
+        "url": "https://drive.google.com/file/d/1oAWJgS4SUB2UpE2_wf_UmtWeCQuncGXF/view?usp=drivesdk",
+        "name": "17 Theotokion-pl4th-DoxastikonEothion.pdf",
+        "description": "[O] [PR] THEOTOKION IN TONE EIGHT | St Anthony",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
       }
     ]
   },
   "[O] [PR] THEOTOKION TONE FIVE": {
     "type": "multi",
     "versions": [
-      {
-        "label": "St Anthony",
-        "url": "https://drive.google.com/file/d/1FTV1izeSwfyyDHmWBX5twH5CAc9CW3zW/view?usp=drivesdk",
-        "name": "17 Theotokion-pl1st-DoxastikonEothion.pdf",
-        "description": "[O] [PR] THEOTOKION IN TONE FIVE | St Anthony",
-        "automelon": "",
-        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
-        "periodId": "octoechos",
-        "feast": "",
-        "feastId": "Sunday"
-      },
       {
         "label": "El Massih",
         "url": "https://drive.google.com/file/d/1H6Pz_hgx0flmUlSc6H90LC4Vwxb3w_KL/view?usp=drivesdk",
@@ -8744,6 +8797,17 @@
         "periodId": "menaion",
         "feast": "Nektarios of Aegina and Pentapolis, the Wonderworker",
         "feastId": "09-11"
+      },
+      {
+        "label": "St Anthony",
+        "url": "https://drive.google.com/file/d/1FTV1izeSwfyyDHmWBX5twH5CAc9CW3zW/view?usp=drivesdk",
+        "name": "17 Theotokion-pl1st-DoxastikonEothion.pdf",
+        "description": "[O] [PR] THEOTOKION IN TONE FIVE | St Anthony",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Octoechos / Sunday Orthros",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
       }
     ]
   },
@@ -9865,6 +9929,22 @@
       }
     ]
   },
+  "[V] [AP] DOXASTICON FOR THE SUNDAY BEFORE THE NATIVITY TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/19ZryDmkZLeICM5nblncA4ipza8PCT_c-/view?usp=drivesdk",
+        "name": "06 ApostichaDoxastikon-4th-GC-Vespers-Sunday before the Nativity.pdf",
+        "description": "[V] [AP] <b>DOXASTICON FOR THE SUNDAY BEFORE THE NATIVITY IN TONE TWO | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 18-12_to_24-12 Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "periodId": "menaion",
+        "feast": "Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "feastId": "18-12_to_24-12"
+      }
+    ]
+  },
   "[V] [AP] DOXASTICON FOR THE TRANSFIGURATION TONE SIX": {
     "type": "multi",
     "versions": [
@@ -10905,6 +10985,22 @@
       }
     ]
   },
+  "[V] [LIHC] DOXASTICON FOR THE SUNDAY BEFORE THE NATIVITY TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1vCvhwdrvikOZ8p7GAmebK3K2iD4c33VA/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-1st-GC-Vespers-Sunday before the Nativity.pdf",
+        "description": "[V] [LIHC] <b>DOXASTICON FOR THE SUNDAY BEFORE THE NATIVITY IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 18-12_to_24-12 Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "periodId": "menaion",
+        "feast": "Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "feastId": "18-12_to_24-12"
+      }
+    ]
+  },
   "[V] [LIHC] DOXASTICON FOR THE TRANSFIGURATION TONE SIX": {
     "type": "multi",
     "versions": [
@@ -11542,6 +11638,22 @@
         "periodId": "menaion",
         "feast": "Leave-Taking (Apodosis) of Entrance of Theotokos",
         "feastId": "25-11"
+      }
+    ]
+  },
+  "[V] [LIHC] FOR THE FOREFATHERS TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/10ggpOrlXuN4NV6JnnqCO06gIYrau1SQM/view?usp=drivesdk",
+        "name": "01 LihcSticheras-pl4th-JEM-Vespers-Sunday before the Nativity.pdf",
+        "description": "[V] [LIHC] <b>For the Forefathers in Tone Eight<br />(**</b><i><b>The Paradise of Eden</b></i><b>**) | El Massih</b>",
+        "automelon": "PARADISE OF EDEN",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 18-12_to_24-12 Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "periodId": "menaion",
+        "feast": "Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "feastId": "18-12_to_24-12"
       }
     ]
   },

@@ -551,11 +551,12 @@
     /**********************
      * APPLY TITLE LINKS
      **********************/
-    document.querySelectorAll("td p").forEach(p => {
+    document.querySelectorAll("td p").forEach((p, index, paragraphs) => {
       if (p.querySelector("a")) return;
       const originalText = p.textContent.trim();
       if (!originalText) return;
-      const baseKey = normalizeTitle(originalText);
+      const baseKey = hymnSelection.idiomelonTitle(normalizeTitle(originalText), paragraphs, index);
+      if (!baseKey) return;
       const htmlMoment = paragraphMoments.get(p) || "";
       const SERVICE = paragraphServices.get(p) || DEFAULT_SERVICE;
       let item = null;

@@ -119,6 +119,7 @@ const crypto = require('node:crypto');
 const ROOT = path.join(os.homedir(), 'Documents', 'ByzMusic-Inbox');
 const VERSION = '6.3.8';
 require('./feast-calendar.js');
+const { scoreIdiomelon } = require('./idiomela.js');
 const { permanentFeast, serviceFeastLabels } = globalThis.FeastCalendar;
 const SWIFT = path.join(__dirname, 'extract-pdf.swift');
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -298,7 +299,7 @@ function sectionFrom(filename, text) {
   if (/\bglory\s+at\s+(?:the\s+)?lihc\b/i.test(n)) {
     return {service:'Vespers',number:'02',section:'LihcDoxastikon',source:'nume'};
   }
-  if (/\bglory\s+at\s+(?:the\s+)?aposticha\b/i.test(n)) {
+  if (/\bglory\s+(?:(?:and|&)\s+both\s+now\s+)?at\s+(?:the\s+)?aposticha\b/i.test(n)) {
     return {service:'Vespers',number:'07',section:'ApostichaDoxastikon',source:'nume'};
   }
   if (/\bglory\s+at\s+(?:the\s+)?praises\b/i.test(n))
@@ -601,8 +602,9 @@ function analyze(file,access,services,originalName=null) {
     else {category='NECONFIRMAT';notes.push('Sarbatoarea individuala sau data de utilizare neconfirmata.');}
   }
   // Identitate explicita a cantarii, nu doar titlul slujbei sau data.
-  const range = permanentFeast(filename+' '+lines(base.text).slice(0,12).join(' ')+' '+ocrHead);
-  if (range && (category==='Menaion' || category==='NECONFIRMAT') && sec.section!=='Unknown') {
+  const idiomelon = !multiTone && scoreIdiomelon(filename+' '+header, tone);
+  const range = permanentFeast(idiomelon ? idiomelon.feast : filename+' '+lines(base.text).slice(0,12).join(' ')+' '+ocrHead);
+  if (range && (category==='Menaion' || category==='NECONFIRMAT') && (idiomelon || sec.section!=='Unknown')) {
     feast=range.feast_name; feastSource='identitate explicita: calendar permanent'; category='Menaion';
     notes.push('Folder permanent: '+range.folder);
   }
@@ -622,7 +624,10 @@ function analyze(file,access,services,originalName=null) {
   const tonePart = multiTone?'':`-${tone}`;
   // Exceptie confirmata: PDF-ul Katherine contine trei exaposteilaria;
   // pastram fisierul integral si folosim un nume neutru pentru grup.
-  const proposed = /^exapost-1125-katherine\.pdf$/i.test(filename)
+  const reusable = idiomelon && feast === idiomelon.feast && category === 'Menaion';
+  const proposed = reusable
+    ? `${idiomelon.incipit}-${tone}-${author.code}-${feast}.pdf`
+    : /^exapost-1125-katherine\.pdf$/i.test(filename)
     ? `25 Exaposteilaria-3rd-AA-Orthros-St Katherine.pdf`
     : `${sec.number} ${sec.section}${tonePart}-${author.code}-${sec.service}-${safe(feastLabel)}.pdf`;
   const root = access==='Public'?'Byzantine Music/EnglishByzantineMusic':'MyPrivateEnglishMusic';
@@ -666,7 +671,7 @@ function analyze(file,access,services,originalName=null) {
     }
   }
   if (category==='Octoichos (candidat)') destination=`${root}/Octoichos [DE CONFIRMAT]`;
-  return {textual:!!textual,access,filename,ex,sec,author,feast,feastSource,matchedIncipit,hymns,tone,multiTone,notes,proposed,destination};
+  return {reusable:!!reusable,textual:!!textual,access,filename,ex,sec,author,feast,feastSource,matchedIncipit,hymns,tone,multiTone,notes,proposed,destination};
 }
 // LIVE LOCAL: analiza v5 ramane sursa propunerilor. Niciun upload.
 // Exceptie stricta: doua Canoane Ode 9, 21 Nov, fara text PDFKit.
@@ -692,8 +697,8 @@ function localTarget(r) {
   const relative = r.destination.slice(prefix.length);
   if (!relative.startsWith('Menaion/')) return null;
   if (/\[|\]|NECONFIRMAT|UNCONFIRMED|DE CONFIRMAT/i.test(relative)) return null;
-  if (!validFeastTitle(r.feast) || r.sec.service === '?' || r.sec.section === 'Unknown') return null;
-  if (r.sec.number === '??' || (!['PDFKit','OCR'].includes(r.ex.status) && !filenameOnlyCanonConfirmed(r))) return null;
+  if (!validFeastTitle(r.feast) || (!r.reusable && (r.sec.service === '?' || r.sec.section === 'Unknown'))) return null;
+  if ((!r.reusable && r.sec.number === '??') || (!['PDFKit','OCR'].includes(r.ex.status) && !filenameOnlyCanonConfirmed(r))) return null;
   if (/UNCONFIRMED|NECONFIRMAT|\?|\[|\]/i.test(r.proposed.replace(/-\?-/g, '-'))) return null;
   const segments = relative.split('/');
   if (segments.some(x => !x || x === '.' || x === '..')) return null;

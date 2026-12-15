@@ -762,7 +762,7 @@
      **********************/
     document
       .querySelectorAll("p")
-      .forEach(paragraph => {
+      .forEach((paragraph, index, paragraphs) => {
         /*
          * Nu modifică paragrafele care au deja link.
          */
@@ -782,8 +782,8 @@
             originalText
           );
 
-        const baseKey =
-          normalizeTitle(originalText);
+        const baseKey = hymnSelection.idiomelonTitle(normalizeTitle(originalText), paragraphs, index);
+      if (!baseKey) return;
 
         const htmlMoment =
           detectMomentForParagraph(

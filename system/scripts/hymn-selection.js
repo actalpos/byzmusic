@@ -1,3 +1,4 @@
+export { idiomelonTitle } from "./idiomela.js";
 import "./feast-calendar.js";
 // Version: 1.1
 // Updated: 2026-11-13
