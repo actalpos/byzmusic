@@ -534,8 +534,10 @@ function analyze(file,access,services,originalName=null) {
     feast=null; feastSource='cantare generala';
     notes.push('Dogmatic Theotokion general: NU atribuim automat Menaionului.');
   }
-  if (/(?:prefestal|prefeast|forefeast)/i.test(filename)) notes.push('Forefeast: destinatie numai cu text confirmat in serviciu.');
-  if (sec.section==='Unknown') {
+  const idiomelon = !multiTone && scoreIdiomelon(filename+' '+header, tone);
+  if (idiomelon) notes.push("Idiomelon reutilizabil: incipit, glas si sarbatoare.");
+  else if (/(?:prefestal|prefeast|forefeast)/i.test(filename)) notes.push('Forefeast: destinatie numai cu text confirmat in serviciu.');
+  if (!idiomelon && sec.section==='Unknown') {
     category='NECONFIRMAT';
     notes.push('Sectiune Unknown: necesita verificare manuala.');
   }
@@ -589,7 +591,7 @@ function analyze(file,access,services,originalName=null) {
     }
   }
   if (matched.length) notes.push('Service-PDF candidat: '+matched.map(s=>s.name).join('; '));
-  if (!feast && category==='Menaion') notes.push('Sarbatoarea NU este confirmata: nu alegem automat un folder Menaion.');
+  if (!idiomelon && !feast && category==='Menaion') notes.push('Sarbatoarea NU este confirmata: nu alegem automat un folder Menaion.');
   if (category==='Menaion' && !feast) category='NECONFIRMAT';
   if (sec.section==='CanonOde9') {
     sec.section = /first.canon/i.test(filename) ? 'CanonOde9First' :
@@ -602,7 +604,6 @@ function analyze(file,access,services,originalName=null) {
     else {category='NECONFIRMAT';notes.push('Sarbatoarea individuala sau data de utilizare neconfirmata.');}
   }
   // Identitate explicita a cantarii, nu doar titlul slujbei sau data.
-  const idiomelon = !multiTone && scoreIdiomelon(filename+' '+header, tone);
   const range = permanentFeast(idiomelon ? idiomelon.feast : filename+' '+lines(base.text).slice(0,12).join(' ')+' '+ocrHead);
   if (range && (category==='Menaion' || category==='NECONFIRMAT') && (idiomelon || sec.section!=='Unknown')) {
     feast=range.feast_name; feastSource='identitate explicita: calendar permanent'; category='Menaion';

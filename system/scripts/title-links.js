@@ -161,6 +161,7 @@
         .replace(/\s+/g, " ")
         .trim()
         .toLowerCase()
+        .replace(/\bocotoechos\b/g, "octoechos")
         .replace(/^(the|a|an|sticheras|o)\s+/i, "")
         .replace(/\bin\s+tone\b/gi, "tone")
         .replace(/\bcanons\b/gi, "canon");
@@ -394,6 +395,7 @@
       const response = await fetch(`${base}/system/data/titleLink.json`, { cache: "no-store" });
       if (!response.ok) throw new Error(`titleLink.json missing: HTTP ${response.status}`);
       const raw = await response.json();
+      hymnSelection.addSundayAnabathmoi(raw);
       for (const [key, value] of Object.entries(raw)) {
         const item = typeof value === "string" ? { url: value, name: null } : value;
         const parts = splitAutomelonKey(key);
@@ -783,7 +785,7 @@
           );
 
         const baseKey = hymnSelection.idiomelonTitle(normalizeTitle(originalText), paragraphs, index);
-      if (!baseKey) return;
+        if (!baseKey) return;
 
         const htmlMoment =
           detectMomentForParagraph(

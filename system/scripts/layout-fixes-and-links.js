@@ -105,6 +105,7 @@
         .replace(/\s+/g, " ")
         .trim()
         .toLowerCase()
+        .replace(/\bocotoechos\b/g, "octoechos")
         .replace(/^(the|a|an|sticheras|o)\s+/i, "")          // remove leading article
         .replace(/\bin\s+tone\b/gi, "tone")
 
@@ -337,6 +338,7 @@
       if (!res.ok) throw new Error("titleLink.json missing");
 
       const raw = await res.json();
+      hymnSelection.addSundayAnabathmoi(raw);
 
 
       for (const key in raw) {
