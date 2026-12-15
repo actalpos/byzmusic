@@ -605,8 +605,10 @@ function processFile(file, apply, titleOverride = null) {
 
   const calendarDate = `${String(date.day).padStart(2,"0")}-${String(date.month+1).padStart(2,"0")}`;
   const calendar = globalThis.FeastCalendar;
-  const title = feast.replace(/^Sunday Tone \d+,\s*/i, "");
-  const labels = title.split(/\s+&\s+/).map(x=>x.trim());
+  const labels = calendar.serviceFeastLabels(feast);
+  if (labels.some(x => !x || /&$|\bforefeast of$/i.test(x))) {
+    throw new Error("Titlu incomplet: " + feast);
+  }
   const matched = labels.map(x=>calendar.permanentFeast(x, calendarDate, true));
   const destinations = new Map();
   function add(range, label) {
@@ -615,10 +617,8 @@ function processFile(file, apply, titleOverride = null) {
     destinations.set(month+'/'+folder, {month, folder});
   }
   if (matched.some(Boolean)) {
-    if (labels.some(x=>!x)) throw new Error("Titlu incomplet: " + title);
     labels.forEach((label,i)=>add(matched[i],label));
   } else {
-    if (/&\s*$/.test(title)) throw new Error("Titlu incomplet: " + title);
     add(null, feast);
   }
   // Registered usage periods without weekday restrictions are reusable.

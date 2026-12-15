@@ -80,7 +80,9 @@
 
   const VARIABLE_FEASTS = [
     { feast_name: "Sunday of the Forefathers of Jesus", feastId: "11-12_to_17-12", weekday: 0, aliases: ["Sunday of the Forefathers", "Holy Forefathers", "Forefathers of Jesus", "Sunday of the Forefathers (Ancestors) of Christ"] },
-    { feast_name: "Sunday before the Nativity", feastId: "18-12_to_24-12", weekday: 0 },
+    { feast_name: "Sunday before the Nativity", feastId: "18-12_to_24-12", weekday: 0,
+      aliases: ["Sunday before Christmas", "Sunday before Nativity",
+        "Sunday before the Nativity of Christ", "Sunday before the Nativity of Christ (The Genealogy)"] },
     { feast_name: "Forefeast of the Nativity of Christ", feastId: "26-11_to_24-12", weekday: null, aliases: ["Prefeast Nativity of Christ", "Preparation of Christ s Nativity"] }
   ];
   function permanentFeast(title, date, exact = false) {
@@ -95,6 +97,18 @@
     const r = hits[0], month = Number(r.feastId.slice(3,5));
     return {...r, month, folder: r.feastId + ' ' + r.feast_name};
   }
+  function serviceFeastLabels(heading) {
+    const labels = heading.replace(/^Sunday Tone \d+,\s*/i, "").split(/\s+&\s+/).map(x => x.trim());
+    // "Forefeast of" shares its object with the following Sunday title.
+    return labels.map((label, i) => {
+      if (/^Forefeast of$/i.test(label) &&
+          permanentFeast(labels[i + 1], null, true)?.feast_name === "Sunday before the Nativity") {
+        return "Forefeast of the Nativity of Christ";
+      }
+      return label;
+    });
+  }
+
   function rangeMatches(id, date, weekday, feast = "") {
     const legacy = String(id).match(/^(\d{2})-(\d{2})-(\d{2})$/);
     if (legacy) id = `${legacy[2]}-${legacy[1]}_to_${legacy[3]}-${legacy[1]}`;
@@ -219,6 +233,7 @@
     variableFeasts: VARIABLE_FEASTS,
     rangeMatches,
     permanentFeast,
+    serviceFeastLabels,
     calendar: FEAST_CALENDAR,
     detectServiceDate,
     detectAfterFeastId,

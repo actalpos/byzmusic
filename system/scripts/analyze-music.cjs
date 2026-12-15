@@ -119,7 +119,7 @@ const crypto = require('node:crypto');
 const ROOT = path.join(os.homedir(), 'Documents', 'ByzMusic-Inbox');
 const VERSION = '6.3.8';
 require('./feast-calendar.js');
-const { permanentFeast } = globalThis.FeastCalendar;
+const { permanentFeast, serviceFeastLabels } = globalThis.FeastCalendar;
 const SWIFT = path.join(__dirname, 'extract-pdf.swift');
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 const TONES = {1:'1st',2:'2nd',3:'3rd',4:'4th',5:'pl1st',6:'pl2nd',7:'pl3rd-grave',8:'pl4th'};
@@ -207,7 +207,12 @@ function serviceHeading(raw){
     if(!validFeastTitle(row)||/^(?:the second antiphon|served|blessed|amen|come|save us|people|during|after|today|glory|o heavenly|the psalm)\b/i.test(row)||row.length>160||/[.!?:]$/.test(row)) break;
     feasts.push(row);
   }
-  return {date,title,feasts};
+  const individual = feasts.flatMap(row => {
+    const labels = serviceFeastLabels(row);
+    return labels.length > 1 && labels.every(label => permanentFeast(label, null, true))
+      ? labels : [row];
+  });
+  return {date,title,feasts:individual};
 }
 // Match individual feast independently of the common day folder.
 function combinedFeast(filename,raw,services,confirmedService=null){
