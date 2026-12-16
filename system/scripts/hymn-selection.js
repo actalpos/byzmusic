@@ -79,18 +79,3 @@ export function resurrectionalAplTitle(title, moment) {
   const match = String(title).match(/^(?:apolytikion resurrectional |resurrectional )?theotokion tone (one|two|three|four|five|six|seven|eight)$/);
   return match ? `apolytikion resurrectional theotokion tone ${match[1]}` : "";
 }
-
-// Only the St Anthony score in the festal collection contains all three
-// Sunday antiphons. Reuse it when the catalog has no dedicated entry.
-export function addSundayAnabathmoi(catalog) {
-  const key = "[O] ANABATHMOI FROM THE OCTOECHOS TONE FOUR";
-  if (catalog[key]) return;
-  const score = catalog["FESTAL ANABATHMOI IN TONE FOUR"]?.versions?.find(
-    v => v.name === "07 Anabathmoi-4th-SA.pdf" && v.url
-  );
-  if (!score) return;
-  catalog[key] = { type: "multi", versions: [{
-    ...score, label: "St Anthony", description: key + " | St Anthony",
-    periodId: "octoechos", feastId: "Sunday"
-  }] };
-}

@@ -5,6 +5,9 @@
     "update-files": "node scripts/update-liturgical-service-file-list.js",
     "update-titles": "node scripts/update-title-links.js",
     "convert": "node scripts/convert-service.js",
-    "music": "node scripts/analyze-music.cjs"  
+    "music": "node scripts/analyze-music.cjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
   }
 }

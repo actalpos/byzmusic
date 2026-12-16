@@ -1,1 +1,6 @@
 .DS_Store
+
+# Local previews of public scores
+/assets/score-excerpts/
+/system/node_modules/
+/assets/local-scores/

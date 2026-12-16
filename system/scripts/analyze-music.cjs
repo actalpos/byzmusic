@@ -203,8 +203,13 @@ function serviceHeading(raw){
   const date=explicitDate(l[i]); if(!date)return null;
   const start = /^tone\b/i.test(l[i+1]||'') ? i+2 : i+1;
   const title=(l[start]||'').replace(/[\u0600-\u08ff]/g,' ').trim(); if(!validFeastTitle(title))return {date,title:null};
-  const feasts=[title];
-  for(const row of l.slice(start+1)) {
+  // The three names continue the preceding title, not a second commemoration.
+  const continuation = l[start+1] || '';
+  const children = /\bthree (?:holy )?children$/i.test(title) &&
+    /^Ananias,? Azari(?:as|us),? and Misael$/i.test(continuation);
+  const heading = children ? title+' '+continuation : title;
+  const feasts=[heading];
+  for(const row of l.slice(start+(children ? 2 : 1))) {
     if(!validFeastTitle(row)||/^(?:the second antiphon|served|blessed|amen|come|save us|people|during|after|today|glory|o heavenly|the psalm)\b/i.test(row)||row.length>160||/[.!?:]$/.test(row)) break;
     feasts.push(row);
   }
@@ -213,7 +218,7 @@ function serviceHeading(raw){
     return labels.length > 1 && labels.every(label => permanentFeast(label, null, true))
       ? labels : [row];
   });
-  return {date,title,feasts:individual};
+  return {date,title:heading,feasts:individual};
 }
 // Match individual feast independently of the common day folder.
 function combinedFeast(filename,raw,services,confirmedService=null){
@@ -290,6 +295,10 @@ function sectionFrom(filename, text) {
   const n = filename.replace(/\.pdf$/i,'').replace(/[_-]/g,' ');
   if (/\bdoxa\s+praises\b/i.test(n)) return {service:'Orthros',number:'27',section:'PraisesDoxastikon',source:'nume'};
   if (/\b(?:kont|kontakion)\b/i.test(n) && /prefeast|forefeast/i.test(n)) return {service:'DivineLiturgy',number:'31',section:'Kontakion',source:'nume'};
+  if (/\bdoxastika at (?:the )?lihc\b/i.test(n) &&
+      /\bdoxastikon\b/i.test(lines(text).slice(0,12).join(' '))) {
+    return {service:'Vespers',number:'02',section:'LihcDoxastikon',source:'nume + PDF'};
+  }
   if (/\bdoxa\s+aposticha\b/i.test(n)) return {service:'Vespers',number:'07',section:'ApostichaDoxastikon',source:'nume'};
   if (/\bdoxa\s+lihc\b/i.test(n)) return {service:'Vespers',number:'02',section:'LihcDoxastikon',source:'nume'};
   if (/forefeast|prefeast|prefestal/i.test(n)) { if(/lihc/i.test(n)) return {service:'Vespers',number:'03',section:'LihcTheotokion',source:'nume'}; if(/aposticha/i.test(n)) return {service:'Vespers',number:'07',section:'ApostichaTheotokion',source:'nume'}; }
@@ -489,6 +498,10 @@ function analyze(file,access,services,originalName=null) {
   }
   if (/^aposticha-1113-john_chrysostom\.pdf$/i.test(filename)) {
     author.code='JEM'; author.note='Fr John El Massih (confirmat)';
+  }
+  if (sec.section==='Apolytikion' && /\bkontakion\s+second mode\b/i.test(clean(ex.text)) && tone==='2nd') {
+    hymns=['Apolytikion — 2nd','Kontakion — 2nd'];
+    notes.push('PDF compus: pastram ambele cantari sub numele Apolytikionului.');
   }
   if (/^b5213\.pdf$/i.test(filename) && /apolytikion/i.test(header)) {
     Object.assign(sec,{service:'Vespers',number:'08',section:'Apolytikion',source:'PDF'});

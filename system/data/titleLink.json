@@ -2387,6 +2387,22 @@
       }
     ]
   },
+  "EXAPOSTEILARION FOR SUNDAY BEFORE NATIVITY IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1cQrSp_bwG3vwJVAv5dQw3r1zUtkKRy-E/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-2nd-AA-Orthros-Sunday before the Nativity.pdf",
+        "description": "<b>THE EXAPOSTEILARION FOR SUNDAY BEFORE NATIVITY IN TONE TWO<br />(</b><i><b>**Upon that Mount in Galilee**</b></i><b>) | Archdiocese</b>",
+        "automelon": "UPON THAT MOUNT IN GALILEE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 18-12_to_24-12 Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "periodId": "menaion",
+        "feast": "Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "feastId": "18-12_to_24-12"
+      }
+    ]
+  },
   "EXAPOSTEILARION FOR THE CONCECRATION IN TONE THREE": {
     "type": "multi",
     "versions": [
@@ -2416,6 +2432,22 @@
         "periodId": "menaion",
         "feast": "Sunday of the Forefathers of Jesus",
         "feastId": "11-12_to_17-12"
+      }
+    ]
+  },
+  "EXAPOSTEILARION FOR THE FOREFEAST OF THE NATIVITY IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/12jp8Vn7lRjaRfziohzI4BpMvyMTKH7EE/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-2nd-AA-Orthros-Forefeast of the Nativity of Christ.pdf",
+        "description": "<b>THE EXAPOSTEILARION FOR THE FOREFEAST OF THE NATIVITY<br />IN TONE TWO<br />(</b><i><b>**Upon that Mount in Galilee**</b></i><b>) | Archdiocese</b>",
+        "automelon": "UPON THAT MOUNT IN GALILEE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 26-11_to_24-12 Forefeast of the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Forefeast of the Nativity of Christ",
+        "feastId": "26-11_to_24-12"
       }
     ]
   },
@@ -5642,6 +5674,22 @@
       }
     ]
   },
+  "[APL] APOLYTIKION OF DANIEL AND THE THREE HOLY YOUTHS TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1JF_JBzWI9k-SkhmvvxeAiVf9VShds22P/view?usp=drivesdk",
+        "name": "08 Apolytikion-2nd-SA-Vespers-The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael.pdf",
+        "description": "[APL] <u style=\"font-weight: 700;\">APOLYTIKION OF DANIEL AND THE THREE HOLY YOUTHS IN TONE TWO | St Anthony Mon</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 17 The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael",
+        "periodId": "menaion",
+        "feast": "The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael",
+        "feastId": "17-12"
+      }
+    ]
+  },
   "[APL] APOLYTIKION OF ST. ANDREW THE APOSTLE TONE FOUR": {
     "type": "multi",
     "versions": [
@@ -7783,6 +7831,33 @@
       }
     ]
   },
+  "[O] [PR] DOXASTICON FOR SUNDAY BEFORE THE NATIVITY TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/1U2F2ACjnIBBDCPaShyJggtQQJMOwWa9a/view?usp=drivesdk",
+        "name": "27 PraisesDoxastikon-pl4th-CK-Orthros-Sunday before the Nativity.pdf",
+        "description": "[O] [PR] <b>DOXASTICON FOR SUNDAY BEFORE THE NATIVITY IN TONE EIGHT | Karam</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 18-12_to_24-12 Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "periodId": "menaion",
+        "feast": "Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "feastId": "18-12_to_24-12"
+      },
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1snY1yDdvNI-Lu7fhawUTDsWzfTgMbp_c/view?usp=drivesdk",
+        "name": "27 PraisesDoxastikon-?-GC-Orthros-Sunday before the Nativity.pdf",
+        "description": "[O] [PR] <b>DOXASTICON FOR SUNDAY BEFORE THE NATIVITY IN TONE EIGHT | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 18-12_to_24-12 Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "periodId": "menaion",
+        "feast": "Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "feastId": "18-12_to_24-12"
+      }
+    ]
+  },
   "[O] [PR] DOXASTICON FOR THE CONCECRATION TONE FIVE": {
     "type": "multi",
     "versions": [
@@ -8352,6 +8427,22 @@
         "periodId": "octoechos",
         "feast": "",
         "feastId": "Sunday"
+      }
+    ]
+  },
+  "[O] [PR] FOR THE SUNDAY BEFORE THE NATIVITY TONE FIVE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1TmeZO3PwAJ-rGZST2h7nzqI4nXfSW9tx/view?usp=drivesdk",
+        "name": "26 Praises-pl1st-AA-Orthros-Sunday before the Nativity.pdf",
+        "description": "[O] [PR] <b>For the Sunday before the Nativity<br />in Tone Five (</b><i><b>**Rejoice**</b></i><b>) | Archdiocese</b>",
+        "automelon": "REJOICE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 18-12_to_24-12 Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "periodId": "menaion",
+        "feast": "Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "feastId": "18-12_to_24-12"
       }
     ]
   },
@@ -8932,14 +9023,14 @@
     "versions": [
       {
         "label": "Creemens",
-        "url": "https://drive.google.com/file/d/1r-UjSH4jfbDY4jbDfohMX9_9leGj9Egy/view?usp=drivesdk",
-        "name": "25 PostPsalm50-1st-GC-The Holy Apostle Andrew.pdf",
-        "description": "[O] [PS50] FESTAL TROPARIA AFTER PSALM 50 IN TONE TWO | Creemens",
+        "url": "https://drive.google.com/file/d/1ps0iMrRFFhqrD3MzfMZNPE7jaylsHx9i/view?usp=drivesdk",
+        "name": "23 AfterPsalm50Hymns-?-GC-Orthros-Great-martyr Barbara & Venerable John of Damascus.pdf",
+        "description": "[O] [PS50]  <b>FESTAL TROPARIA</b><b> AFTER PSALM 50 IN TONE TWO | Creemens</b>",
         "automelon": "",
-        "path": "MyPrivateEnglishMusic / Menaion / 03 November / 30 The Holy Apostle Andrew the First-Called",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 04 Great-martyr Barbara & Venerable John of Damascus",
         "periodId": "menaion",
-        "feast": "The Holy Apostle Andrew the First-Called",
-        "feastId": "30-11"
+        "feast": "Great-martyr Barbara & Venerable John of Damascus",
+        "feastId": "04-12"
       }
     ]
   },
@@ -9305,6 +9396,22 @@
         "periodId": "menaion",
         "feast": "Nativity Of The Theotokos",
         "feastId": "08-09"
+      }
+    ]
+  },
+  "[V] [AP] APOSTICHA FOR THE PROPHET DANIEL TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1tqXRw_6ylMcbuP_m7D2FGqH5UBp-js7k/view?usp=drivesdk",
+        "name": "06 Aposticha-4th-JEM-Vespers-The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael.pdf",
+        "description": "[V] [AP] <span style=\"font-weight: 700;\"><u>APOSTICHA FOR THE PROPHET DANIEL IN TONE FOUR (**</u></span><span style=\"font-weight: 700;\"><i><u>As one valiant</u></i></span><span style=\"font-weight: 700;\"><u>**) | El Massih</u></span>",
+        "automelon": "AS ONE VALIANT",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 17 The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael",
+        "periodId": "menaion",
+        "feast": "The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael",
+        "feastId": "17-12"
       }
     ]
   },
@@ -10366,6 +10473,22 @@
         "periodId": "menaion",
         "feast": "Nicholas the wonderworker, archbishop of Myra in Lycia",
         "feastId": "06-12"
+      }
+    ]
+  },
+  "[V] [LIHC] DOXASTICA FROM THE MENAION TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1KzS4P_86NY4xtWj-1x3yNrUc8jrKZwlt/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-4th-GC-Vespers-The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael.pdf",
+        "description": "[V] [LIHC] <u style=\"font-weight: 700;\">DOXASTICA FROM THE MENAION IN TONE TWO | Creemens</u>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 17 The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael",
+        "periodId": "menaion",
+        "feast": "The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael",
+        "feastId": "17-12"
       }
     ]
   },
@@ -11802,6 +11925,22 @@
       }
     ]
   },
+  "[V] [LIHC] FOR THE PROPHET DANIEL TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1OlN54hIxpVl5Df5pgKwKeRwS1AG9bze8/view?usp=drivesdk",
+        "name": "01 LihcSticherasA-4th-JEM-Vespers-The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael.pdf",
+        "description": "[V] [LIHC] For the Prophet Daniel in Tone Four (**<i>As one valiant</i>**) | El Massih",
+        "automelon": "AS ONE VALIANT",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 17 The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael",
+        "periodId": "menaion",
+        "feast": "The Holy Prophet Daniel and the Holy Three Children Ananias, Azarias, and Misael",
+        "feastId": "17-12"
+      }
+    ]
+  },
   "[V] [LIHC] FOR THE PROPHET ELIAS TONE ONE": {
     "type": "multi",
     "versions": [
@@ -12281,6 +12420,22 @@
       }
     ]
   },
+  "[V] [LIHC] ثيوطوكية من المعزي باللحنِ الثالِث": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Murr",
+        "url": "https://drive.google.com/file/d/1XtP1thArp7FHvnGOq698jMgjuHo5bAV_/view?usp=drivesdk",
+        "name": "03 Dogmatic theotokion 3rd.pdf",
+        "description": "<b>[V] [LIHC] </b><b>ثيوطوكية</b><b> </b><b>من</b><b> </b><b>المعزي</b><b> </b><b>باللحنِ</b><b> </b><b>الثالِث | El Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
   "[V] [LIHC] ثيوطوكية من المعزي باللحنِ الثاني": {
     "type": "multi",
     "versions": [
@@ -12289,6 +12444,22 @@
         "url": "https://drive.google.com/file/d/1TUrXxZBtTtsIb6D5DhlOUxIBjLbWxkeZ/view?usp=drivesdk",
         "name": "03 Dogmatic Theotokion 2nd.pdf",
         "description": "[V] [LIHC] <b>ثيوطوكية</b><b> </b><b>من</b><b> </b><b>المعزي</b><b> </b><b>باللحنِ</b><b> </b><b>الثاني | El Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
+  "[V] [LIHC] ثيوطوكية من المعزي باللحنِ الرابِع": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Murr",
+        "url": "https://drive.google.com/file/d/1FSbpBIKDNsQEcOlw4PTtUo8bbvV7_n8i/view?usp=drivesdk",
+        "name": "03 Dogmatic theotokion 4th.pdf",
+        "description": "[V] [LIHC] <b>ثيوطوكية</b><b> </b><b>من</b><b> </b><b>المعزي</b><b> </b><b>باللحنِ</b><b> </b><b>الرابِع | El Murr</b>",
         "automelon": "",
         "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
         "periodId": "octoechos",
@@ -12356,6 +12527,54 @@
       }
     ]
   },
+  "[V] [LIHC] للقيامة باللحنِ الرابِع": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Murr",
+        "url": "https://drive.google.com/file/d/1VSSvM7AnUArrLX3FbACfMxn24dkEld5U/view?usp=drivesdk",
+        "name": "02 stichera 4th.pdf",
+        "description": "[V] [LIHC] <b>للقيامة</b><b> </b><b>باللحنِ</b><b> </b><b>الرابِع | El Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
+  "[V] [LIHC] للقيامة باللحْنِ الثالِث": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Murr",
+        "url": "https://drive.google.com/file/d/1-moGZBAKD7ZJ8cOgu1KfZwkqqmZjkuDN/view?usp=drivesdk",
+        "name": "02 Stichera 3rd.pdf",
+        "description": "[V] [LIHC] <b>للقيامة</b><b> </b><b>باللحْنِ</b><b> </b><b>الثالِث | El Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
+  "[V] [LIHC] يا ربِّ إليكَ صَرَخت باللحنِ الثالِث": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Murr",
+        "url": "https://drive.google.com/file/d/1n2xdZQtjpztQ2FogMK8eeJKrSiSJ7NZF/view?usp=drivesdk",
+        "name": "01 Lord I have cried 3rd.pdf",
+        "description": "[V] [LIHC] <b>\"</b><b>يا</b><b> </b><b>ربِّ</b><b> </b><b>إليكَ</b><b> </b><b>صَرَخت</b><b>\" </b><b>باللحنِ</b><b> </b><b>الثالِث | El Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
   "[V] [LIHC] يا ربِّ إليكَ صَرَخت باللحنِ الثاني": {
     "type": "multi",
     "versions": [
@@ -12364,6 +12583,22 @@
         "url": "https://drive.google.com/file/d/1_wXHBIaYFmoRg-KysFDJIV1jc8dzJONE/view?usp=drivesdk",
         "name": "01 Lord I have cried 2nd.pdf",
         "description": "[V] [LIHC] <b>\"</b><b>يا</b><b> </b><b>ربِّ</b><b> </b><b>إليكَ</b><b> </b><b>صَرَخت</b><b>\" </b><b>باللحنِ</b><b> </b><b>الثاني | El Murr</b>",
+        "automelon": "",
+        "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
+        "periodId": "octoechos",
+        "feast": "",
+        "feastId": "Sunday"
+      }
+    ]
+  },
+  "[V] [LIHC] يا ربِّ إليكَ صَرَخت باللحنِ الرابِع": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "El Murr",
+        "url": "https://drive.google.com/file/d/1513kRzsSyboTWgyyWHyRNyBy1403nTS-/view?usp=drivesdk",
+        "name": "01 Lord I have cried 4th.pdf",
+        "description": "[V] [LIHC] <b>\"</b><b>يا</b><b> </b><b>ربِّ</b><b> </b><b>إليكَ</b><b> </b><b>صَرَخت</b><b>\" </b><b>باللحنِ</b> <b>الرابِع | El Murr</b>",
         "automelon": "",
         "path": "Byzantine Music / ArabicByzantineMusic / Octoechos / Sunday Vespers",
         "periodId": "octoechos",

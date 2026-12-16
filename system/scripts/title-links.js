@@ -161,7 +161,6 @@
         .replace(/\s+/g, " ")
         .trim()
         .toLowerCase()
-        .replace(/\bocotoechos\b/g, "octoechos")
         .replace(/^(the|a|an|sticheras|o)\s+/i, "")
         .replace(/\bin\s+tone\b/gi, "tone")
         .replace(/\bcanons\b/gi, "canon");
@@ -395,7 +394,21 @@
       const response = await fetch(`${base}/system/data/titleLink.json`, { cache: "no-store" });
       if (!response.ok) throw new Error(`titleLink.json missing: HTTP ${response.status}`);
       const raw = await response.json();
-      hymnSelection.addSundayAnabathmoi(raw);
+      // A single Drive score can cover a second automelon in the same service.
+      if (document.querySelector('script[src$="/paragraph-scores.js"]')) {
+        try {
+          const scores = await (await fetch(base + "/system/data/inlineMusic.json")).json();
+          for (const {driveId, additionalTitle: extra} of scores) {
+            if (!extra || raw[extra.key]) continue;
+            const original = Object.values(raw).flatMap(item => item?.versions || [])
+              .find(v => v.url?.includes("/d/" + driveId + "/"));
+            if (original) raw[extra.key] = { type: "multi", versions: [{
+              ...original, automelon: extra.automelon, startPage: extra.page,
+              label: original.label + ", p. " + extra.page
+            }] };
+          }
+        } catch (error) { console.warn("Additional score titles unavailable", error); }
+      }
       for (const [key, value] of Object.entries(raw)) {
         const item = typeof value === "string" ? { url: value, name: null } : value;
         const parts = splitAutomelonKey(key);
@@ -705,6 +718,7 @@
 
         //link.href = version.url;
         link.href = hymnSelection.pdfFitWidthUrl(version.url);
+        if (version.startPage) link.hash = "page=" + version.startPage + "&view=FitH";
 
         link.target = "_blank";
         link.rel = "noopener noreferrer";
