@@ -395,7 +395,7 @@
       if (!response.ok) throw new Error(`titleLink.json missing: HTTP ${response.status}`);
       const raw = await response.json();
       // A single Drive score can cover a second automelon in the same service.
-      if (document.querySelector('script[src$="/paragraph-scores.js"]')) {
+      if (document.querySelector('script[src*="/paragraph-scores.js"]')) {
         try {
           const scores = await (await fetch(base + "/system/data/inlineMusic.json")).json();
           for (const {driveId, additionalTitle: extra} of scores) {
