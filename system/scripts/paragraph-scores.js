@@ -1,12 +1,16 @@
 const normalize = s => s.toLowerCase().replace(/[’']/g, "").replace(/[^a-z]+/g," ").trim();
 const documents = new Map();
+// Keep only the three most recently requested public pages in memory.
+const pages = new Map();
 let active;
 async function getScore(id) {
   if (!documents.has(id)) {
-    const pdf = await import("../node_modules/pdfjs-dist/build/pdf.min.mjs");
-    pdf.GlobalWorkerOptions.workerSrc = new URL("../node_modules/pdfjs-dist/build/pdf.worker.min.mjs", import.meta.url).href;
-    const url = new URL("../../assets/local-scores/" + id + ".pdf", import.meta.url);
-    documents.set(id, pdf.getDocument({url:url.href}).promise.catch(error => {
+    const loading = import("../node_modules/pdfjs-dist/build/pdf.min.mjs").then(pdf => {
+      pdf.GlobalWorkerOptions.workerSrc = new URL("../node_modules/pdfjs-dist/build/pdf.worker.min.mjs", import.meta.url).href;
+      const url = new URL("../../assets/local-scores/" + id + ".pdf", import.meta.url);
+      return pdf.getDocument({url:url.href}).promise;
+    });
+    documents.set(id, loading.catch(error => {
       documents.delete(id);
       throw error;
     }));
@@ -44,30 +48,56 @@ function attach(p, score, number) {
   panel.setAttribute("aria-label", title);
   toggle.setAttribute("aria-controls", panel.id);
   const status = box.querySelector("[role=status]");
-  let generation = 0, task;
-  async function render() {
+  let generation = 0;
+  async function draw(width) {
+    const doc = await getScore(score.driveId);
+    if (doc.numPages !== score.pages.length) throw Error("Score pagination changed");
+    const page = await doc.getPage(number);
+    const canvas = document.createElement("canvas");
+    canvas.setAttribute("aria-label", title + " · Byzantine notation");
+    const viewport = page.getViewport({scale: width / page.getViewport({scale:1}).width});
+    canvas.width = Math.ceil(viewport.width);
+    canvas.height = Math.ceil(viewport.height);
+    await page.render({canvas, viewport}).promise;
+    return canvas;
+  }
+  function prepare() {
     if (drive) {
-      const frame = document.createElement("iframe");
-      frame.title = title + " · Creemens";
-      frame.src = "https://drive.google.com/file/d/" + score.driveId + "/preview";
-      frame.referrerPolicy = "no-referrer";
-      status.after(frame);
+      if (!panel.querySelector("iframe")) {
+        const frame = document.createElement("iframe");
+        frame.title = title + " · Creemens";
+        frame.referrerPolicy = "no-referrer";
+        frame.src = "https://drive.google.com/file/d/" + score.driveId + "/preview";
+        status.textContent = "Loading Google Drive…";
+        frame.onload = () => { status.textContent = ""; };
+        status.after(frame);
+      }
       return;
     }
+    const width = Math.min(1800, Math.max(960, Math.ceil(box.clientWidth * 2)));
+    const key = panel.id + "-" + width;
+    let ready = pages.get(key);
+    if (!ready) {
+      ready = draw(width);
+      ready.catch(() => { if (pages.get(key) === ready) pages.delete(key); });
+    }
+    pages.delete(key);
+    pages.set(key, ready);
+    if (pages.size > 3) pages.delete(pages.keys().next().value);
+    return ready;
+  }
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting) && panel.hidden) prepare();
+    }, {rootMargin: drive ? "400px 0px" : "250px 0px"});
+    observer.observe(toggle);
+  }
+  async function render() {
+    if (drive) return prepare();
     const current = ++generation;
     status.textContent = "Loading music…";
     try {
-      const doc = await getScore(score.driveId);
-      if (doc.numPages !== score.pages.length) throw Error("Score pagination changed");
-      const page = await doc.getPage(number);
-      if (current !== generation) return;
-      const canvas = document.createElement("canvas");
-      canvas.setAttribute("aria-label", title + " · Byzantine notation");
-      const viewport = page.getViewport({scale: 1800 / page.getViewport({scale:1}).width});
-      canvas.width = Math.ceil(viewport.width);
-      canvas.height = Math.ceil(viewport.height);
-      task = page.render({canvas, viewport});
-      await task.promise;
+      const canvas = await prepare();
       if (current !== generation) return;
       status.textContent = "";
       status.after(canvas);
@@ -79,8 +109,7 @@ function attach(p, score, number) {
   }
   function collapse(restore = true) {
     ++generation;
-    task?.cancel();
-    panel.querySelector("canvas, iframe")?.remove();
+    panel.querySelector("canvas")?.remove();
     panel.hidden = true;
     toggle.setAttribute("aria-expanded", "false");
     toggle.textContent = "♫ Show music";
