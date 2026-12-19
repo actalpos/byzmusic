@@ -1,6 +1,6 @@
 import fs from "fs";
 
-const WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwmDuWe-INB_qq_1WkpBa78YqJMd3AERdd0cltRUx0d0u2MQgGLrNqy6WuUvMSoZmoPGA/exec";
+const WEBAPP_URL = "https://script.google.com/macros/s/AKfycbxb-icsxVK1Cjqc8cWmQLalEFUTvyL5txEpC-kgSh-VSY2WSe2dwKL1ZUoguquRtUapWA/exec";
 const LOCAL_PATH = "./data/titleLink.json";
 
 async function update() {

@@ -3,7 +3,7 @@
  * BYZMUSIC — titleLink-generator.js
  * ============================================================
  * Version: [versiune]
- * Updated: 2026-12-09
+ * Updated: 2026-12-19
  * Environment: Google Apps Script
  *
  * PURPOSE:
@@ -15,6 +15,8 @@
  * - Supports cross-month and cross-year ranges.
  *
  * CHANGELOG:
+ * - 2026-12-19: Match duplicates within a title by label, periodId, feastId
+ *   and automelon to preserve distinct Sunday and fixed-feast scores.
  * - Added support for permanent feast range folders.
  * - Preserved compatibility with existing fixed-date folders.
  * - Preserved existing Octoechos classification.
@@ -571,7 +573,13 @@ function scanFolder(folder, result, allEntries, currentPath) {
       };
     }
 
-    const exists = result[title].versions.find(v => v.label === version);
+    // Aceeași etichetă poate identifica partituri diferite pentru alte zile sau automeloane.
+    const exists = result[title].versions.some(v =>
+      v.label === version &&
+      (v.periodId || "") === (entry.periodId || "") &&
+      (v.feastId || "") === (entry.feastId || "") &&
+      (v.automelon || "") === (entry.automelon || "")
+    );
     if (exists) {
       Logger.log("Duplicate version skipped: " + title + " | " + version);
       return;
