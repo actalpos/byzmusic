@@ -8538,6 +8538,17 @@
     "type": "multi",
     "versions": [
       {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/19l2KckHKQOMD_j_6adfY2QeH7GvX9UTG/view?usp=drivesdk",
+        "name": "26 Praises-pl1st-Other-Orthros-Sunday betore Nativity.pdf",
+        "description": "[O] [PR] <b>For the Sunday before the Nativity<br />in Tone Five (</b><i><b>**Rejoice**</b></i><b>) | Other</b>",
+        "automelon": "REJOICE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 18-12_to_24-12 Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "periodId": "menaion",
+        "feast": "Sunday Tone 4, Forefeast of & Sunday before the Nativity of Christ (The Genealogy)",
+        "feastId": "18-12_to_24-12"
+      },
+      {
         "label": "Archdiocese",
         "url": "https://drive.google.com/file/d/1TmeZO3PwAJ-rGZST2h7nzqI4nXfSW9tx/view?usp=drivesdk",
         "name": "26 Praises-pl1st-AA-Orthros-Sunday before the Nativity.pdf",
