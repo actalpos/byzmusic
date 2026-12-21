@@ -1208,6 +1208,22 @@
       }
     ]
   },
+  "APOSTICHA OF THE PRAISES FOR THE FOREFEAST OF THE NATIVITY IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1zLPCIVcAokAj2yxvUmBAj3rPw2u2NF28/view?usp=drivesdk",
+        "name": "27 Aposticha of the Praises-2nd-Other-Orthros-Forefeast of the Nativity of Christ.pdf",
+        "description": "<u style=\"font-weight: 700;\">APOSTICHA OF THE PRAISES FOR THE FOREFEAST OF THE NATIVITY IN TONE TWO (**<i>O house of Ephratha</i>**) | Other</u>",
+        "automelon": "O HOUSE OF EPHRATHA",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 22 The Holy Great Martyr Anastasia, the Deliverer from Potions ",
+        "periodId": "menaion",
+        "feast": "The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "feastId": "22-12"
+      }
+    ]
+  },
   "APOSTICHA THEOTOKION FOR THE RESURRECTION IN TONE THREE BRIEF": {
     "url": "https://drive.google.com/file/d/1qALMYHhAqgKV43xeJAk_25i0A7VzCZlN/view?usp=drivesdk",
     "name": "06 ApostichaTheotokionBrief-3rd.pdf",
@@ -1248,6 +1264,22 @@
     "description": "Blessed are they whom Thou hast chosen and taken to Thyself, O Lord. Their memorial is from generation to generation. Alleluia.",
     "path": "Byzantine Music / EnglishByzantineMusic / Divine Liturgy / 9 Communion Hymns",
     "automelon": ""
+  },
+  "CANON FOR THE HOLY GREAT MARTYR ANASTASIA IN TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1_qfw5X4RwswmqHQXU2wTv5bdZGXcKb6f/view?usp=drivesdk",
+        "name": "23 Canon Ode 8-9-pl4th-Other-Orthros-St Anastasia.pdf",
+        "description": "<u style=\"font-weight: 700;\">CANON FOR THE HOLY GREAT MARTYR ANASTASIA IN TONE EIGHT | Other</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 22 The Holy Great Martyr Anastasia, the Deliverer from Potions ",
+        "periodId": "menaion",
+        "feast": "The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "feastId": "22-12"
+      }
+    ]
   },
   "CHERUBIC HYMN TONE THREE": {
     "type": "multi",
@@ -2435,6 +2467,22 @@
       }
     ]
   },
+  "EXAPOSTEILARION FOR THE FOREFEAST OF THE NATIVITY AND ST GREAT MARTYR ANASTASIA IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1kkpCsq3cKPGn25uMv15sbm_h7rx3C8JC/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-2nd-Other-Orthros-Forefeast of the Nativity of Christ.pdf",
+        "description": "<u style=\"font-weight: 700;\">EXAPOSTEILARION FOR THE FOREFEAST OF THE NATIVITY AND ST GREAT MARTYR ANASTASIA IN TONE TWO (**<i>Upon that mount in Galilee</i>**) | Other</u>",
+        "automelon": "UPON THAT MOUNT IN GALILEE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 22 The Holy Great Martyr Anastasia, the Deliverer from Potions ",
+        "periodId": "menaion",
+        "feast": "The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "feastId": "22-12"
+      }
+    ]
+  },
   "EXAPOSTEILARION FOR THE FOREFEAST OF THE NATIVITY IN TONE TWO": {
     "type": "multi",
     "versions": [
@@ -2448,6 +2496,22 @@
         "periodId": "menaion",
         "feast": "Forefeast of the Nativity of Christ",
         "feastId": "26-11_to_24-12"
+      }
+    ]
+  },
+  "EXAPOSTEILARION FOR THE HOLY GREAT MARTYR ANASTASIA IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1wBRKvzh_SJjdzi4GKizE0DRQLqLJtBsI/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-2nd-Other-Orthros-St Anastasia.pdf",
+        "description": "<u style=\"font-weight: 700;\">EXAPOSTEILARION FOR THE HOLY GREAT MARTYR ANASTASIA IN TONE TWO (**<i>Upon that mount in Galilee</i>**) | Other</u>",
+        "automelon": "UPON THAT MOUNT IN GALILEE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 22 The Holy Great Martyr Anastasia, the Deliverer from Potions ",
+        "periodId": "menaion",
+        "feast": "The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "feastId": "22-12"
       }
     ]
   },
@@ -3697,6 +3761,22 @@
     "periodId": "menaion",
     "feast": "The Entrance of the Theotokos",
     "feastId": "21-11"
+  },
+  "IT IS TRULY MEET IN TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1hYWa9dGfUBf2_vxLMPS7t5DaRLFCMlxS/view?usp=drivesdk",
+        "name": "24 It Is Truly Meet-pl4th-Other-Orthros.pdf",
+        "description": "<u style=\"font-weight: 700;\">IT IS TRULY MEET IN TONE EIGHT | Other</u>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 22 The Holy Great Martyr Anastasia, the Deliverer from Potions ",
+        "periodId": "menaion",
+        "feast": "The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "feastId": "22-12"
+      }
+    ]
   },
   "KATAVASIA ODE 1.": {
     "url": "https://drive.google.com/file/d/1rUsEUdhTmNU3HcQdqSFHifaf7v5V0yc7/view?usp=drivesdk",
@@ -5399,6 +5479,22 @@
     "automelon": "O ALL-LAUDED MARTYRS",
     "periodId": "triodion"
   },
+  "STICHERA OF THE PRAISES FOR THE FOREFEAST OF THE NATIVITY IN TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/19ZfXBjVdTGLp6b1EtQ7UCN1ZO_5jKAqU/view?usp=drivesdk",
+        "name": "26 Praises-pl2nd-Other-Orthros-Forefeast of the Nativity of Christ.pdf",
+        "description": "<u style=\"font-weight: 700;\">Stichera of the Praises for the Forefeast of the Nativity in Tone Six (**<i>Ye angelic hosts</i>**) | Other</u>",
+        "automelon": "YE ANGELIC HOSTS",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 22 The Holy Great Martyr Anastasia, the Deliverer from Potions ",
+        "periodId": "menaion",
+        "feast": "The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "feastId": "22-12"
+      }
+    ]
+  },
   "SUNDAY PROKEIMENON IN TONE EIGHT": {
     "url": "https://drive.google.com/file/d/1ZXaSypeD5Hjzl8kugL17QBMi6BpiBEOr/view?usp=drivesdk",
     "name": "04-1 ProkeimenonSunday-pl4th.pdf",
@@ -5942,6 +6038,17 @@
     "type": "multi",
     "versions": [
       {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1sBu_7Hj5btSH2uEJ3IdzNXHsmd2NDWJm/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-Other-Orthros-Forefeast of the Nativity of Christ.pdf",
+        "description": "[APL] <b>APOLYTIKION OF THE FOREFEAST OF THE NATIVITY IN TONE FOUR<br />(**</b><i><b>Joseph was amazed</b></i><b>**) | Other</b>",
+        "automelon": "JOSEPH WAS AMAZED",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 03 November / 26-11_to_24-12 Forefeast of the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Forefeast of the Nativity of Christ",
+        "feastId": "26-11_to_24-12"
+      },
+      {
         "label": "Archdiocese",
         "url": "https://drive.google.com/file/d/1UhEhh_wZvuSCJJ6GSPxKNch7Ft8ROSf_/view?usp=drivesdk",
         "name": "08 Apolytikion-4th-AA-Vespers-Forefeast of the Nativity of Christ.pdf",
@@ -5951,6 +6058,22 @@
         "periodId": "menaion",
         "feast": "Forefeast of the Nativity of Christ",
         "feastId": "26-11_to_24-12"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF THE HOLY GREAT MARTYR ANASTASIA TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1Tq40p-t8r5Df05Vudc7vbMThBex-a0D2/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-Other-Orthros-St Anastasia.pdf",
+        "description": "[APL] <u style=\"font-weight: 700;\">APOLYTIKION OF THE HOLY GREAT MARTYR ANASTASIA IN TONE FOUR (**<i>Joseph was amazed</i>**) | Other</u>",
+        "automelon": "JOSEPH WAS AMAZED",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 22 The Holy Great Martyr Anastasia, the Deliverer from Potions ",
+        "periodId": "menaion",
+        "feast": "The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "feastId": "22-12"
       }
     ]
   },
@@ -9248,6 +9371,38 @@
         "periodId": "menaion",
         "feast": "- Exaltation of the Holy Cross",
         "feastId": "14-09"
+      }
+    ]
+  },
+  "[O][AP] APOSTICHA DOXASTIKON OF THE SAINT. PLAGAL OF FIRST TONE. BY BYZAS": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1H8XVUzjYW5JUt1IfKU_w0nc4lFF9wgxJ/view?usp=drivesdk",
+        "name": "27 ApostichaDoxastikon-pl1st-GC-Orthros-The Holy Great Martyr Anastasia, the Deliverer from Potions.pdf",
+        "description": "[O][AP] APOSTICHA DOXASTIKON Of the Saint. Plagal of First Tone. By Byzas | Other",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 22 The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "periodId": "menaion",
+        "feast": "The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "feastId": "22-12"
+      }
+    ]
+  },
+  "[O][AP] FOR THE FOREFEAST. SAME TONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1xZaN4U6Sk42ocUrRnzvqBa-ZmuE0gt_3/view?usp=drivesdk",
+        "name": "28 Be Not Downcast Joseph-pl1st-GC-Orthros-The Holy Great Martyr Anastasia, the Deliverer from Potions.pdf",
+        "description": "[O][AP] For the Forefeast. Same Tone | Other",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 22 The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "periodId": "menaion",
+        "feast": "The Holy Great Martyr Anastasia, the Deliverer from Potions",
+        "feastId": "22-12"
       }
     ]
   },
