@@ -1510,5 +1510,29 @@
     "title": "Dec 22 ORTHROS",
     "order": -1,
     "file": "Service_Texts/2026/12 December/22 The Holy Great Martyr Anastasia, the Deliverer from Potions/Dec 22 ORTHROS.html"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "1 Nativity Bilingual Royal Hours BOTH",
+    "order": -1,
+    "file": "Service_Texts/2026/12 December/24 Royal Hours of the Nativity of our Lord/1 Nativity Bilingual Royal Hours BOTH.html"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Dec 24 Bilingual VIGIL",
+    "order": -1,
+    "file": "Service_Texts/2026/12 December/25 The Nativity of our Lord, God and Savior Jesus Christ/Dec 24 Bilingual VIGIL.html"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Dec 25 Bilingual ORTHROS",
+    "order": -1,
+    "file": "Service_Texts/2026/12 December/25 The Nativity of our Lord, God and Savior Jesus Christ/Dec 25 Bilingual ORTHROS.html"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Dec 25 Bilingual Read JOHN",
+    "order": -1,
+    "file": "Service_Texts/2026/12 December/25 The Nativity of our Lord, God and Savior Jesus Christ/Dec 25 Bilingual Read JOHN.html"
   }
 ]

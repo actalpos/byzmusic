@@ -3511,6 +3511,33 @@
       }
     ]
   },
+  "GREAT ( ROYAL ) HOURS OF THE NATIVITY OF OUR LORD GOD AND SAVIOR JESUS CHRIST": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/1easK_JHc4kpU9uKO8TXXXxKq1sDc5XgI/view?usp=drivesdk",
+        "name": "Nativity_Christ-Royal_Hours-CK-BN.pdf",
+        "description": "Great (Royal) Hours of the Nativity of our Lord, God and Savior Jesus Christ | Karam",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 22-12_to_24-12 Royal Hours of the Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Royal Hours of the Nativity of our Lord",
+        "feastId": "22-12_to_24-12"
+      },
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1jO1mmRgg2bZnVeQ1EBDybYEBStBEPh1I/view?usp=drivesdk",
+        "name": "Royal-Hours-Ware-GC-Elizabethan-English.pdf",
+        "description": "Great (Royal) Hours of the Nativity of our Lord, God and Savior Jesus Christ | Creemens",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 22-12_to_24-12 Royal Hours of the Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Royal Hours of the Nativity of our Lord",
+        "feastId": "22-12_to_24-12"
+      }
+    ]
+  },
   "GREAT DOXOLOGY IN DEFTEROPROTOS MODE": {
     "type": "multi",
     "versions": [

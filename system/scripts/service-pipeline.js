@@ -1,4 +1,4 @@
-// v1.1.1 — READ independent; folder existent sau titlu confirmat; fără Drive pentru READ singur.
+// v1.1.2 — READ independent; folder existent sau titlu confirmat; fără Drive pentru READ singur.
 // Coordonator modular; extras din convert-service.js v1.3.2.
 import fs from "node:fs";
 import path from "node:path";
@@ -28,7 +28,7 @@ async function main() {
 
     .readdirSync(downloadsDir)
 
-    .filter((file) => /\.rtf$/i.test(file))
+    .filter((file) => !file.startsWith("~$") && /\.rtf$/i.test(file))
 
     .sort();
 
@@ -87,7 +87,7 @@ async function main() {
     if (!parsed) continue;
     const provisional = buildLiturgicalDate({ ...parsed, year: 2000 });
     if (!provisional) continue;
-    const key = `${provisional.month}-${provisional.day}`;
+    const key = parsed.nativityHours ? "Nativity Royal Hours" : `${provisional.month}-${provisional.day}`;
     if (!yearGroups.has(key)) yearGroups.set(key, []);
     yearGroups.get(key).push({ filename, parsed });
   }
@@ -226,7 +226,7 @@ async function main() {
 
   console.log("========================================");
 
-  console.log("PREVIEW SERVICE_TEXTS — v1.1.1");
+  console.log("PREVIEW SERVICE_TEXTS — v1.1.2");
 
   console.log("========================================");
 
@@ -308,9 +308,13 @@ async function main() {
       } else if (existing.length > 1) {
         problems.push(`Titluri multiple pentru ${group.date.year}/${group.date.month}/${group.date.day}; verificare manuală necesară.`);
       } else {
-        const response = (await manualTitlePrompt.question(
-          `Titlul sărbătorii pentru ${group.date.year}/${group.date.month}/${group.date.day} (N pentru anulare): `
-        )).trim();
+        let response;
+        do {
+          response = (await manualTitlePrompt.question(
+            `Scrie titlul sărbătorii pentru ${group.date.year}/${group.date.month}/${group.date.day} (N pentru anulare): `
+          )).trim();
+          if (/^(y|yes|da)$/i.test(response)) console.log("Introdu numele sărbătorii, nu confirmarea.");
+        } while (/^(y|yes|da)$/i.test(response));
         if (/^n$/i.test(response) || !response) {
           problems.push(`Titlu neconfirmat pentru ${group.date.year}/${group.date.month}/${group.date.day}.`);
         } else {
@@ -467,7 +471,7 @@ async function main() {
         });
 
       } else if (!selected) {
-        console.log(`  [INFO] READ/LITIA fără VESP/ORTHROS: nu se creează foldere Google Drive automat.`);
+        console.log(`  [INFO] Grup fără VESP/ORTHROS: nu se creează foldere Google Drive automat.`);
       }
 
 
