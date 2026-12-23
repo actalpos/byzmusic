@@ -2,7 +2,7 @@
   "1. L R L O ALL-HOLY LADY THEOTOKOS INTERCEDE FOR US SINNERS. ( THRICE )": {
     "url": "https://drive.google.com/file/d/1mSUgfq-yeu8MMOhXDFr-vqRver1iusY5/view?usp=drivesdk",
     "name": "3 IntercedeForUsSinners-pl2nd.pdf",
-    "description": "1. L, R, L: O all-holy Lady Theotokos, intercede for us sinners. (thrice)",
+    "description": "1. L, R, L: O all-holy Lady Theotokos, intercede for us sinners. (thrice)  @@ [GC] MORE VERSES - O all-holy Lady Theotokos (plain reading)",
     "path": "Byzantine Music / EnglishByzantineMusic / Great Lent Triodion / Great Compline",
     "automelon": "",
     "periodId": "triodion"
@@ -3522,7 +3522,7 @@
   "GOD IS WITH US IN TONE SIX": {
     "url": "https://drive.google.com/file/d/14iZMFbz_4uw9KW21R8ADNvGK4SpNPRUm/view?usp=drivesdk",
     "name": "1 GodIsWithUs-pl2nd.pdf",
-    "description": "“GOD IS WITH US” IN TONE SIX",
+    "description": "“GOD IS WITH US” IN TONE SIX @@ [GC] GOD IS WITH US (plain reading)",
     "path": "Byzantine Music / EnglishByzantineMusic / Great Lent Triodion / Great Compline",
     "automelon": "",
     "periodId": "triodion"
@@ -4496,7 +4496,7 @@
         "label": "St Anthony Mon",
         "url": "https://drive.google.com/file/d/1TXEQnLMsp1CMqn8ARGIwmYZY_QGcB30u/view?usp=drivesdk",
         "name": "44 Kontakion-3rd-SA-Orthros-Nativity of our Lord.pdf",
-        "description": "<b>KONTAKION OF THE NATIVITY<br />OF CHRIST IN TONE THREE<br />(**</b><i><b>The original melody</b></i><b>**) | St Anthony Mon</b>",
+        "description": "<b>KONTAKION OF THE NATIVITY<br />OF CHRIST IN TONE THREE<br />(**</b><i><b>The original melody</b></i><b>**) </b> @@ [GC] KONTAKION OF THE NATIVITY OF CHRIST (plain reading) | St Anthony Mon",
         "automelon": "ORIGINAL MELODY",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
         "periodId": "menaion",
@@ -4736,7 +4736,7 @@
   "MORE VERSES IN TONE SIX": {
     "url": "https://drive.google.com/file/d/17DBOGgVl6qD_wwLnKtAbj8GWD3K490g2/view?usp=drivesdk",
     "name": "2 TheBodilessNature-pl2nd.pdf",
-    "description": "MORE VERSES IN TONE SIX",
+    "description": "MORE VERSES IN TONE SIX @@ [GC] MORE VERSES - With never-silent hymns (plain reading)",
     "path": "Byzantine Music / EnglishByzantineMusic / Great Lent Triodion / Great Compline",
     "automelon": "",
     "periodId": "triodion"
@@ -6282,7 +6282,7 @@
         "label": "St Anthony Mon",
         "url": "https://drive.google.com/file/d/1OpEO8qlx6tH_Yv3qglf0eNNJal51HKeA/view?usp=drivesdk",
         "name": "11 Apolytikion-4th-SA-Nativity of our Lord.pdf",
-        "description": "[Apl] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR | St Anthony Mon</b>",
+        "description": "[Apl] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR</b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | St Anthony Mon",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
         "periodId": "menaion",
@@ -6293,7 +6293,7 @@
         "label": "Greek",
         "url": "https://drive.google.com/file/d/1C9GopOJRAQheO2O0of1faqRePBzeF22i/view?usp=drivesdk",
         "name": "11 Apolytikion-4th-GR-Nativity of our Lord.pdf",
-        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR | Greek</b>",
+        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR </b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | Greek",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
         "periodId": "menaion",
@@ -6304,7 +6304,7 @@
         "label": "Archdiocese",
         "url": "https://drive.google.com/file/d/1eOhs9Vo6krpyIMNfR0xZysMSZq_1NjXl/view?usp=drivesdk",
         "name": "11 Apolytikion-4th-AA-Nativity of our Lord.pdf",
-        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR | Archdiocese</b>",
+        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR</b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | Archdiocese",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
         "periodId": "menaion",
@@ -6570,6 +6570,84 @@
         "feastId": "Sunday"
       }
     ]
+  },
+  "[GC] APOLYTIKION OF THE NATIVITY OF CHRIST ( PLAIN READING )": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1OpEO8qlx6tH_Yv3qglf0eNNJal51HKeA/view?usp=drivesdk",
+        "name": "11 Apolytikion-4th-SA-Nativity of our Lord.pdf",
+        "description": "[Apl] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR</b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | St Anthony Mon",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord",
+        "feastId": "25-12"
+      },
+      {
+        "label": "Greek",
+        "url": "https://drive.google.com/file/d/1C9GopOJRAQheO2O0of1faqRePBzeF22i/view?usp=drivesdk",
+        "name": "11 Apolytikion-4th-GR-Nativity of our Lord.pdf",
+        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR </b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | Greek",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord",
+        "feastId": "25-12"
+      },
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1eOhs9Vo6krpyIMNfR0xZysMSZq_1NjXl/view?usp=drivesdk",
+        "name": "11 Apolytikion-4th-AA-Nativity of our Lord.pdf",
+        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR</b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | Archdiocese",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord",
+        "feastId": "25-12"
+      }
+    ]
+  },
+  "[GC] GOD IS WITH US ( PLAIN READING )": {
+    "url": "https://drive.google.com/file/d/14iZMFbz_4uw9KW21R8ADNvGK4SpNPRUm/view?usp=drivesdk",
+    "name": "1 GodIsWithUs-pl2nd.pdf",
+    "description": "“GOD IS WITH US” IN TONE SIX @@ [GC] GOD IS WITH US (plain reading)",
+    "path": "Byzantine Music / EnglishByzantineMusic / Great Lent Triodion / Great Compline",
+    "automelon": "",
+    "periodId": "triodion"
+  },
+  "[GC] KONTAKION OF THE NATIVITY OF CHRIST ( PLAIN READING )": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1TXEQnLMsp1CMqn8ARGIwmYZY_QGcB30u/view?usp=drivesdk",
+        "name": "44 Kontakion-3rd-SA-Orthros-Nativity of our Lord.pdf",
+        "description": "<b>KONTAKION OF THE NATIVITY<br />OF CHRIST IN TONE THREE<br />(**</b><i><b>The original melody</b></i><b>**) </b> @@ [GC] KONTAKION OF THE NATIVITY OF CHRIST (plain reading) | St Anthony Mon",
+        "automelon": "ORIGINAL MELODY",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord",
+        "feastId": "25-12"
+      }
+    ]
+  },
+  "[GC] MORE VERSES - O ALL-HOLY LADY THEOTOKOS ( PLAIN READING )": {
+    "url": "https://drive.google.com/file/d/1mSUgfq-yeu8MMOhXDFr-vqRver1iusY5/view?usp=drivesdk",
+    "name": "3 IntercedeForUsSinners-pl2nd.pdf",
+    "description": "1. L, R, L: O all-holy Lady Theotokos, intercede for us sinners. (thrice)  @@ [GC] MORE VERSES - O all-holy Lady Theotokos (plain reading)",
+    "path": "Byzantine Music / EnglishByzantineMusic / Great Lent Triodion / Great Compline",
+    "automelon": "",
+    "periodId": "triodion"
+  },
+  "[GC] MORE VERSES - WITH NEVER-SILENT HYMNS ( PLAIN READING )": {
+    "url": "https://drive.google.com/file/d/17DBOGgVl6qD_wwLnKtAbj8GWD3K490g2/view?usp=drivesdk",
+    "name": "2 TheBodilessNature-pl2nd.pdf",
+    "description": "MORE VERSES IN TONE SIX @@ [GC] MORE VERSES - With never-silent hymns (plain reading)",
+    "path": "Byzantine Music / EnglishByzantineMusic / Great Lent Triodion / Great Compline",
+    "automelon": "",
+    "periodId": "triodion"
   },
   "[LT] DOXASTICA OF THE LITIA PROCESSION": {
     "type": "multi",

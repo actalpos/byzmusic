@@ -63,6 +63,7 @@
     function detectServiceType() {
       const path = window.location.pathname.toLowerCase();
 
+      if (/great[\s_-]*compline/i.test(decodeURIComponent(path.split("/").pop()))) return "GC";
       if (path.includes("vesp")) return "V";
       if (path.includes("orthros")) return "O";
       if (path.includes("litart")) return "LT";
@@ -244,7 +245,11 @@
         const feastId = String(version.feastId || "").toLowerCase();
         const key = JSON.stringify([service, moment, title, periodId, feastId]);
         if (!scopedIndex.has(key)) scopedIndex.set(key, []);
-        scopedIndex.get(key).push(version);
+        // Only an explicit [GC] title can reuse an undated Great Compline
+        // score outside Lent. Keep the original Triodion entry unchanged.
+        const shared = service === "GC" && periodId === "triodion" && !feastId &&
+          /\/\s*Great Compline\s*$/i.test(version.path || "");
+        scopedIndex.get(key).push(shared ? { ...version, periodId: "" } : version);
         if (!isGlobal) {
           if (!globalCollisionIndex.has(title)) globalCollisionIndex.set(title, []);
           globalCollisionIndex.get(title).push(version);
@@ -520,12 +525,13 @@
       const heading = (paragraph.textContent || "")
         .replace(/\s+/g, " ").trim().toLowerCase();
 
-      if (IS_VIGIL && heading === "great vespers") {
+      if (IS_VIGIL && heading === "great compline") {
+        currentService = "GC";
+        currentMoment = "";
+      } else if (IS_VIGIL && heading === "great vespers") {
         currentService = "V";
         currentMoment = "";
-      // La privegherea cu Pavecerniță Mare, Litia poate fi prima secțiune
-      // cu un cod de slujbă. Aposticha revine apoi la Vecernie.
-      } else if (IS_VIGIL && (currentService === "V" || !currentService) &&
+      } else if (IS_VIGIL && (currentService === "V" || currentService === "GC" || !currentService) &&
         /^(?:troparia of the litia|(?:the )?litia(?: procession)?|(?:the )?artoklasia)$/.test(heading)) {
         currentService = "LT";
         currentMoment = "";
