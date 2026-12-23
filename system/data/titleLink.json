@@ -4290,6 +4290,17 @@
     "type": "multi",
     "versions": [
       {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/13zbSStIME56VwK8--VnVgtFf-D-gR0ZO/view?usp=drivesdk",
+        "name": "20 Kathismata-ElMassih-Orthros-Nativity.pdf",
+        "description": "<b>KATHISMATA HYMNS OF THE NATIVITY IN TONE FOUR<br /></b><b>(**</b><i><b>Joseph was amazed—</b></i><b>hard chromatic**) | Karam</b>",
+        "automelon": "JOSEPH WAS AMAZED-HARD CHROMATIC",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord",
+        "feastId": "25-12"
+      },
+      {
         "label": "Archdiocese",
         "url": "https://drive.google.com/file/d/14Jy3I5b8ljHZbCVGPyzUPSwrgbeemB2y/view?usp=drivesdk",
         "name": "20 Kathismata-Others-Orthros-Nativity.pdf",
