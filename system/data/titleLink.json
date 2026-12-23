@@ -2037,6 +2037,22 @@
     "path": "Byzantine Music / Bilingual Services / Divine Liturgy / MetropolitanSaba-June2026",
     "automelon": ""
   },
+  "EISODIKON ( ENTRANCE HYMN ) OF THE NATIVITY OF CHRIST": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1VXj_MpxXpJby4ip9DET_u1ZAI3bEsUO0/view?usp=drivesdk",
+        "name": "42 THE EISODIKON (ENTRANCE HYMN) OF THE NATIVITY OF CHRIST-SA-DLiturgy-Nativity of our Lord.pdf",
+        "description": "<b>THE EISODIKON (ENTRANCE HYMN) OF THE NATIVITY OF CHRIST | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord",
+        "feastId": "25-12"
+      }
+    ]
+  },
   "ELEVENTH EOTHINON EXAPOSTEILARION IN TONE TWO": {
     "url": "https://drive.google.com/file/d/12Zoj3q5RYxUAOOzLYxlYa-hNEZm1Mmpj/view?usp=drivesdk",
     "name": "13 11th-EothionExapostelarion-2nd-AA-EN-W.pdf",
@@ -4366,6 +4382,22 @@
       }
     ]
   },
+  "KOINONIKON ( COMMUNION HYMN ) OF THE NATIVITY IN TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1bX3f2gJNXrUgJr4P3xpt_u0JtIGz19QT/view?usp=drivesdk",
+        "name": "46 - KoininikonNativityEnglish.pdf",
+        "description": "<b>KOINONIKON (COMMUNION HYMN) OF THE NATIVITY IN TONE EIGHT | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord",
+        "feastId": "25-12"
+      }
+    ]
+  },
   "KOINONIKON ( COMMUNION HYMN ) THEIR SOUND HATH GONE OUT IN TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -4454,6 +4486,22 @@
         "periodId": "menaion",
         "feast": "Exaltation of the Cross",
         "feastId": "14-09"
+      }
+    ]
+  },
+  "KONTAKION OF THE NATIVITY OF CHRIST IN TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1TXEQnLMsp1CMqn8ARGIwmYZY_QGcB30u/view?usp=drivesdk",
+        "name": "44 Kontakion-3rd-SA-Orthros-Nativity of our Lord.pdf",
+        "description": "<b>KONTAKION OF THE NATIVITY<br />OF CHRIST IN TONE THREE<br />(**</b><i><b>The original melody</b></i><b>**) | St Anthony Mon</b>",
+        "automelon": "ORIGINAL MELODY",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord",
+        "feastId": "25-12"
       }
     ]
   },
@@ -4666,6 +4714,22 @@
         "periodId": "penticostarion",
         "feast": "",
         "feastId": ""
+      }
+    ]
+  },
+  "MEGALYNARION OF THE NATIVITY OF CHRIST IN TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1IYQ9Swd-r5_Y9Er-w_cLFxLXAjrUJcF3/view?usp=drivesdk",
+        "name": "45 9thOde-Megalinarion-DLiturgy-Nativity.pdf",
+        "description": "<b>MEGALYNARION OF THE NATIVITY OF CHRIST IN TONE ONE | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord",
+        "feastId": "25-12"
       }
     ]
   },
