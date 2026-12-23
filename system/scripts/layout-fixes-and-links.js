@@ -523,7 +523,9 @@
       if (IS_VIGIL && heading === "great vespers") {
         currentService = "V";
         currentMoment = "";
-      } else if (IS_VIGIL && currentService === "V" &&
+      // La privegherea cu Pavecerniță Mare, Litia poate fi prima secțiune
+      // cu un cod de slujbă. Aposticha revine apoi la Vecernie.
+      } else if (IS_VIGIL && (currentService === "V" || !currentService) &&
         /^(?:troparia of the litia|(?:the )?litia(?: procession)?|(?:the )?artoklasia)$/.test(heading)) {
         currentService = "LT";
         currentMoment = "";
