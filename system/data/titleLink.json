@@ -12031,6 +12031,22 @@
       }
     ]
   },
+  "[V] [LIHC] DOXASTICON FOR THE SUNDAY AFTER THE NATIVITY TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1C2X6ugkwB7KJ6krpMbsiofkXlP2nVUDA/view?usp=drivesdk",
+        "name": "Dec-26-31-Glory-at-LIHC-HTM-GC.pdf",
+        "description": "[V] [LIHC] <b>DOXASTICON FOR THE SUNDAY AFTER THE NATIVITY IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 26-12_to_31-12 Sunday after the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Sunday after the Nativity of Christ",
+        "feastId": "26-12_to_31-12"
+      }
+    ]
+  },
   "[V] [LIHC] DOXASTICON FOR THE SUNDAY BEFORE THE NATIVITY TONE SIX": {
     "type": "multi",
     "versions": [
