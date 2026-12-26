@@ -14,7 +14,7 @@ guard let document = PDFDocument(url: url) else {
     exit(1)
 }
 
-let pages = min(document.pageCount, 3)
+let pages = CommandLine.arguments.dropFirst(2).contains("--full") ? document.pageCount : min(document.pageCount, 3)
 
 for index in 0..<pages {
     if let page = document.page(at: index),

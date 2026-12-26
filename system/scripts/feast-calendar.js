@@ -42,6 +42,8 @@
     },
     {
       feast_name: "The Nativity of Christ (Christmas)",
+      commonTitle: "Nativity of our Lord",
+      canonTones: {2: "1st"},
       pre_feast_start: "20-12",
       feast_day: "25-12",
       leave_taking: "31-12"
@@ -79,6 +81,10 @@
   ];
 
   const VARIABLE_FEASTS = [
+    { feast_name: "Sunday after the Nativity of Christ", feastId: "26-12_to_31-12", weekday: 0,
+      aliases: ["Sunday after Nativity", "Sunday after the Nativity", "Sun after Nativity", "SundayAfterNativity"] },
+    { feast_name: "Afterfeast of the Nativity of Christ", feastId: "26-12_to_31-12", weekday: null,
+      aliases: ["Afterfeast of the Nativity of our Lord", "After-feast of the Nativity", "Afterfeast of the Nativity", "After-feast of the Nativity of Christ"] },
     { feast_name: "Sunday of the Forefathers of Jesus", feastId: "11-12_to_17-12", weekday: 0, aliases: ["Sunday of the Forefathers", "Holy Forefathers", "Forefathers of Jesus", "Sunday of the Forefathers (Ancestors) of Christ"] },
     { feast_name: "Sunday before the Nativity", feastId: "18-12_to_24-12", weekday: 0,
       aliases: ["Sunday before Christmas", "Sunday before Nativity",
@@ -222,7 +228,7 @@
       // Nu ghicim glasul sau ciclul Eothina din data singura.
       tone: null,
       eothinaId: null,
-      feastIds: [serviceDate, weekday === 0 ? "resurrectional" : "", ...VARIABLE_FEASTS.filter(r => rangeMatches(r.feastId, serviceDate, weekday, r.feast_name)).map(r => r.feastId)].filter(Boolean)
+      feastIds: [...new Set([serviceDate, weekday === 0 ? "resurrectional" : "", ...VARIABLE_FEASTS.filter(r => rangeMatches(r.feastId, serviceDate, weekday, r.feast_name)).map(r => r.feastId)].filter(Boolean))]
     };
   }
 

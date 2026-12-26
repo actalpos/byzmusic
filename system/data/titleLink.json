@@ -2435,6 +2435,38 @@
       }
     ]
   },
+  "EXAPOSTEILARION FOR ST. STEPHEN IN TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1-45SCn_DbUk4SdyX8AQ0U5hgn5YUtXjA/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-3rd-AA-Orthros-Proto-martyr Stephen the archdeacon.pdf",
+        "description": "<b>EXAPOSTEILARION FOR ST. STEPHEN IN TONE THREE<br />(**</b><i><b>From the heights our Savior, Christ</b></i><b>**) | Archdiocese</b>",
+        "automelon": "FROM THE HEIGHTS OUR SAVIOR CHRIST",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 27 Proto-martyr Stephen the archdeacon",
+        "periodId": "menaion",
+        "feast": "Proto-martyr Stephen the archdeacon",
+        "feastId": "27-12"
+      }
+    ]
+  },
+  "EXAPOSTEILARION FOR SUNDAY AFTER NATIVITY IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1JOMAocgWthvrkyZn11lr7ldv1oUQLhUq/view?usp=drivesdk",
+        "name": "25 Exaposteilarion-2nd-AA-Orthros-Sunday after the Nativity of Christ.pdf",
+        "description": "<b>THE EXAPOSTEILARION FOR SUNDAY AFTER NATIVITY IN TONE TWO<br />(</b><i><b>**Upon that Mount in Galilee**</b></i><b>) | Archdiocese</b>",
+        "automelon": "UPON THAT MOUNT IN GALILEE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 26-12_to_31-12 Sunday after the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Sunday after the Nativity of Christ",
+        "feastId": "26-12_to_31-12"
+      }
+    ]
+  },
   "EXAPOSTEILARION FOR SUNDAY BEFORE NATIVITY IN TONE TWO": {
     "type": "multi",
     "versions": [
@@ -2657,6 +2689,17 @@
     "type": "multi",
     "versions": [
       {
+        "label": "Other",
+        "url": "https://drive.google.com/file/d/1QCvLX8dSvJPKTe2395LguH7N3MX9yKHu/view?usp=drivesdk",
+        "name": "31 Exaposteilarion-2nd-Other-Orthos-Nativity of our Lord.pdf",
+        "description": "<b>THE EXAPOSTEILARION OF THE NATIVITY IN TONE THREE<br /></b>(**<i>The original melody</i>**) | Other",
+        "automelon": "ORIGINAL MELODY",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord - Common hymns",
+        "feastId": "25-12_to_31-12"
+      },
+      {
         "label": "El Massih",
         "url": "https://drive.google.com/file/d/1uINVkAFipSYtq2K2DWZVyHqkAZjA9SRt/view?usp=drivesdk",
         "name": "31 Exaposteilarion-2nd-ElMassih-Orthos-Nativity of our Lord.pdf",
@@ -2815,10 +2858,10 @@
     "type": "multi",
     "versions": [
       {
-        "label": "St Anthony Mon",
-        "url": "https://drive.google.com/file/d/1nMuIUTpXnaQmqHNlRedHEL1b2Nly-zji/view?usp=drivesdk",
-        "name": "21 PolyeleosIdiomelon-4th-SA-Orthros-Nativity.pdf",
-        "description": "<b>FESTAL POLYELEOS HYMNS IN<br />TONE FOUR </b><b>(**</b><i><b>Joseph was amazed—</b></i><b>hard chromatic**) | St Anthony Mon</b>",
+        "label": "El Massih",
+        "url": "https://drive.google.com/file/d/1ZrBJBko1jRlT7BMUGwc_hJRi2h_H7V72/view?usp=drivesdk",
+        "name": "21 PolyeleosIdiomelon-4th-ElMassih-Orthros-Nativity.pdf",
+        "description": "<b>FESTAL POLYELEOS HYMNS IN<br />TONE FOUR </b><b>(**</b><i><b>Joseph was amazed—</b></i><b>hard chromatic**) | El Massih</b>",
         "automelon": "JOSEPH WAS AMAZED-HARD CHROMATIC",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
         "periodId": "menaion",
@@ -2826,10 +2869,10 @@
         "feastId": "25-12"
       },
       {
-        "label": "El Massih",
-        "url": "https://drive.google.com/file/d/1ZrBJBko1jRlT7BMUGwc_hJRi2h_H7V72/view?usp=drivesdk",
-        "name": "21 PolyeleosIdiomelon-4th-ElMassih-Orthros-Nativity.pdf",
-        "description": "<b>FESTAL POLYELEOS HYMNS IN<br />TONE FOUR </b><b>(**</b><i><b>Joseph was amazed—</b></i><b>hard chromatic**) | El Massih</b>",
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1nMuIUTpXnaQmqHNlRedHEL1b2Nly-zji/view?usp=drivesdk",
+        "name": "21 PolyeleosIdiomelon-4th-SA-Orthros-Nativity.pdf",
+        "description": "<b>FESTAL POLYELEOS HYMNS IN<br />TONE FOUR </b><b>(**</b><i><b>Joseph was amazed—</b></i><b>hard chromatic**) | St Anthony Mon</b>",
         "automelon": "JOSEPH WAS AMAZED-HARD CHROMATIC",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25 Nativity of our Lord",
         "periodId": "menaion",
@@ -3950,7 +3993,7 @@
       {
         "label": "St Anthony Mon",
         "url": "https://drive.google.com/file/d/1I7URYKnnaOQc9UgciE3Egq_R_16S75sn/view?usp=drivesdk",
-        "name": "28 DoubleKatavasiasOdes1to8-1st-SA-Orthros-Nativity of our Lord.pdf",
+        "name": "28 DoubleCanonKatavasiasOdes1to8-1st-SA-Orthros-Nativity of our Lord.pdf",
         "description": "<b>KATAVASIAE OF BOTH CANONS OF CHRIST’S NATIVITY IN TONE ONE | St Anthony Mon</b>",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
@@ -4131,6 +4174,22 @@
     "description": "\tKATAVASIAE OF THE PRESENTATION OF CHRIST CANON IN TONE THREE",
     "path": "Byzantine Music / EnglishByzantineMusic / Katavasiae",
     "automelon": ""
+  },
+  "KATAVASIAE OF THE SECOND CANON OF CHRIST’S NATIVITY IN TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1_Uu7WCthmS74BPa47YRHXqhK7qxL1SIt/view?usp=drivesdk",
+        "name": "24 SecondCanonKatavasiasOdes1to9-1st-SA-Orthros-Nativity of our Lord.pdf",
+        "description": "<b>KATAVASIAE OF THE SECOND CANON OF CHRIST’S NATIVITY IN TONE ONE | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord - Common hymns",
+        "feastId": "25-12_to_31-12"
+      }
+    ]
   },
   "KATAVASIAE OF THE SOULS SATURDAY CANON IN TONE EIGHT": {
     "url": "https://drive.google.com/file/d/1vN-3YmqPaghQ_wRSWSu8DnbowhyKimEI/view?usp=drivesdk",
@@ -4774,7 +4833,7 @@
       {
         "label": "St Anthony Mon",
         "url": "https://drive.google.com/file/d/1FFb30uUqe2qiiVw7FaHnjxsjvSGEhNlK/view?usp=drivesdk",
-        "name": "29 DoubleCanon9thOde-SA-Orthros-Nativity of our Lord.PDF.pdf",
+        "name": "29 DoubleCanonKatavasias9thOde-SA-Orthros-Nativity of our Lord.PDF.pdf",
         "description": "<b>NINTH ODE OF THE FIRST CANON OF CHRIST’S NATIVITY IN TONE ONE | St Anthony Mon</b>",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
@@ -6124,6 +6183,49 @@
       }
     ]
   },
+  "[APL] APOLYTIKION OF ST. STEPHEN TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1K0-01VGfbKPUfeWRiMmkZvE5QDSldDqY/view?usp=drivesdk",
+        "name": "08 Apolytikion-pl4th-SA-Vespers-Proto-martyr Stephen the archdeacon.pdf",
+        "description": "[APL] <b>APOLYTIKION OF ST. STEPHEN IN TONE FOUR (**</b><i><b>Be quick to anticipate</b></i><b>**)</b><b> | St Anthony Mon</b>",
+        "automelon": "BE QUICK TO ANTICIPATE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 27 Proto-martyr Stephen the archdeacon",
+        "periodId": "menaion",
+        "feast": "Proto-martyr Stephen the archdeacon",
+        "feastId": "27-12"
+      },
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1dF4Ww8ahbIStCeRxtEskEqudvsAl2osp/view?usp=drivesdk",
+        "name": "08 Apolytikion-4th-AA-Vespers-Proto-martyr Stephen the archdeacon.pdf",
+        "description": "[APL] <b>APOLYTIKION OF ST. STEPHEN IN TONE FOUR (**</b><i><b>Be quick to anticipate</b></i><b>**)</b><b> | Archdiocese</b>",
+        "automelon": "BE QUICK TO ANTICIPATE",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 27 Proto-martyr Stephen the archdeacon",
+        "periodId": "menaion",
+        "feast": "Proto-martyr Stephen the archdeacon",
+        "feastId": "27-12"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF SUNDAY AFTER THE NATIVITY TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1xps_TCXgpg0DCvg-c3dGSbn26wd4jKb5/view?usp=drivesdk",
+        "name": "08 Apolytikion-2nd-SA-Vespers-Sunday after the Nativity of Christ.pdf",
+        "description": "[APL] <b>APOLYTIKION OF SUNDAY AFTER<br />THE NATIVITY IN TONE TWO | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 26-12_to_31-12 Sunday after the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Sunday after the Nativity of Christ",
+        "feastId": "26-12_to_31-12"
+      }
+    ]
+  },
   "[APL] APOLYTIKION OF SUNDAY BEFORE THE NATIVITY TONE TWO": {
     "type": "multi",
     "versions": [
@@ -6290,10 +6392,10 @@
     "type": "multi",
     "versions": [
       {
-        "label": "St Anthony Mon",
-        "url": "https://drive.google.com/file/d/1OpEO8qlx6tH_Yv3qglf0eNNJal51HKeA/view?usp=drivesdk",
-        "name": "11 Apolytikion-4th-SA-Nativity of our Lord.pdf",
-        "description": "[Apl] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR</b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | St Anthony Mon",
+        "label": "Greek",
+        "url": "https://drive.google.com/file/d/1C9GopOJRAQheO2O0of1faqRePBzeF22i/view?usp=drivesdk",
+        "name": "11 Apolytikion-4th-GR-Nativity of our Lord.pdf",
+        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR </b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | Greek",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
         "periodId": "menaion",
@@ -6301,10 +6403,10 @@
         "feastId": "25-12_to_31-12"
       },
       {
-        "label": "Greek",
-        "url": "https://drive.google.com/file/d/1C9GopOJRAQheO2O0of1faqRePBzeF22i/view?usp=drivesdk",
-        "name": "11 Apolytikion-4th-GR-Nativity of our Lord.pdf",
-        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR </b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | Greek",
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1OpEO8qlx6tH_Yv3qglf0eNNJal51HKeA/view?usp=drivesdk",
+        "name": "11 Apolytikion-4th-SA-Nativity of our Lord.pdf",
+        "description": "[Apl] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR</b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | St Anthony Mon",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
         "periodId": "menaion",
@@ -6586,10 +6688,10 @@
     "type": "multi",
     "versions": [
       {
-        "label": "St Anthony Mon",
-        "url": "https://drive.google.com/file/d/1OpEO8qlx6tH_Yv3qglf0eNNJal51HKeA/view?usp=drivesdk",
-        "name": "11 Apolytikion-4th-SA-Nativity of our Lord.pdf",
-        "description": "[Apl] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR</b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | St Anthony Mon",
+        "label": "Greek",
+        "url": "https://drive.google.com/file/d/1C9GopOJRAQheO2O0of1faqRePBzeF22i/view?usp=drivesdk",
+        "name": "11 Apolytikion-4th-GR-Nativity of our Lord.pdf",
+        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR </b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | Greek",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
         "periodId": "menaion",
@@ -6597,10 +6699,10 @@
         "feastId": "25-12_to_31-12"
       },
       {
-        "label": "Greek",
-        "url": "https://drive.google.com/file/d/1C9GopOJRAQheO2O0of1faqRePBzeF22i/view?usp=drivesdk",
-        "name": "11 Apolytikion-4th-GR-Nativity of our Lord.pdf",
-        "description": "[APL] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR </b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | Greek",
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1OpEO8qlx6tH_Yv3qglf0eNNJal51HKeA/view?usp=drivesdk",
+        "name": "11 Apolytikion-4th-SA-Nativity of our Lord.pdf",
+        "description": "[Apl] <b>APOLYTIKION OF THE NATIVITY OF CHRIST IN TONE FOUR</b> @@ [GC] APOLYTIKION OF THE NATIVITY OF CHRIST (plain reading) | St Anthony Mon",
         "automelon": "",
         "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
         "periodId": "menaion",
@@ -6855,6 +6957,22 @@
         "periodId": "",
         "feast": "",
         "feastId": ""
+      }
+    ]
+  },
+  "[LT] THEOTOKION TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1rHjZrl5O0peMuARVZ2TNfaM7AKgFQnCf/view?usp=drivesdk",
+        "name": "07 EntreatyTheotokion-pl2nd-SA-Litia-Nativity of our Lord.pdf",
+        "description": "[LT] THEOTOKION IN TONE SIX @@ [V] [AP] DOXASTICON FOR THE NATIVITY IN TONE SIX | St Anthony Mon",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord - Common hymns",
+        "feastId": "25-12_to_31-12"
       }
     ]
   },
@@ -8720,6 +8838,22 @@
       }
     ]
   },
+  "[O] [PR] FOR ST. STEPHEN TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/13hIVymiPvnbcwd-QMWdWu6W6cZ-DUyF-/view?usp=drivesdk",
+        "name": "21 Praises-1st-2nd-pl1st-GC-Orthros-Saint Stephen.pdf",
+        "description": "[O] [PR] <b>For St. Stephen in Tone One | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 27 Proto-martyr Stephen the archdeacon",
+        "periodId": "menaion",
+        "feast": "Proto-martyr Stephen the archdeacon",
+        "feastId": "27-12"
+      }
+    ]
+  },
   "[O] [PR] FOR THE ARCHANGEL MICHAEL TONE ONE": {
     "type": "multi",
     "versions": [
@@ -9161,6 +9295,22 @@
         "periodId": "menaion",
         "feast": "God-bearing Father Saba the Sanctified",
         "feastId": "05-12"
+      }
+    ]
+  },
+  "[O] [PR] THE DOXASTICON FOR SUNDAY AFTER THE NATIVITY TONE EIGHT": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "S Pilalis",
+        "url": "https://drive.google.com/file/d/1CNCaiKdAPSFqCkkjlA1a9jOqhq-jjtNC/view?usp=drivesdk",
+        "name": "27 PraisesDoxastikon-4th-AA-Orthros-Sunday after the Nativity of Christ.pdf",
+        "description": "[O] [PR] <b>THE DOXASTICON FOR SUNDAY AFTER THE NATIVITY IN TONE EIGHT | S Pilalis</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 26-12_to_31-12 Sunday after the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Sunday after the Nativity of Christ",
+        "feastId": "26-12_to_31-12"
       }
     ]
   },
@@ -10527,6 +10677,17 @@
         "periodId": "menaion",
         "feast": "August Transfer St Stephen Relics",
         "feastId": "02-08"
+      },
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1dpiQfTj7yha-Fctrwus88c39VNtHiiUM/view?usp=drivesdk",
+        "name": "07 ApostichaDoxastikon-pl2nd-GC-Vespers-Proto-martyr Stephen the archdeacon.pdf",
+        "description": "[V] [AP] <b>DOXASTICON FOR ST. STEPHEN<br />IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 04 December / 27 Proto-martyr Stephen the archdeacon",
+        "periodId": "menaion",
+        "feast": "Proto-martyr Stephen the archdeacon",
+        "feastId": "27-12"
       }
     ]
   },
@@ -10779,6 +10940,22 @@
         "periodId": "menaion",
         "feast": "Nativity Of The Theotokos",
         "feastId": "08-09"
+      }
+    ]
+  },
+  "[V] [AP] DOXASTICON FOR THE NATIVITY TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1rHjZrl5O0peMuARVZ2TNfaM7AKgFQnCf/view?usp=drivesdk",
+        "name": "07 EntreatyTheotokion-pl2nd-SA-Litia-Nativity of our Lord.pdf",
+        "description": "[LT] THEOTOKION IN TONE SIX @@ [V] [AP] DOXASTICON FOR THE NATIVITY IN TONE SIX | St Anthony Mon",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 25-12_to_31-12 Nativity of our Lord - Common hymns",
+        "periodId": "menaion",
+        "feast": "Nativity of our Lord - Common hymns",
+        "feastId": "25-12_to_31-12"
       }
     ]
   },
@@ -12301,6 +12478,17 @@
     "type": "multi",
     "versions": [
       {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/147IFRVw8eZuBf5Bb9NyBURj-EP9Woomh/view?usp=drivesdk",
+        "name": "01 LihcSticheras-4th-AA-Vespers-Proto-martyr Stephen the archdeacon.pdf",
+        "description": "[V] [LIHC] <b>For St. Stephen in Tone Four<br />(**As one valiant**) | Archdiocese</b>",
+        "automelon": "AS ONE VALIANT",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 27 Proto-martyr Stephen the archdeacon",
+        "periodId": "menaion",
+        "feast": "Proto-martyr Stephen the archdeacon",
+        "feastId": "27-12"
+      },
+      {
         "label": "El Massih",
         "url": "https://drive.google.com/file/d/17oi_nklC3MdUJmAOszrSqb0--xQBcpza/view?usp=drivesdk",
         "name": "01 Sticheras-4th-ElMassih-Vespers-StStephenRelics.pdf",
@@ -12889,6 +13077,22 @@
         "periodId": "octoechos",
         "feast": "",
         "feastId": "Sunday"
+      }
+    ]
+  },
+  "[V] [LIHC] FOR THE SUNDAY AFTER THE NATIVITY TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Archdiocese",
+        "url": "https://drive.google.com/file/d/1UeE_6zwkDxyUJ-AOjr60lEYRx9RHtApt/view?usp=drivesdk",
+        "name": "01 LihcSticheras-1st-AA-Vespers-Sunday after the Nativity of Christ.pdf",
+        "description": "[V] [LIHC] <b>For the Sunday after the Nativity<br />in Tone One (**</b><i><b>Thou art the joy</b></i><b>**) | Archdiocese</b>",
+        "automelon": "THOU ART THE JOY",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 04 December / 26-12_to_31-12 Sunday after the Nativity of Christ",
+        "periodId": "menaion",
+        "feast": "Sunday after the Nativity of Christ",
+        "feastId": "26-12_to_31-12"
       }
     ]
   },
