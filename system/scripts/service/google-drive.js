@@ -4,13 +4,14 @@ import { spawnSync } from "node:child_process";
 import { feastScript } from "./config.js";
 
 function runFeastFolders(feastFiles, apply) {
-  // Un apel per sărbătoare, cu titlul deja verificat din VESP/ORTHROS.
+  // Un apel per sărbătoare, cu titlul deja verificat sau confirmat manual.
   // Astfel nu re-extragem un titlu greșit din antete mobile.
-  for (const { file, title } of feastFiles) {
+  for (const { file, title, year } of feastFiles) {
     const args = [
       feastScript,
       file,
       "--title", title,
+      ...(year ? ["--year", String(year)] : []),
       ...(apply ? ["--apply"] : []),
     ];
 

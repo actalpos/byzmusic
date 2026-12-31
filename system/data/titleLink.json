@@ -2760,6 +2760,22 @@
       }
     ]
   },
+  "EXAPOSTEILARION OF THE THEOPHANY IN TONE THREE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1jrfvaQLfBEAeaZNv2LLtGIx8drQUZ5uC/view?usp=drivesdk",
+        "name": "31 Exaposteilarion-3rd-SA-Orthros-Theophany of our Lord.pdf",
+        "description": "<b>THE EXAPOSTEILARION OF THE THEOPHANY IN TONE THREE<br />(**</b><i><b>From the heights our Savior, Christ</b></i><b>**) | St Anthony Mon</b>",
+        "automelon": "FROM THE HEIGHTS OUR SAVIOR CHRIST",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
+      }
+    ]
+  },
   "EXAPOSTEILARION OF THE TRANSFIGURATION IN TONE THREE": {
     "type": "multi",
     "versions": [
@@ -3669,6 +3685,38 @@
         "periodId": "menaion",
         "feast": "Royal Hours of the Nativity of our Lord",
         "feastId": "22-12_to_24-12"
+      }
+    ]
+  },
+  "GREAT ( ROYAL ) HOURS OF THE THEOPHANY OF OUR LORD GOD AND SAVIOR JESUS CHRIST": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1NhENMtx5Iu1W0iPjmtSWyA5ciDH4qSiR/view?usp=drivesdk",
+        "name": "Royal Hours Theophany-SA.pdf",
+        "description": "<b>Great (Royal) Hours of the Theophany of our Lord, God and Savior Jesus Christ | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 03-01_to_05-01 Royal Hours of the Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Royal Hours of the Theophany of our Lord",
+        "feastId": "03-01_to_05-01"
+      }
+    ]
+  },
+  "GREAT ( ROYAL ) HOURS OF THE THEOPHANY OF OUR LORD GOD AND SAVIOR JESUS CHRIST | ST ANTHONY MON": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "S Heron",
+        "url": "https://drive.google.com/file/d/1BEmi-zM1hcketl2owQvT7Ty_n6tXNnsI/view?usp=drivesdk",
+        "name": "Royal-Hours-of-Theophany.pdf",
+        "description": "<b>Great (Royal) Hours of the Theophany of our Lord, God and Savior Jesus Christ | St Anthony Mon | S Heron</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 03-01_to_05-01 Royal Hours of the Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Royal Hours of the Theophany of our Lord",
+        "feastId": "03-01_to_05-01"
       }
     ]
   },
@@ -4655,6 +4703,22 @@
       }
     ]
   },
+  "KONTAKION OF THE THEOPHANY OF CHRIST IN TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/10Mib3Y8lvnk4wkW3KlG-qo7tunIiXAsy/view?usp=drivesdk",
+        "name": "Theophany_Kontakion.pdf",
+        "description": "<b>KONTAKION OF THE THEOPHANY<br />OF CHRIST IN TONE FOUR<br />(**</b><i><b>The original melody</b></i><b>**) | St Anthony Mon</b>",
+        "automelon": "ORIGINAL MELODY",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06-01_to_14-01 Theophany of our Lord - Common hymns",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord - Common hymns",
+        "feastId": "06-01_to_14-01"
+      }
+    ]
+  },
   "LENTEN APOLYTIKIA IN TONE FIVE": {
     "url": "https://drive.google.com/file/d/1lG9o0hYdbhag6jCTyLxtaZcS2f6HH2AZ/view?usp=drivesdk",
     "name": "26 LentenApolytikia-pl1st-ElMassih-EN-ForgivenessVespers.pdf",
@@ -4883,6 +4947,22 @@
       }
     ]
   },
+  "MEGALYNARION OF THE THEOPHANY OF CHRIST IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Karam",
+        "url": "https://drive.google.com/file/d/13X7jtze_jDhzgxU87XE0vAyWyWM-aZZQ/view?usp=drivesdk",
+        "name": "Megalynarion-Theophany-CK-WNBN.pdf",
+        "description": "<b>MEGALYNARION OF THE </b><b>THEOPHANY OF CHRIST</b><b> IN TONE TWO | Karam</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
+      }
+    ]
+  },
   "MORE VERSES IN TONE SIX": {
     "url": "https://drive.google.com/file/d/17DBOGgVl6qD_wwLnKtAbj8GWD3K490g2/view?usp=drivesdk",
     "name": "2 TheBodilessNature-pl2nd.pdf",
@@ -4920,6 +5000,22 @@
         "periodId": "",
         "feast": "",
         "feastId": ""
+      }
+    ]
+  },
+  "NINTH ODE OF THE FIRST CANON OF CHRIST’S THEOPHANY IN TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1PziyG4Qz_lmDEXelUdnTJq9YDKmQbDsN/view?usp=drivesdk",
+        "name": "28 KatavasiaOde9First-2nd-SA-Orthros-Theophany of our Lord.pdf",
+        "description": "<b>NINTH ODE OF THE FIRST CANON OF CHRIST’S THEOPHANY IN TONE TWO | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
       }
     ]
   },
@@ -4984,6 +5080,22 @@
         "periodId": "",
         "feast": "",
         "feastId": ""
+      }
+    ]
+  },
+  "NINTH ODE OF THE SECOND CANON OF CHRIST’S THEOPHANY IN TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "ST Anthony Mon",
+        "url": "https://drive.google.com/file/d/1Fs0SJ-kWNIPZwYuC--Ha3e1FJ3qEROc0/view?usp=drivesdk",
+        "name": "28 KatavasiaOde9Second-pl2nd-SA-Orthros-Theophany of our Lord.pdf",
+        "description": "<b>NINTH ODE OF THE SECOND CANON OF CHRIST’S THEOPHANY IN TONE SIX</b><b> | ST Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
       }
     ]
   },
@@ -5594,6 +5706,22 @@
         "periodId": "menaion",
         "feast": "July Hyeromartyrs Nicholas and Habib",
         "feastId": "16-07"
+      }
+    ]
+  },
+  "PROKEIMENON FOR THEOPHANY IN TONE FOUR": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony  Mon",
+        "url": "https://drive.google.com/file/d/13SW_BrKUqfGDGIm00zUp_hHce7LGFlPP/view?usp=drivesdk",
+        "name": "24 Prokeimenon-4th-SA-Orthros-Theophany of our Lord.pdf",
+        "description": "<b>PROKEIMENON FOR THEOPHANY<br />IN TONE FOUR | St Anthony  Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
       }
     ]
   },
@@ -6583,6 +6711,22 @@
         "periodId": "menaion",
         "feast": "Nativity of our Lord - Common hymns",
         "feastId": "25-12_to_31-12"
+      }
+    ]
+  },
+  "[APL] APOLYTIKION OF THE THEOPHANY OF CHRIST TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1YKMlyKUgZtCECo4RzCrdJqacvgsfaWNG/view?usp=drivesdk",
+        "name": "Apolitikion_Theophany_Mode_1_EN_SA.pdf",
+        "description": "[APL] <b>APOLYTIKION OF THE THEOPHANY<br />OF CHRIST IN TONE ONE | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06-01_to_14-01 Theophany of our Lord - Common hymns",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord - Common hymns",
+        "feastId": "06-01_to_14-01"
       }
     ]
   },
@@ -8310,6 +8454,22 @@
       }
     ]
   },
+  "[O] PS50] FESTAL TROPARIA AFTER PSALM 50 TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1y4eSbHN8AFH6z6n6AEfsb7bMr95b5HaM/view?usp=drivesdk",
+        "name": "26 Pentecostarion-2nd-SA-Orthros-Theophany of our Lord.pdf",
+        "description": "[O] PS50] <b>FESTAL TROPARIA</b><b> AFTER PSALM 50 IN TONE TWO | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
+      }
+    ]
+  },
   "[O] RESURRECTIONAL KATHISMATA HYMNS TONE EIGHT": {
     "type": "multi",
     "versions": [
@@ -9415,6 +9575,22 @@
       }
     ]
   },
+  "[O] [PR] FOR THE THEOPHANY OF CHRIST TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1c3pi2el_-NcfEydkolNuwBz81FiUHd99/view?usp=drivesdk",
+        "name": "32 Praises-1st-SA-Orthros-Theophany of our Lord.pdf",
+        "description": "[O] [PR] <b>For the Theophany of Christ in Tone One | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
+      }
+    ]
+  },
   "[O] [PR] PRAISE VERSES": {
     "type": "multi",
     "versions": [
@@ -10014,6 +10190,17 @@
     "type": "multi",
     "versions": [
       {
+        "label": "St Anthony  Mon",
+        "url": "https://drive.google.com/file/d/1USFGheZAECJV9IaMMwXDDgBOecYZWCEX/view?usp=drivesdk",
+        "name": "33 PraisesDoxastikon-pl2nd-SA-Orthros-Theophany of our Lord.pdf",
+        "description": "[O] [PR] <b>In Tone Six | St Anthony  Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
+      },
+      {
         "label": "Creemens",
         "url": "https://drive.google.com/file/d/1KDHAHCJ89v35IYyUc6bxM90TTtgoRffn/view?usp=drivesdk",
         "name": "33 PraisesDoxastikon-pl2nd-GC-Synaxis-of-the-Theotokos.pdf",
@@ -10029,6 +10216,17 @@
   "[O] [PR] TONE TWO": {
     "type": "multi",
     "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1jsYLiWGcVSqLrh7k1OkLfsZkENKUtEX4/view?usp=drivesdk",
+        "name": "34 PraisesTheotokion-2nd-SA-Orthros-Theophany of our Lord.pdf",
+        "description": "[O] [PR] <b>In Tone Two | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
+      },
       {
         "label": "St Anthony Mon",
         "url": "https://drive.google.com/file/d/1Fw3JdqJrwttu91cHiOtrU19WMH8a-DwN/view?usp=drivesdk",
@@ -12399,6 +12597,22 @@
       }
     ]
   },
+  "[V] [LIHC] DOXASTICON FOR THE THEOPHANY OF CHRIST TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1sBl_uMibBnPvAsRNi2b6DmaggKihaHjm/view?usp=drivesdk",
+        "name": "02 LihcDoxastikon-2nd-SA-Vespers-Theophany of our Lord.pdf",
+        "description": "[V] [LIHC] <b>DOXASTICON FOR THE THEOPHANY OF CHRIST IN TONE TWO | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
+      }
+    ]
+  },
   "[V] [LIHC] DOXASTICON FOR THE TRANSFIGURATION TONE SIX": {
     "type": "multi",
     "versions": [
@@ -13480,6 +13694,22 @@
       }
     ]
   },
+  "[V] [LIHC] FOR THE THEOPHANY OF CHRIST TONE TWO": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1vxrk1PZffxf9MkCV7TzxIreWXtYzO1Fc/view?usp=drivesdk",
+        "name": "01 LihcSticheras-2nd-SA-Vespers-Theophany of our Lord.pdf",
+        "description": "<b>[V] [LIHC] For the Theophany of Christ in Tone Two | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
+      }
+    ]
+  },
   "[V] [LIHC] FOR THE TRANSFIGURATION TONE FOUR": {
     "type": "multi",
     "versions": [
@@ -13541,6 +13771,22 @@
         "periodId": "menaion",
         "feast": "The Entrance of the Theotokos",
         "feastId": "21-11"
+      }
+    ]
+  },
+  "[V] [LIHC] STICHOI FROM PSALM 66 TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1nNxBSSGI-O0HssYs0-ih061aRjb_BWxe/view?usp=drivesdk",
+        "name": "04 SecondTropariaForTheProphecies-pl2nd-SA-Vespers-Theophany of our Lord.pdf",
+        "description": "[V] [LIHC] <b>Stichoi from Psalm 66 in Tone Six | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
       }
     ]
   },
@@ -13751,6 +13997,22 @@
         "periodId": "octoechos",
         "feast": "",
         "feastId": "Sunday"
+      }
+    ]
+  },
+  "[V] [LIHC] TROPARION TONE FIVE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "St Anthony Mon",
+        "url": "https://drive.google.com/file/d/1vAxx64d1G8NSclVqM3nPrqs8hdh8ULCS/view?usp=drivesdk",
+        "name": "03 FirstTropariaForTheProphecies-pl1st-SA-Vespers-Theophany of our Lord.pdf",
+        "description": "[V] [LIHC] <b>TROPARION IN TONE FIVE | St Anthony Mon</b>",
+        "automelon": "",
+        "path": "Byzantine Music / EnglishByzantineMusic / Menaion / 05 January / 06 Theophany of our Lord",
+        "periodId": "menaion",
+        "feast": "Theophany of our Lord",
+        "feastId": "06-01"
       }
     ]
   },

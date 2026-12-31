@@ -81,6 +81,11 @@
   ];
 
   const VARIABLE_FEASTS = [
+    // Both Sundays are filed with Theophany in January, including December dates.
+    { feast_name: "Sunday before Theophany", feastId: "30-12_to_05-01", weekday: 0, folderMonth: 1,
+      aliases: ["Sunday before the Theophany", "Sunday before Epiphany", "Sunday before the Epiphany", "Sunday before the Theophany of our Lord"] },
+    { feast_name: "Sunday after Theophany", feastId: "07-01_to_13-01", weekday: 0,
+      aliases: ["Sunday after the Theophany", "Sunday after Epiphany", "Sunday after the Epiphany", "Sunday after the Theophany of our Lord"] },
     { feast_name: "Forefeast of Theophany", feastId: "02-01_to_05-01", weekday: null,
       aliases: ["Forefeast of the Theophany", "Prefeast of Theophany", "Pre-feast of Theophany", "Forefeast of Epiphany"] },
     { feast_name: "Afterfeast of Theophany", feastId: "07-01_to_14-01", weekday: null,
@@ -104,11 +109,11 @@
         (!date || rangeMatches(r.feastId, date, r.weekday, r.feast_name));
     });
     if (hits.length !== 1) return null;
-    const r = hits[0], month = Number(r.feastId.slice(3,5));
+    const r = hits[0], month = r.folderMonth ?? Number(r.feastId.slice(3,5));
     return {...r, month, folder: r.feastId + ' ' + r.feast_name};
   }
   function serviceFeastLabels(heading) {
-    const labels = heading.replace(/^Sunday Tone \d+,\s*/i, "").split(/\s+&\s+/).map(x => x.trim());
+    const labels = heading.replace(/^Sunday Tone \d+,\s*/i, "").split(/\s+[&·]\s+/).map(x => x.trim());
     // "Forefeast of" shares its object with the following Sunday title.
     return labels.map((label, i) => {
       if (/^Forefeast of$/i.test(label) &&

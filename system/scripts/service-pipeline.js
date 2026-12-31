@@ -1,3 +1,8 @@
+// v1.1.7 — Directoare permanente pentru duminicile din jurul Teofaniei.
+// v1.1.6 — Recunoaște antetul Vesperal Divine Liturgy.
+// v1.1.5 — Foldere permanente pe interval pentru Royal Hours în Drive.
+// v1.1.4 — Directoare Google Drive și pentru Royal Hours.
+// v1.1.3 — Data variabilă pentru Theophany Royal Hours (3–5 ianuarie).
 // v1.1.2 — READ independent; folder existent sau titlu confirmat; fără Drive pentru READ singur.
 // Coordonator modular; extras din convert-service.js v1.3.2.
 import fs from "node:fs";
@@ -87,7 +92,7 @@ async function main() {
     if (!parsed) continue;
     const provisional = buildLiturgicalDate({ ...parsed, year: 2000 });
     if (!provisional) continue;
-    const key = parsed.nativityHours ? "Nativity Royal Hours" : `${provisional.month}-${provisional.day}`;
+    const key = parsed.royalHoursFeast ? `${parsed.royalHoursFeast} Royal Hours` : `${provisional.month}-${provisional.day}`;
     if (!yearGroups.has(key)) yearGroups.set(key, []);
     yearGroups.get(key).push({ filename, parsed });
   }
@@ -226,7 +231,7 @@ async function main() {
 
   console.log("========================================");
 
-  console.log("PREVIEW SERVICE_TEXTS — v1.1.2");
+  console.log("PREVIEW SERVICE_TEXTS — v1.1.7");
 
   console.log("========================================");
 
@@ -443,35 +448,19 @@ async function main() {
 
 
 
-      // Un singur RTF pentru fiecare dată Google Drive.
-
-      // Preferăm VESP; dacă lipsește, folosim ORTHROS.
-
-      const selected =
-
-        group.files.find(
-
-          (name) => serviceType(name) === "VESP"
-
-        ) ??
-
-        group.files.find(
-
-          (name) => serviceType(name) === "ORTHROS"
-
-        );
-
-
-
-      if (selected && group.files.some(name => plan.some(item => item.filename === name))) {
-
-        feastFiles.push({
-          file: path.join(downloadsDir, selected),
-          title,
-        });
-
-      } else if (!selected) {
-        console.log(`  [INFO] Grup fără VESP/ORTHROS: nu se creează foldere Google Drive automat.`);
+      // Royal Hours are un interval propriu chiar dacă există VESP sau ORTHROS în aceeași zi.
+      const daily = group.files.find(name => serviceType(name) === "VESP")
+        ?? group.files.find(name => serviceType(name) === "ORTHROS");
+      const hours = group.files.find(name => serviceType(name) === "ROYAL HOURS");
+      const hasNewFiles = group.files.some(name => plan.some(item => item.filename === name));
+      if (daily && hasNewFiles) {
+        feastFiles.push({file: path.join(downloadsDir, daily), title});
+      }
+      if (hours && hasNewFiles && (!daily || parseDateFromFilename(hours)?.royalHoursFeast)) {
+        feastFiles.push({file: path.join(downloadsDir, hours), title, year: date.year});
+      }
+      if (!daily && !hours) {
+        console.log(`  [INFO] Grup fără VESP/ORTHROS/ROYAL HOURS: nu se creează foldere Google Drive automat.`);
       }
 
 

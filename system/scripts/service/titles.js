@@ -104,6 +104,8 @@ export function isToneLine(line) {
   return /^(?:(?:Plagal\s+)?(?:First|Second|Third|Fourth|Grave|1st|2nd|3rd|4th)\s+Tone\b|Tone\s+\d+\b|Eothinon\s+\d+\b)/i.test(line || "");
 }
 
+export const vesperalLiturgyHeading = /\bVesperal\s+Divine\s+Liturgy\s+of\b/i;
+
 function extractTitle(rtfPath, date) {
 
   /*
@@ -193,7 +195,7 @@ function extractTitle(rtfPath, date) {
 
   const index = lines.findIndex((line) =>
 
-    headingRegex.test(line)
+    headingRegex.test(line) || vesperalLiturgyHeading.test(line)
 
   );
 

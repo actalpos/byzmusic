@@ -25,3 +25,15 @@ assert.equal(parseDateFromFilename('2028-02-29-Orthros.rtf').day, 29);
 const legacy = parseDateFromFilename('Dec 31 2026 VESP.rtf');
 assert.deepEqual(buildLiturgicalDate({...legacy, year: legacy.filenameYear}),
   {year: 2027, month: '01', day: '01'});
+
+for (const [filename, month, cases] of [
+  ['1 Theophany Bilingual Royal HOURS.rtf', '01', [[2025, '03'], [2030, '04'], [2027, '05']]],
+  ['Nativity Royal Hours.rtf', '12', [[2023, '22'], [2022, '23'], [2027, '24']]],
+]) {
+  const parsed = parseDateFromFilename(filename);
+  assert.equal(serviceType(filename), 'ROYAL HOURS');
+  assert.equal(parsed.filenameYear, null);
+  for (const [year, day] of cases) {
+    assert.deepEqual(buildLiturgicalDate({...parsed, year}), {year, month, day});
+  }
+}

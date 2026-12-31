@@ -37,6 +37,10 @@ try {
     const rtf = path.join(dir, '2027-01-03-Orthros-English-Arabic.rtf');
     fs.writeFileSync(rtf, String.raw`{\rtf1\ansi Orthros on Sunday, January 3, 2027\par Plagal Second Tone / Eothinon 9\par Sunday before Theophany}`);
     assert.equal(extractTitle(rtf), 'Sunday before Theophany');
+
+    const vesp = path.join(dir, 'Jan 05 Bilingual Vesp LIT.rtf');
+    fs.writeFileSync(vesp, String.raw`{\rtf1\ansi Vesperal Divine Liturgy of St. Basil the Great of January 06\par The Theophany of our Lord, God and Savior Jesus Christ\par (served on the evening prior)}`);
+    assert.equal(extractTitle(vesp), 'The Theophany of our Lord, God and Savior Jesus Christ');
   }
 } finally {
   fs.rmSync(dir, {recursive:true});

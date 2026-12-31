@@ -24,8 +24,13 @@ export function parseDateFromFilename(filename) {
     return buildLiturgicalDate({...parsed, year:parsed.filenameYear}) ? parsed : null;
   }
   // The leading number is a sequence number, not a calendar day.
-  if (/^(?:\d+\s+)?Nativity\b.*\bRoyal\s+Hours\b/i.test(filename)) {
-    return {month:12, day:24, filenameYear:null, filename, nativityHours:true};
+  const hours = filename.match(/^(?:\d+\s+)?(Nativity|Theophany)\b.*\bRoyal\s+Hours\b/i);
+  if (hours) {
+    const nativity = hours[1].toLowerCase() === 'nativity';
+    return {
+      month: nativity ? 12 : 1, day: nativity ? 24 : 5, filenameYear: null, filename,
+      royalHoursFeast: nativity ? 'Nativity' : 'Theophany',
+    };
   }
   const m = filename.match(/^([A-Za-z]+)\s+(\d{1,2})(?:\s+(\d{4}))?\b/);
   if (!m || !ALIASES[m[1].toLowerCase()]) return null;
@@ -35,22 +40,18 @@ export function parseDateFromFilename(filename) {
   if (filenameYear && !buildLiturgicalDate({month,day,year:filenameYear,filename})) return null;
   return {month,day,filenameYear,filename};
 }
-export function buildLiturgicalDate({month,day,year,filename,nativityHours,isFeastDate}) {
+export function buildLiturgicalDate({month,day,year,filename,royalHoursFeast,isFeastDate}) {
   if (!Number.isInteger(year) || year < 1900 || year > 2200) return null;
   const d = new Date(Date.UTC(year,month-1,day));
   if (d.getUTCFullYear() !== year || d.getUTCMonth() !== month-1 || d.getUTCDate() !== day) return null;
   if (isFeastDate) return {year,month:String(month).padStart(2,'0'),day:String(day).padStart(2,'0')};
-  if (nativityHours) return {year,month:'12',day:nativityHoursDay(year)};
-  // The Dec 24 Nativity Vigil belongs to the feast on Dec 25.
-  if (month === 12 && day === 24 && serviceType(filename) === 'VIGIL') {
+  // Royal Hours fall on the eve, or the preceding Friday for a weekend eve.
+  if (royalHoursFeast) {
+    const weekday = d.getUTCDay();
+    if (weekday === 6) d.setUTCDate(day - 1);
+    if (weekday === 0) d.setUTCDate(day - 2);
+  } else if (month === 12 && day === 24 && serviceType(filename) === 'VIGIL') {
     d.setUTCDate(25);
   } else if (/\b(VESP|LITIA|LITART)\b/i.test(filename)) d.setUTCDate(d.getUTCDate()+1);
   return {year:d.getUTCFullYear(),month:String(d.getUTCMonth()+1).padStart(2,'0'),day:String(d.getUTCDate()).padStart(2,'0')};
-}
-
-// Nativity Royal Hours are served on the Eve, or the preceding Friday
-// when the Eve falls on a weekend.
-function nativityHoursDay(year) {
-  const weekday = new Date(Date.UTC(Number(year),11,24)).getUTCDay();
-  return weekday === 0 ? '22' : weekday === 6 ? '23' : '24';
 }

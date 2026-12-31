@@ -87,8 +87,8 @@
 
 
 import "./feast-calendar.js";
-import { isToneLine } from "./service/titles.js";
-import { parseDateFromFilename } from "./service/dates.js";
+import { isToneLine, vesperalLiturgyHeading } from "./service/titles.js";
+import { buildLiturgicalDate, parseDateFromFilename } from "./service/dates.js";
 import fs from "node:fs";
 
 import os from "node:os";
@@ -263,8 +263,19 @@ const MONTH_NAME = [
 
 
 
-function getFileDate(filename) {
+// În Drive, toate edițiile anuale ale Ceasurilor Împărătești folosesc același folder.
+const ROYAL_HOURS_FOLDERS = {
+  Nativity: "22-12_to_24-12 Royal Hours of the Nativity of our Lord",
+  Theophany: "03-01_to_05-01 Royal Hours of the Theophany of our Lord",
+};
+
+function getFileDate(filename, confirmedYear) {
   const parsed = parseDateFromFilename(path.basename(filename));
+  if (parsed?.royalHoursFeast) {
+    const date = buildLiturgicalDate({...parsed, year: confirmedYear});
+    if (!date) throw new Error("Royal Hours necesită anul confirmat (--year YYYY).");
+    return {day: Number(date.day), month: Number(date.month) - 1, year: date.year, royalHoursFeast: parsed.royalHoursFeast};
+  }
   if (parsed?.isFeastDate) {
     return {day:parsed.day, month:parsed.month - 1, year:parsed.filenameYear};
   }
@@ -436,6 +447,7 @@ function extractFeast(text, date) {
 
 
   const vesp = lines.findIndex((s) =>
+    (vesperalLiturgyHeading.test(s) && new RegExp(`\\b${month}\\s+0?${day}\\b`, "i").test(s)) ||
 
     new RegExp(
 
@@ -593,7 +605,7 @@ function safeFolderName(name) {
 
 
 
-function processFile(file, apply, titleOverride = null) {
+function processFile(file, apply, titleOverride, confirmedYear) {
 
   if (!fs.existsSync(file)) {
 
@@ -603,7 +615,7 @@ function processFile(file, apply, titleOverride = null) {
 
 
 
-  const date = getFileDate(file);
+  const date = getFileDate(file, confirmedYear);
 
 
 
@@ -616,6 +628,8 @@ function processFile(file, apply, titleOverride = null) {
   const calendarDate = `${String(date.day).padStart(2,"0")}-${String(date.month+1).padStart(2,"0")}`;
   const calendar = globalThis.FeastCalendar;
   const labels = calendar.serviceFeastLabels(feast);
+  const isTheophany = calendarDate === "06-01" &&
+    /^(?:The )?(?:Theophany|Epiphany)(?: of our Lord(?:,? God and Savio[u]?r Jesus Christ)?)?$/i.test(feast);
   if (labels.some(x => !x || /&$|\bforefeast of$/i.test(x))) {
     throw new Error("Titlu incomplet: " + feast);
   }
@@ -626,7 +640,11 @@ function processFile(file, apply, titleOverride = null) {
     const folder = safeFolderName(range ? range.folder : `${String(date.day).padStart(2,"0")} ${label}`);
     destinations.set(month+'/'+folder, {month, folder});
   }
-  if (matched.some(Boolean)) {
+  if (date.royalHoursFeast) {
+    add({month: date.month + 1, folder: ROYAL_HOURS_FOLDERS[date.royalHoursFeast]});
+  } else if (isTheophany) {
+    add(null, "Theophany of our Lord");
+  } else if (matched.some(Boolean)) {
     labels.forEach((label,i)=>add(matched[i],label));
   } else {
     add(null, feast);
@@ -641,7 +659,7 @@ function processFile(file, apply, titleOverride = null) {
   for (const {month: monthFolder, folder: folderName} of destinations.values()) {
   console.log(
 
-    `\nRTF: ${path.basename(file)}`
+    `\nFișier: ${path.basename(file)}`
 
   );
 
@@ -762,13 +780,19 @@ const downloads = args.includes("--downloads");
 
 
 
+// Pentru Royal Hours deja convertite se poate folosi HTML-ul cu --title și --year.
+const yearIndex = args.indexOf("--year");
+const confirmedYear = yearIndex >= 0 ? Number(args[yearIndex + 1]) : null;
+if (yearIndex >= 0 && (!Number.isInteger(confirmedYear) || confirmedYear < 1900 || confirmedYear > 2200)) {
+  throw new Error("--year necesită un an între 1900 și 2200.");
+}
 const titleIndex = args.indexOf("--title");
 const titleOverride = titleIndex >= 0 ? args[titleIndex + 1] : null;
 if (titleIndex >= 0 && (!titleOverride || titleOverride.startsWith("--"))) {
   throw new Error("--title necesită un titlu.");
 }
 const files = args.filter((a, i) =>
-  !a.startsWith("--") && (titleIndex < 0 || i !== titleIndex + 1)
+  !a.startsWith("--") && (yearIndex < 0 || i !== yearIndex + 1) && (titleIndex < 0 || i !== titleIndex + 1)
 );
 
 
@@ -813,7 +837,7 @@ if (!files.length) {
 
   console.error(
 
-    "Utilizare: node scripts/create-google-drive-feast-folders.js <fișier.rtf> [--apply] sau --downloads [--apply]"
+    "Utilizare: node scripts/create-google-drive-feast-folders.js <fișier.rtf> [--title TITLU] [--year YYYY] [--apply] sau --downloads [--apply]"
 
   );
 
@@ -846,7 +870,8 @@ if (!files.length) {
         path.resolve(file),
 
         apply,
-        titleOverride
+        titleOverride,
+        confirmedYear
 
       );
 
