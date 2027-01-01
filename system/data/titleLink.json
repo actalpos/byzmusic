@@ -10931,6 +10931,22 @@
       }
     ]
   },
+  "[V] [AP] DOXASTICON FOR ST. BASIL TONE SIX": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1oIwoso4YsVjOD17xL7Piss1VVIaPz36S/view?usp=drivesdk",
+        "name": "07 ApostichaDoxastika-pl4th-GC-Vespers-StBasil.pdf",
+        "description": "[V] [AP] <b>DOXASTICON FOR ST. BASIL<br />IN TONE SIX | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
+      }
+    ]
+  },
   "[V] [AP] DOXASTICON FOR ST. ELIAS TONE SIX": {
     "type": "multi",
     "versions": [
@@ -11549,6 +11565,22 @@
         "periodId": "menaion",
         "feast": "Conception of the Theotokos by Righteous Anna",
         "feastId": "09-12"
+      }
+    ]
+  },
+  "[V] [AP] THE APOSTICHA FOR ST. BASIL TONE ONE": {
+    "type": "multi",
+    "versions": [
+      {
+        "label": "Creemens",
+        "url": "https://drive.google.com/file/d/1lpOLNT5qIDsS_m6WTHkYK19HjL6WjzbM/view?usp=drivesdk",
+        "name": "06 Aposticha-1st-2nd-GC-Vespers-St.-Basil-the-Great.pdf",
+        "description": "[V] [AP] <b>THE APOSTICHA FOR ST. BASIL<br />IN TONE ONE | Creemens</b>",
+        "automelon": "",
+        "path": "MyPrivateEnglishMusic / Menaion / 05 January / 01 Feasts of Circumcision of Christ & Basil the Great",
+        "periodId": "menaion",
+        "feast": "Feasts of Circumcision of Christ & Basil the Great",
+        "feastId": "01-01"
       }
     ]
   },
