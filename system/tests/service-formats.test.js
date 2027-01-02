@@ -135,3 +135,17 @@ const expected = hymn.replace(original,local);
 assert.equal(applyGladsomeLightWording(hymn + outside),expected + outside);
 assert.equal(applyGladsomeLightWording(expected),expected);
 assert.equal(applyGladsomeLightWording(hymn.replace('which cause','which\ncause')),expected);
+
+import { applyGladsomeLightInDocument } from '../scripts/gladsome-light.js';
+const fragments = ['Gladsome Light … For ', 'which', ' cause all the world doth glorify Thee.'];
+const nodes = fragments.map(data => ({data}));
+const paragraph = {
+  get textContent() { return nodes.map(n => n.data).join(''); },
+  ownerDocument: {createTreeWalker() {const it = nodes.values(); return {nextNode: () => it.next().value};}},
+};
+const root = {querySelectorAll: () => [paragraph]};
+applyGladsomeLightInDocument(root);
+applyGladsomeLightInDocument(root);
+assert.deepEqual(nodes.map(n => n.data), ['Gladsome Light … Wherefore', '', ' the world doth glorify Thee.']);
+assert.equal(applyGladsomeLightWording(hymn.replace('which cause', 'which&nbsp;cause')), expected);
+assert.equal(applyGladsomeLightWording(hymn.replace('which', '<b>which</b>')), expected.replace('wherefore', 'wherefore<b></b>'));

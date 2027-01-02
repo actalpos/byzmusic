@@ -58,6 +58,7 @@
       console.error('hymn-selection.js unavailable: links disabled to avoid incorrect matches', error);
       return;
     }
+    hymnSelection.applyGladsomeLightInDocument(document);
     const hymnContext = hymnSelection.contextFromPath(window.location.pathname);
     const titleAliases = await hymnSelection.loadTitleAliases();
 

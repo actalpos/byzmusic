@@ -6,17 +6,8 @@
 // Extras din convert-service.js v1.3.2.
 import fs from "node:fs";
 
-// Formularea cântată local, exclusiv în paragraful englez al imnului.
-export function applyGladsomeLightWording(html) {
-  return html.replace(/<p\b[^>]*>[\s\S]*?<\/p>/gi, paragraph => {
-    const text = paragraph.replace(/<[^>]*>/g, '').replace(/&nbsp;|&#160;/gi, ' ');
-    if (!/\bGladsome\s+Light\b[\s\S]*?\bfor\s+which\s+cause\s+all\s+the\s+world\s+doth\s+glorify\s+Thee\b/i.test(text)) {
-      return paragraph;
-    }
-    return paragraph.replace(/<[^>]*>|\bfor(?:\s|&nbsp;|&#160;)+which(?:\s|&nbsp;|&#160;)+cause(?:\s|&nbsp;|&#160;)+all\b/gi,
-      part => part.startsWith('<') ? part : (part.startsWith('F') ? 'Wherefore' : 'wherefore'));
-  });
-}
+import { applyGladsomeLightWording } from "../gladsome-light.js";
+export { applyGladsomeLightWording };
 
 export function injectHtmlAssets(htmlPath, filename) {
       let html = fs.readFileSync(htmlPath, "utf8");

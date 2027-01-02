@@ -12,6 +12,7 @@ export { loadTitleAliases, reportMissingTitle, normalizeTone, headingWithTone, p
 import { idiomelonTitle } from "./idiomela.js";
 export { idiomelonTitle };
 import "./feast-calendar.js";
+export { applyGladsomeLightInDocument } from "./gladsome-light.js";
 // Version: 1.1
 // Updated: 2026-11-13
 // CHANGELOG:
